@@ -1,0 +1,645 @@
+import {
+  useState,
+  useRef,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+} from "react";
+import "./App.css";
+import {
+  createConversation,
+  createMessage,
+  makeTitle,
+  loadStore,
+  saveStore,
+  formatTime,
+} from "./conversationStore";
+
+// Empty by default: requests go to /api/... and the Vite dev proxy forwards them
+// to FastAPI. Set VITE_API_URL (e.g. http://127.0.0.1:8000) for a separate deployment.
+const API_URL = import.meta.env.VITE_API_URL ?? "";
+
+// Every conversation gets its own session id so the backend keeps separate memory.
+const newSessionId = () => `gcc-web-${crypto.randomUUID()}`;
+
+const suggestions = [
+  {
+    icon: "🗑️",
+    title: "Garbage & Waste",
+    question: "How can I report garbage burning?",
+  },
+  {
+    icon: "🛣️",
+    title: "Roads & Footpaths",
+    question: "How can I report a pothole?",
+  },
+  {
+    icon: "💡",
+    title: "Street Lights",
+    question: "A streetlight is not working. What should I do?",
+  },
+  {
+    icon: "📋",
+    title: "Track Complaint",
+    question: "How can I track my complaint?",
+  },
+];
+
+const MAX_INPUT_HEIGHT = 160;
+
+// Composer placeholder follows the selected response language.
+const PLACEHOLDERS = {
+  en: "Ask about a civic issue...",
+  ta: "குடிமைப் பிரச்சினை பற்றி கேளுங்கள்...",
+  tanglish: "Oru civic issue pathi kelunga...",
+};
+
+function App() {
+  const [store, setStore] = useState(() => loadStore(newSessionId));
+  const [input, setInput] = useState("");
+  const [language, setLanguage] = useState("en");
+  const [pendingIds, setPendingIds] = useState([]);
+  const [errors, setErrors] = useState({});
+  const [confirmDeleteId, setConfirmDeleteId] = useState(null);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+
+  const messagesEndRef = useRef(null);
+  const inputRef = useRef(null);
+  // Synchronous guard against double sends in the same conversation.
+  const pendingRef = useRef(new Set());
+
+  const { conversations, activeId } = store;
+
+  const activeConversation = useMemo(
+    () => conversations.find((item) => item.id === activeId) ?? null,
+    [conversations, activeId]
+  );
+  const messages = useMemo(
+    () => activeConversation?.messages ?? [],
+    [activeConversation]
+  );
+  const loading = pendingIds.includes(activeId);
+  const error = errors[activeId] ?? "";
+
+  // Sidebar list: saved conversations only, newest activity first.
+  const history = useMemo(
+    () =>
+      conversations
+        .filter((item) => item.messages.length > 0)
+        .sort((a, b) => b.updatedAt - a.updatedAt),
+    [conversations]
+  );
+
+  // Persist after every change (including answers that arrive later).
+  useEffect(() => {
+    saveStore(store);
+  }, [store]);
+
+  useEffect(() => {
+    messagesEndRef.current?.scrollIntoView({
+      behavior: "smooth",
+    });
+  }, [messages, loading, activeId]);
+
+  // Auto-grow the textarea up to MAX_INPUT_HEIGHT, then scroll inside it.
+  useLayoutEffect(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${Math.min(el.scrollHeight, MAX_INPUT_HEIGHT)}px`;
+    el.style.overflowY =
+      el.scrollHeight > MAX_INPUT_HEIGHT ? "auto" : "hidden";
+  }, [input]);
+
+  // Close the mobile drawer with Escape.
+  useEffect(() => {
+    if (!sidebarOpen) return;
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setSidebarOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [sidebarOpen]);
+
+  // Update one conversation by id, wherever it is. If it was deleted in the
+  // meantime nothing happens, so late answers never resurrect it.
+  function updateConversation(id, change) {
+    setStore((previous) => ({
+      ...previous,
+      conversations: previous.conversations.map((item) =>
+        item.id === id ? change(item) : item
+      ),
+    }));
+  }
+
+  function setConversationError(id, message) {
+    setErrors((previous) => {
+      const next = { ...previous };
+      if (message) next[id] = message;
+      else delete next[id];
+      return next;
+    });
+  }
+
+  async function sendMessage(text = input) {
+    const question = text.trim();
+
+    if (!question || !activeConversation) return;
+
+    // Remember which conversation started this request.
+    const conversationId = activeConversation.id;
+    const conversationSessionId = activeConversation.sessionId;
+
+    if (pendingRef.current.has(conversationId)) return;
+
+    pendingRef.current.add(conversationId);
+    setPendingIds((previous) => [...previous, conversationId]);
+    setInput("");
+    setConversationError(conversationId, "");
+
+    const userMessage = createMessage("user", question);
+
+    updateConversation(conversationId, (item) => ({
+      ...item,
+      title: item.messages.length === 0 ? makeTitle(question) : item.title,
+      messages: [...item.messages, userMessage],
+      updatedAt: userMessage.timestamp,
+    }));
+
+    try {
+      const response = await fetch(`${API_URL}/api/chat`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          session_id: conversationSessionId,
+          message: question,
+          language,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error(
+          `Backend returned HTTP ${response.status}.`
+        );
+      }
+
+      const data = await response.json();
+
+      const answer =
+        data.answer ??
+        data.response ??
+        data.message ??
+        data.reply;
+
+      if (typeof answer !== "string" || !answer.trim()) {
+        throw new Error(
+          "The backend responded, but no answer was found. Check its response format."
+        );
+      }
+
+      const assistantMessage = createMessage("assistant", answer);
+
+      updateConversation(conversationId, (item) => ({
+        ...item,
+        messages: [...item.messages, assistantMessage],
+        updatedAt: assistantMessage.timestamp,
+      }));
+    } catch (err) {
+      console.error("Chat request failed:", err);
+
+      setConversationError(
+        conversationId,
+        `${err.message} Make sure the backend is running on port 8000 (uvicorn main:app --reload).`
+      );
+    } finally {
+      pendingRef.current.delete(conversationId);
+      setPendingIds((previous) =>
+        previous.filter((id) => id !== conversationId)
+      );
+      // Focus after React re-enables the textarea.
+      setTimeout(() => inputRef.current?.focus(), 0);
+    }
+  }
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    sendMessage();
+  }
+
+  function startNewChat() {
+    // Previous conversations are kept (and keep their backend sessions).
+    const fresh = createConversation(newSessionId());
+
+    setStore((previous) => {
+      const current = previous.conversations.find(
+        (item) => item.id === previous.activeId
+      );
+      // Already on an empty conversation: just reuse it.
+      if (current && current.messages.length === 0) return previous;
+
+      return {
+        conversations: [
+          ...previous.conversations.filter((item) => item.messages.length > 0),
+          fresh,
+        ],
+        activeId: fresh.id,
+      };
+    });
+    setInput("");
+    setConfirmDeleteId(null);
+    setSidebarOpen(false);
+    inputRef.current?.focus();
+  }
+
+  function selectConversation(id) {
+    setStore((previous) => ({
+      conversations: previous.conversations.filter(
+        (item) => item.id === id || item.messages.length > 0
+      ),
+      activeId: id,
+    }));
+    setConfirmDeleteId(null);
+    setSidebarOpen(false);
+  }
+
+  function deleteConversation(id) {
+    const target = conversations.find((item) => item.id === id);
+    if (!target) return;
+
+    // Free the server-side memory of this conversation (existing endpoint).
+    fetch(`${API_URL}/api/session/${target.sessionId}`, {
+      method: "DELETE",
+    }).catch(() => {});
+
+    const fresh = createConversation(newSessionId());
+
+    setStore((previous) => {
+      const remaining = previous.conversations.filter(
+        (item) => item.id !== id
+      );
+      if (previous.activeId !== id) {
+        return { ...previous, conversations: remaining };
+      }
+
+      const next = remaining
+        .filter((item) => item.messages.length > 0)
+        .sort((a, b) => b.updatedAt - a.updatedAt)[0];
+
+      if (next) return { conversations: remaining, activeId: next.id };
+      return { conversations: [fresh], activeId: fresh.id };
+    });
+    setConversationError(id, "");
+    setConfirmDeleteId(null);
+  }
+
+  return (
+    <div className="app-shell">
+      {/* Sidebar */}
+      {sidebarOpen && (
+        <div
+          className="sidebar-backdrop"
+          onClick={() => setSidebarOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+
+      <aside
+        id="app-sidebar"
+        className={`sidebar${sidebarOpen ? " open" : ""}`}
+        aria-label="Sidebar"
+      >
+        <div className="brand">
+          <div className="brand-emblem">G</div>
+
+          <div>
+            <h1>GCC Assist</h1>
+            <p>Public Grievance Support</p>
+          </div>
+        </div>
+
+        <button
+          className="new-chat-button"
+          onClick={startNewChat}
+        >
+          <span>＋</span> New conversation
+        </button>
+
+        <div className="sidebar-section">
+          <span className="sidebar-label">YOUR ASSISTANT</span>
+
+          <div className="sidebar-link active">
+            <span>◉</span>
+            <span>Grievance Assistant</span>
+          </div>
+
+          <div className="sidebar-link">
+            <span>▤</span>
+            <span>Complaint Guidance</span>
+          </div>
+
+          <div className="sidebar-link">
+            <span>⌕</span>
+            <span>Find Information</span>
+          </div>
+        </div>
+
+        <div className="history-section">
+          <span className="sidebar-label">RECENT CONVERSATIONS</span>
+
+          {history.length === 0 ? (
+            <p className="history-empty">
+              Your conversations will appear here.
+            </p>
+          ) : (
+            <ul className="history-list">
+              {history.map((item) => (
+                <li
+                  key={item.id}
+                  className={`history-item${
+                    item.id === activeId ? " active" : ""
+                  }${confirmDeleteId === item.id ? " confirming" : ""}`}
+                >
+                  {confirmDeleteId === item.id ? (
+                    <div className="history-confirm" role="alertdialog" aria-label="Confirm delete">
+                      <span>Delete this conversation?</span>
+                      <div className="history-confirm-actions">
+                        <button
+                          type="button"
+                          className="danger"
+                          onClick={() => deleteConversation(item.id)}
+                        >
+                          Delete
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setConfirmDeleteId(null)}
+                        >
+                          Cancel
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        className="history-select"
+                        onClick={() => selectConversation(item.id)}
+                        aria-current={item.id === activeId ? "true" : undefined}
+                        title={item.title}
+                      >
+                        <span className="history-title">{item.title}</span>
+                        <span className="history-time">
+                          {formatTime(item.updatedAt)}
+                        </span>
+                      </button>
+
+                      <button
+                        type="button"
+                        className="history-delete"
+                        onClick={() => setConfirmDeleteId(item.id)}
+                        aria-label={`Delete conversation: ${item.title}`}
+                      >
+                        ×
+                      </button>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        <div className="sidebar-bottom">
+          <div className="status-indicator">
+            <span className="status-dot" />
+            <span>Knowledge Assistant</span>
+          </div>
+
+          <p className="sidebar-disclaimer">
+            Information is provided using the configured
+            grievance knowledge base.
+          </p>
+        </div>
+      </aside>
+
+      {/* Main chat area */}
+      <main className="main-panel">
+        <header className="topbar">
+          <div className="mobile-brand">
+            <button
+              type="button"
+              className="menu-button"
+              onClick={() => setSidebarOpen((open) => !open)}
+              aria-label="Open conversation history"
+              aria-expanded={sidebarOpen}
+              aria-controls="app-sidebar"
+            >
+              ☰
+            </button>
+            <div className="brand-emblem small">G</div>
+            <span>GCC Assist</span>
+          </div>
+
+          <div className="topbar-context">
+            <span className="context-dot" />
+            GCC Public Grievance Redressal
+          </div>
+
+          <label className="language-control">
+            <span>Language</span>
+
+            <select
+              value={language}
+              onChange={(event) =>
+                setLanguage(event.target.value)
+              }
+              aria-label="Response language"
+            >
+              <option value="en">English</option>
+              <option value="ta">தமிழ்</option>
+              <option value="tanglish">Tanglish</option>
+            </select>
+          </label>
+        </header>
+
+        <section className="chat-area">
+          {messages.length === 0 ? (
+            <div className="welcome-screen">
+              <div className="welcome-symbol">
+                <span>G</span>
+                <span className="welcome-spark">✳</span>
+              </div>
+
+              <div className="eyebrow">
+                YOUR CIVIC INFORMATION ASSISTANT
+              </div>
+
+              <h2>
+                How can we help
+                <br />
+                <span>your neighbourhood?</span>
+              </h2>
+
+              <p className="welcome-description">
+                Ask questions about civic grievances, complaint
+                procedures, and the information available in the
+                GCC knowledge base.
+              </p>
+
+              <div className="suggestions-heading">
+                <span>EXPLORE TOPICS</span>
+                <span className="suggestions-line" />
+              </div>
+
+              <div className="suggestion-grid">
+                {suggestions.map((item) => (
+                  <button
+                    className="suggestion-card"
+                    key={item.title}
+                    onClick={() => sendMessage(item.question)}
+                    disabled={loading}
+                  >
+                    <span className="suggestion-icon">
+                      {item.icon}
+                    </span>
+
+                    <span className="suggestion-copy">
+                      <strong>{item.title}</strong>
+                      <span>{item.question}</span>
+                    </span>
+
+                    <span className="suggestion-arrow">
+                      ↗
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <div className="conversation">
+              <div className="conversation-heading">
+                <span>CONVERSATION</span>
+
+                <button onClick={startNewChat}>
+                  New chat
+                </button>
+              </div>
+
+              {messages.map((message) => (
+                <article
+                  className={`message-row ${message.role}`}
+                  key={message.id}
+                >
+                  <div
+                    className={`message-avatar ${message.role}`}
+                  >
+                    {message.role === "assistant" ? "G" : "Y"}
+                  </div>
+
+                  <div className="message-body">
+                    <div className="message-author">
+                      {message.role === "assistant"
+                        ? "GCC Assist"
+                        : "You"}
+                    </div>
+
+                    <div className="message-content">
+                      {message.content}
+                    </div>
+                  </div>
+                </article>
+              ))}
+
+              {loading && (
+                <div className="message-row assistant">
+                  <div className="message-avatar assistant">
+                    G
+                  </div>
+
+                  <div className="message-body">
+                    <div className="message-author">
+                      GCC Assist
+                    </div>
+
+                    <div className="typing-indicator">
+                      <span />
+                      <span />
+                      <span />
+                      <p>Looking through the knowledge base…</p>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              <div ref={messagesEndRef} />
+            </div>
+          )}
+
+          {error && (
+            <div className="error-banner" role="alert">
+              <strong>Unable to get a response</strong>
+              <span>{error}</span>
+              <button
+                onClick={() => setConversationError(activeId, "")}
+              >
+                Dismiss
+              </button>
+            </div>
+          )}
+        </section>
+
+        {/* Message input */}
+        <footer className="composer-area">
+          <form
+            className="composer"
+            onSubmit={handleSubmit}
+          >
+            <textarea
+              ref={inputRef}
+              value={input}
+              onChange={(event) =>
+                setInput(event.target.value)
+              }
+              placeholder={PLACEHOLDERS[language]}
+              lang={language === "ta" ? "ta" : "en"}
+              aria-label="Your question"
+              rows={1}
+              disabled={loading}
+              onKeyDown={(event) => {
+                if (
+                  event.key === "Enter" &&
+                  !event.shiftKey
+                ) {
+                  event.preventDefault();
+                  handleSubmit(event);
+                }
+              }}
+            />
+
+            <button
+              className="send-button"
+              type="submit"
+              disabled={!input.trim() || loading}
+              aria-label="Send message"
+            >
+              {loading ? "…" : "↑"}
+            </button>
+          </form>
+
+          <div className="composer-hint">
+            <span>
+              AI-generated responses may need verification
+              against official GCC information.
+            </span>
+
+            <span>Powered by Qwen AI</span>
+          </div>
+        </footer>
+      </main>
+    </div>
+  );
+}
+
+export default App;
