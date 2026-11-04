@@ -1,0 +1,2788 @@
+[
+  {
+    "faq_id": "FAQ_001",
+    "category": "General PGR FAQs",
+    "subcategory": null,
+    "question": "Can I raise a complaint without a photo?",
+    "answer": "Yes, but uploading a photo helps officials understand the issue better.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "photo upload",
+      "complaint without photo",
+      "grievance attachment",
+      "pgr photo"
+    ]
+  },
+  {
+    "faq_id": "FAQ_002",
+    "category": "General PGR FAQs",
+    "subcategory": null,
+    "question": "How do I know who is handling my complaint?",
+    "answer": "After submission, you will receive officer details in the app or via WhatsApp.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "complaint officer",
+      "track officer",
+      "officer contact",
+      "pgr tracking"
+    ]
+  },
+  {
+    "faq_id": "FAQ_003",
+    "category": "General PGR FAQs",
+    "subcategory": null,
+    "question": "What if my complaint is not resolved?",
+    "answer": "You can escalate by re-opening the complaint through the same channel.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "reopen complaint",
+      "escalate complaint",
+      "unresolved issue",
+      "grievance escalation"
+    ]
+  },
+  {
+    "faq_id": "FAQ_004",
+    "category": "General PGR FAQs",
+    "subcategory": null,
+    "question": "Is there any helpline?",
+    "answer": "Yes. You can call 1913 or visit your nearest ward office.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "helpline number",
+      "1913 helpline",
+      "ward office contact",
+      "pgr helpline"
+    ]
+  },
+  {
+    "faq_id": "FAQ_005",
+    "category": "General PGR FAQs",
+    "subcategory": null,
+    "question": "Can I lodge a complaint for another location?",
+    "answer": "Yes, you can mark any location on the map while lodging your complaint.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "other location complaint",
+      "change location",
+      "map complaint location",
+      "grievance location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_006",
+    "category": "Water / Electricity",
+    "subcategory": null,
+    "question": "There is no drinking water supply in our area. How can I report this?",
+    "answer": "We regret the inconvenience caused due to the disruption in water supply. You may kindly raise a complaint through the Public Grievance System (PGS) using the Namma Chennai App, website, whatsapp chat bot or by visiting your nearest ward office. Once your grievance is registered, the concerned Assistant Engineer (Water Supply) will inspect the issue, and the required rectification (such as valve operation, pipeline flushing, or pump station repair) will be carried out at the earliest. Your grievance will be tracked, and you will receive timely updates through SMS or app notifications.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "drinking water supply",
+      "no water supply",
+      "water disruption",
+      "water complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_007",
+    "category": "Water / Electricity",
+    "subcategory": null,
+    "question": "The water pressure in our area is very low. Can GCC improve it?",
+    "answer": "Thank you for bringing this to our attention. You can lodge this issue under the Water / Electricity category in the PGS system. Kindly provide your location and the timing during which low pressure is observed. Our technical team will verify the pressure levels and check for any line blockages or valve adjustments required. Suitable measures will be taken to restore normal water pressure.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "low water pressure",
+      "water supply pressure",
+      "water pipeline issue",
+      "water",
+      "pressure"
+    ]
+  },
+  {
+    "faq_id": "FAQ_008",
+    "category": "Water / Electricity",
+    "subcategory": null,
+    "question": "There is a water pipeline leakage on our street. What should I do?",
+    "answer": "Leakage in pipelines can lead to water loss and contamination. Please raise this issue on the Public Grievance System (PGS) under the “Water / Electricity” section, providing a clear description and location details. Our field staff will attend the site, inspect the leakage point, and initiate repair works such as joint sealing or pipe replacement. Emergency leakages are prioritized and resolved on the same day.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "water pipeline leakage",
+      "pipe leak",
+      "water leakage complaint",
+      "pipeline repair"
+    ]
+  },
+  {
+    "faq_id": "FAQ_009",
+    "category": "Water / Electricity",
+    "subcategory": null,
+    "question": "Street lights are not functioning on our road. Whom should we inform?",
+    "answer": "We apologize for the inconvenience. You are requested to file a complaint under “Water / Electricity” > Street Light issue via the PGS system. You may also attach a photo or pinpoint the location using the Namma Chennai App. After registration, our electrical maintenance team will inspect the lights and replace any faulty bulbs, switches, or cables. Most complaints are resolved within 48 hours of reporting.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "street light not working",
+      "faulty street light",
+      "street light complaint",
+      "non burning street light"
+    ]
+  },
+  {
+    "faq_id": "FAQ_010",
+    "category": "Water / Electricity",
+    "subcategory": null,
+    "question": "There is an electric pole tilted dangerously near our house. What is the process to report it?",
+    "answer": "For safety-related concerns like a tilted or damaged electric pole, kindly submit a complaint through the PGS portal with the location and a photo if possible. Our Electrical Department will assess the severity and coordinate with TANGEDCO, if required, for urgent rectification or replacement to ensure public safety.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "electric",
+      "pole",
+      "tilted",
+      "dangerously",
+      "near"
+    ]
+  },
+  {
+    "faq_id": "FAQ_011",
+    "category": "Water / Electricity",
+    "subcategory": null,
+    "question": "We experience frequent power fluctuations in our area. Can GCC help?",
+    "answer": "While power supply falls under the purview of TANGEDCO, you can still raise a concern through the PGS system, and we will forward your complaint to the appropriate authority with a follow-up. Please ensure to provide the location and time pattern of fluctuations so it can be properly investigated.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "experience",
+      "frequent",
+      "power",
+      "fluctuations",
+      "area"
+    ]
+  },
+  {
+    "faq_id": "FAQ_012",
+    "category": "Health",
+    "subcategory": null,
+    "question": "There are a lot of mosquitoes in our locality. What can be done to control them?",
+    "answer": "Thank you for reporting this. To ensure effective mosquito control, please lodge a complaint under the \"Health\" category in the Public Grievance System (PGS) via the Namma Chennai App or website. Once the complaint is received, the Vector Control Team will be deployed to your area to carry out fogging, source reduction (removal of breeding sources), and larvicide spraying. Follow-up visits will also be conducted if needed.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "mosquito control",
+      "fogging request",
+      "larvicide spray",
+      "mosquito breeding",
+      "vector control"
+    ]
+  },
+  {
+    "faq_id": "FAQ_013",
+    "category": "Health",
+    "subcategory": null,
+    "question": "A dead animal has been lying on the street for more than a day. Whom should I contact?",
+    "answer": "We understand this is a matter of public hygiene. Please register a complaint under the “Health” category in the PGS system. Provide the exact location and, if possible, attach a photo. Our Sanitary Inspector will arrange for the immediate removal and scientific disposal of the carcass to prevent health risks or foul odours.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "dead animal removal",
+      "carcass disposal",
+      "sanitary inspector",
+      "stray animal carcass"
+    ]
+  },
+  {
+    "faq_id": "FAQ_014",
+    "category": "Health",
+    "subcategory": null,
+    "question": "An unauthorized roadside eatery in our area is operating in unhygienic conditions. What can I do?",
+    "answer": "Such concerns can be raised under the Health section of the Public Grievance System (PGS). Kindly share details such as location and time of operation. Upon receipt of the complaint, our Public Health Officer will inspect the premises. If the establishment violates food safety or sanitation norms, notices will be issued and appropriate action taken under the Tamil Nadu Public Health Act.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "unhygienic food",
+      "roadside eatery complaint",
+      "food safety inspection",
+      "hotel hygiene"
+    ]
+  },
+  {
+    "faq_id": "FAQ_015",
+    "category": "Health",
+    "subcategory": null,
+    "question": "Garbage is being openly dumped near our residence, causing bad smell and mosquito breeding. How do I report this?",
+    "answer": "Please register this issue in the PGS under the 'Health' or 'Garbage' category, depending on the primary concern. Our Sanitary Officer will be alerted to ensure proper removal of waste and take preventive measures like spraying disinfectants or installing warning signage to prevent future dumping.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "mosquito control",
+      "fogging request",
+      "larvicide spray",
+      "mosquito breeding",
+      "vector control"
+    ]
+  },
+  {
+    "faq_id": "FAQ_016",
+    "category": "Health",
+    "subcategory": null,
+    "question": "Stray dogs in our area are aggressive and pose a danger to the public. What is the process to report?",
+    "answer": "Animal control is an important part of public health. Please raise a complaint in the PGS system under the ‘Health’ category. Mention the number of dogs and the area where the issue is recurring. Our Animal Birth Control (ABC) team will conduct a field inspection and carry out sterilization and vaccination as per standard procedures. Immediate threats will be handled on priority.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "stray dog menace",
+      "dog sterilization",
+      "animal birth control",
+      "aggressive dogs"
+    ]
+  },
+  {
+    "faq_id": "FAQ_017",
+    "category": "Health",
+    "subcategory": null,
+    "question": "There’s an overflowing sewage issue that is affecting the nearby houses. Can GCC help?",
+    "answer": "For sewage-related health concerns, kindly raise the complaint through the PGS system under the 'Health' category. We will coordinate with the concerned departments (like CMWSSB) and send a field team to rectify the issue and sanitize the area if required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "overflowing sewage",
+      "sewage leak",
+      "drainage overflow",
+      "cmwssb sewage"
+    ]
+  },
+  {
+    "faq_id": "FAQ_018",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "The public toilet near our street is not being cleaned regularly. Whom should I contact?",
+    "answer": "Thank you for bringing this to our attention. Please lodge a complaint under the “Public Toilet” category using any of the following platforms:\nWhatsApp Chatbot (GCC Official Number)\nNamma Chennai App\nGCC Public Grievance System (PGS) at www.chennaicorporation.gov.in\nOnce the complaint is registered, our Sanitary Officer will assign the cleaning contractor to carry out immediate cleaning and ensure regular maintenance going forward.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_019",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "The public toilet in our area is locked or inaccessible. Can GCC fix this?",
+    "answer": "Yes, we will look into this. Kindly raise a complaint under the “Public Toilet” section via WhatsApp, the app, or the PGS portal. Our field staff will inspect the location, and if the toilet is locked or closed during working hours, it will be reopened and accessibility ensured for the public.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_020",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "There is no water or electricity supply in the public toilet. How to report it?",
+    "answer": "You may report this issue under the “Public Toilet” category on the Namma Chennai App, PGS portal, or through WhatsApp. Our Zonal Maintenance Team will restore the water supply and fix the electrical issue by coordinating with the concerned department (Electrical/Metro Water) as required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_021",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "The toilet near the bus stand is being misused and is very unhygienic. What can be done?",
+    "answer": "Misuse and unhygienic conditions can be reported through WhatsApp or the App under the “Public Toilet” category. Our enforcement and health teams will take action by increasing cleaning frequency, adding signage, or posting a caretaker if needed.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_022",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "Can the GCC install a public toilet in our locality where none exists currently?",
+    "answer": "We welcome your suggestion. You can submit a request through WhatsApp, Namma Chennai App, or the PGS portal under the “Public Toilet” category. The location will be reviewed by the Engineering and Public Health Departments, and if feasible, it will be included in future infrastructure planning.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_023",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage is not being collected regularly from our street. How can I report this?",
+    "answer": "We regret the inconvenience. You may raise a complaint under the “Garbage” category through any of the following platforms:\nWhatsApp Chatbot (GCC Official Number)\nNamma Chennai App\nPGS portal – www.chennaicorporation.gov.in\nOur Sanitary Inspector will be directed to the location to verify and ensure that the conservancy worker or waste collection team resumes regular garbage collection in your area.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_024",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage is being dumped in an open space illegally. What should I do?",
+    "answer": "Illegal dumping is a serious civic concern. Please report it via the PGS portal, WhatsApp, or Namma Chennai App under the “Garbage” category. The area will be cleaned, and our enforcement wing will issue warnings or fines to those responsible. Preventive signage or barriers may also be installed if the problem persists.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "illegal garbage dumping",
+      "open dumping",
+      "waste enforcement",
+      "garbage fine"
+    ]
+  },
+  {
+    "faq_id": "FAQ_025",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Overflowing bins are causing a foul smell and attracting animals. How do I complain?",
+    "answer": "Kindly report the issue through the PGS system, WhatsApp, or the Namma Chennai App under the “Garbage” category. Once registered, our zonal cleaning team will immediately clear the garbage and sanitize the location. The frequency of collection may also be revised if required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "overflowing",
+      "bins",
+      "causing",
+      "foul",
+      "smell"
+    ]
+  },
+  {
+    "faq_id": "FAQ_026",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "My apartment doesn't get door-to-door waste collection. Can GCC arrange this?",
+    "answer": "Yes, you can raise a request via WhatsApp or the App under the “Garbage” category with location details. Our Sanitary Officer will inspect the area and assign a conservancy worker or coordinate with the local waste collection contractor to start door-to-door collection.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "door to door garbage",
+      "waste collection request",
+      "conservancy worker",
+      "garbage collector"
+    ]
+  },
+  {
+    "faq_id": "FAQ_027",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "There is no proper segregation of waste in our street. What can GCC do?",
+    "answer": "Please report this under the “Garbage” category using WhatsApp or the Namma Chennai App. Our team will issue awareness to residents and workers about segregation of biodegradable and non-biodegradable waste and ensure implementation with the help of local volunteers or sanitary workers.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "waste segregation",
+      "source segregation",
+      "biodegradable waste",
+      "garbage sorting"
+    ]
+  },
+  {
+    "faq_id": "FAQ_028",
+    "category": "Strom Water Drain",
+    "subcategory": null,
+    "question": "The storm water drain near our house is clogged and causing water stagnation. How do I report this?",
+    "answer": "Thank you for reporting the issue. You can raise a complaint under the “Storm Water Drains” category via:\nWhatsApp Chatbot (GCC Official Number)\nNamma Chennai App\nPGS Portal – www.chennaicorporation.gov.in\nOur Storm Water Drain (SWD) maintenance team will be deployed to inspect and clear the blockage, ensuring smooth flow of rainwater.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "clogged storm water drain",
+      "swd repair",
+      "rainwater stagnation",
+      "drain cleaning",
+      "flooding complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_029",
+    "category": "Strom Water Drain",
+    "subcategory": null,
+    "question": "The storm water drain near our street is damaged or broken. Can GCC repair it?",
+    "answer": "Yes. Please lodge a complaint under the “Storm Water Drains” category using WhatsApp, the App, or the PGS portal. Our Engineering Department will inspect the damage, and necessary repair or reconstruction work will be taken up on priority, especially ahead of the monsoon season.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "clogged storm water drain",
+      "swd repair",
+      "rainwater stagnation",
+      "drain cleaning",
+      "flooding complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_030",
+    "category": "Strom Water Drain",
+    "subcategory": null,
+    "question": "There is no storm water drain in our street, and rainwater accumulates during monsoon. Whom should I approach?",
+    "answer": "You may submit a request under the “Storm Water Drains” category stating the street name and the problem. Our team will conduct a feasibility survey. If found necessary, the proposal will be included in upcoming infrastructure development plans or disaster preparedness projects.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "clogged storm water drain",
+      "swd repair",
+      "rainwater stagnation",
+      "drain cleaning",
+      "flooding complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_031",
+    "category": "Strom Water Drain",
+    "subcategory": null,
+    "question": "Waste materials and plastic are dumped inside the storm water drains. What should I do?",
+    "answer": "Improper disposal of waste into storm water drains is a violation. Please report this under the “Storm Water Drains” category on WhatsApp or through the PGS portal. Our field team will clean the drain and install awareness signage if required. In repeated cases, penalties may be issued to offenders.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_032",
+    "category": "Strom Water Drain",
+    "subcategory": null,
+    "question": "The newly constructed storm water drain is not properly aligned and causes flooding. Can this be fixed?",
+    "answer": "Thank you for highlighting the issue. You may raise this under the “Storm Water Drains” category with location details and photos (if possible). The Engineering Department will assess the construction quality and gradient. Corrective measures like realignment or additional catch pits will be taken to prevent flooding.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "clogged storm water drain",
+      "swd repair",
+      "rainwater stagnation",
+      "drain cleaning",
+      "flooding complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_033",
+    "category": "General",
+    "subcategory": null,
+    "question": "A shop has encroached onto the footpath. Can GCC remove it?",
+    "answer": "Yes. Kindly report this under “Encroachment” via WhatsApp or PGS. Our Enforcement Wing will inspect the site and initiate removal under the Chennai City Municipal Corporation Act.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "footpath encroachment",
+      "shop encroachment",
+      "unauthorized structure removal",
+      "enforcement wing"
+    ]
+  },
+  {
+    "faq_id": "FAQ_034",
+    "category": "General",
+    "subcategory": null,
+    "question": "My marriage assistance application is pending.",
+    "answer": "Use the General > Moovalur Thirumana Thittam subcategory to lodge your complaint. The Welfare Officer will verify eligibility and application status and contact you accordingly.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "marriage",
+      "assistance",
+      "application",
+      "pending"
+    ]
+  },
+  {
+    "faq_id": "FAQ_035",
+    "category": "General",
+    "subcategory": null,
+    "question": "I'm facing a delay in getting my trade license certificate.",
+    "answer": "Please raise the issue under this subcategory. Relevant departments (Revenue/Trade License) will track your application and expedite processing.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_036",
+    "category": "General",
+    "subcategory": null,
+    "question": "Drainage construction in our street is taking too long.",
+    "answer": "Register your concern under “General > Slow Progress of Work.” The Engineering Department will review the contractor's schedule and take necessary action to speed up work.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "clogged storm water drain",
+      "swd repair",
+      "rainwater stagnation",
+      "drain cleaning",
+      "flooding complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_037",
+    "category": "General",
+    "subcategory": null,
+    "question": "Recently laid roads are already damaged.",
+    "answer": "Please file a complaint under this subcategory. The Engineering team will inspect the site, verify the contractor’s compliance, and initiate rectification measures if necessary.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_038",
+    "category": "General",
+    "subcategory": null,
+    "question": "Illegal banners and hoardings are blocking visibility.",
+    "answer": "Report such cases under this subcategory. The enforcement team will remove unauthorized displays and penalize violators as per GCC advertising rules.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "illegal",
+      "banners",
+      "hoardings",
+      "blocking",
+      "visibility"
+    ]
+  },
+  {
+    "faq_id": "FAQ_039",
+    "category": "General",
+    "subcategory": null,
+    "question": "The pedestrian subway near our area is waterlogged.",
+    "answer": "Log the issue under this subcategory. A joint inspection will be conducted, and maintenance or pumping actions will be initiated.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pedestrian",
+      "subway",
+      "near",
+      "area",
+      "waterlogged"
+    ]
+  },
+  {
+    "faq_id": "FAQ_040",
+    "category": "General",
+    "subcategory": null,
+    "question": "We need food assistance for a group of migrant workers.",
+    "answer": "Please report under this subcategory. Our Relief Wing / Zonal Officers will assess the requirement and arrange food distribution in coordination with NGOs if necessary.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "unhygienic food",
+      "roadside eatery complaint",
+      "food safety inspection",
+      "hotel hygiene"
+    ]
+  },
+  {
+    "faq_id": "FAQ_041",
+    "category": "General",
+    "subcategory": null,
+    "question": "Due to flooding, our area needs a relief shelter.",
+    "answer": "Report urgently through WhatsApp, App, or PGS under this subcategory. GCC will activate the nearest relief camp and provide basic amenities such as food, shelter, and medical support.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "flooding",
+      "area",
+      "needs",
+      "relief",
+      "shelter"
+    ]
+  },
+  {
+    "faq_id": "FAQ_042",
+    "category": "Street Light",
+    "subcategory": "Non-burning of Street Lights)",
+    "question": "The street light in our area is not working. How can I report it?",
+    "answer": "You can register this complaint under “Street Light > Non-burning of Street Lights” via:\nWhatsApp Chatbot\nNamma Chennai App\nOur electrical maintenance team will inspect and restore the lighting at the earliest.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "street light not working",
+      "faulty street light",
+      "street light complaint",
+      "non burning street light"
+    ]
+  },
+  {
+    "faq_id": "FAQ_043",
+    "category": "Street Light",
+    "subcategory": "Electric shock due to street light)",
+    "question": "There is an electric shock when touching the street light pole near our house. What should we do immediately?",
+    "answer": "This is an emergency. Please report it immediately under “Street Light > Electric shock due to street light.” Our electrical safety team will attend to it on a priority basis, and necessary safety measures will be taken to prevent any harm.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "electric shock",
+      "street light pole shock",
+      "pole safety hazard",
+      "electrical danger"
+    ]
+  },
+  {
+    "faq_id": "FAQ_044",
+    "category": "Street Light",
+    "subcategory": "Damage to the Electric Pole)",
+    "question": "The electric pole is damaged and poses a safety hazard. How do I complain?",
+    "answer": "You may lodge a complaint under “Street Light > Damage to the Electric Pole.”\nThe concerned team will inspect the pole condition, and repair or replacement will be carried out in coordination with TANGEDCO if required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "electric",
+      "pole",
+      "damaged",
+      "poses",
+      "safety"
+    ]
+  },
+  {
+    "faq_id": "FAQ_045",
+    "category": "Street Light",
+    "subcategory": "New Street Lights)",
+    "question": "Our street does not have any street lights. Can GCC install new lights?",
+    "answer": "Yes. Please file a request under “Street Light > New Street Lights” with exact location details. Our Engineering Department will conduct a feasibility study, and based on requirement and availability of budget, new lights will be installed in upcoming phases.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "new street light request",
+      "street light installation",
+      "dark street lighting",
+      "street",
+      "does"
+    ]
+  },
+  {
+    "faq_id": "FAQ_046",
+    "category": "Street Light",
+    "subcategory": "Shifting of Street Light Pole)",
+    "question": "We request to shift the current street light pole due to obstruction. How can we raise this?",
+    "answer": "You may submit this under “Street Light > Shifting of Street Light Pole.”\nThe request will be reviewed by the concerned division and forwarded for technical approval and realignment if valid.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "street light complaint",
+      "street lighting issue",
+      "electrical maintenance",
+      "request",
+      "shift"
+    ]
+  },
+  {
+    "faq_id": "FAQ_047",
+    "category": "Street Light",
+    "subcategory": "Overhead cable wires running in a haphazard manner)",
+    "question": "Overhead electrical wires in our street are tangled and hanging dangerously. Can this be fixed?",
+    "answer": "Yes. Report the issue under “Street Light > Overhead Cable Wires Running in a Haphazard Manner.” The GCC team, in coordination with utility providers like TANGEDCO and private operators, will realign or secure the cables safely.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "overhead",
+      "electrical",
+      "wires",
+      "street",
+      "tangled"
+    ]
+  },
+  {
+    "faq_id": "FAQ_048",
+    "category": "Street Light",
+    "subcategory": "Burning of Street Light in Daytime)",
+    "question": "The street light in our street remains on even during the day. What is the reason?",
+    "answer": "This may be due to a photocell or timer malfunction. Please raise the issue under “Street Light > Burning of Street Light in Daytime.” The electrical team will reset or replace the control device to ensure automatic operation resumes.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "street light complaint",
+      "street lighting issue",
+      "electrical maintenance",
+      "street",
+      "light"
+    ]
+  },
+  {
+    "faq_id": "FAQ_049",
+    "category": "Street Light",
+    "subcategory": "Inadequate light in a particular location or spot/ dark spots)",
+    "question": "Our area is very dark at night due to inadequate lighting. Can this be improved?",
+    "answer": "Yes. Please report this under “Street Light > Inadequate Light in a Particular Location or Spot.” The request will be evaluated, and high-mast lights, additional poles, or higher wattage fixtures may be considered based on site conditions.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "area",
+      "dark",
+      "night",
+      "inadequate",
+      "lighting"
+    ]
+  },
+  {
+    "faq_id": "FAQ_050",
+    "category": "Parks & Playfields",
+    "subcategory": "Removal of Fallen Trees)",
+    "question": "A tree has fallen inside the park or on the road. Whom should I contact?",
+    "answer": "Please raise a complaint under “Parks & Playground > Removal of Fallen Trees.”\nOur horticulture and field teams will promptly visit the location and safely remove the fallen tree.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_051",
+    "category": "Parks & Playfields",
+    "subcategory": "Complaints Regarding Park)",
+    "question": "The park in our area is not well maintained. How can we report this?",
+    "answer": "You can report this under “Parks & Playground > Complaints Regarding Park.”\nIssues like damaged benches, poor cleanliness, or overgrown plants will be addressed by our maintenance team.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "park",
+      "area",
+      "well",
+      "maintained",
+      "report"
+    ]
+  },
+  {
+    "faq_id": "FAQ_052",
+    "category": "Parks & Playfields",
+    "subcategory": "Complaints Regarding Playground)",
+    "question": "The playground near our area is damaged or unusable. Where do I complain?",
+    "answer": "Please register your issue under “Parks & Playground > Complaints Regarding Playground.” GCC will inspect and take necessary action for safety, leveling, and cleanliness of the playground.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "playground",
+      "near",
+      "area",
+      "damaged",
+      "unusable"
+    ]
+  },
+  {
+    "faq_id": "FAQ_053",
+    "category": "Parks & Playfields",
+    "subcategory": "Complaints Regarding Centre Median)",
+    "question": "There’s a problem with the center median near the park area. What should I do?",
+    "answer": "Raise your concern under “Parks & Playground > Complaints Regarding Centre Median.” Our garden and civil teams will assess and fix issues related to maintenance, damage, or beautification.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "theres",
+      "problem",
+      "center",
+      "median",
+      "near"
+    ]
+  },
+  {
+    "faq_id": "FAQ_054",
+    "category": "Parks & Playfields",
+    "subcategory": "Complaints Regarding Traffic Island)",
+    "question": "The traffic island in our junction is unclean or poorly maintained. Can I report it?",
+    "answer": "Yes. Lodge a complaint under “Parks & Playground > Complaints Regarding Traffic Island.” The horticulture team will address problems such as overgrowth, lack of greenery, or maintenance lapses.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "traffic",
+      "island",
+      "junction",
+      "unclean",
+      "poorly"
+    ]
+  },
+  {
+    "faq_id": "FAQ_055",
+    "category": "Parks & Playfields",
+    "subcategory": "Unauthorized Tree Cutting)",
+    "question": "Someone is cutting trees without permission in our neighborhood. What should I do?",
+    "answer": "Please report immediately under “Parks & Playground > Unauthorized Tree Cutting.”\nGCC takes unauthorized tree cutting seriously and will initiate action after verification.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "someone",
+      "cutting",
+      "trees",
+      "without",
+      "permission"
+    ]
+  },
+  {
+    "faq_id": "FAQ_056",
+    "category": "Parks & Playfields",
+    "subcategory": "Obstruction of Trees)",
+    "question": "Trees are blocking pathways or encroaching into roads. Can this be cleared?",
+    "answer": "Yes. Submit a request under “Parks & Playground > Obstruction of Trees.”\nOur team will trim or clear obstructing branches after field inspection.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_057",
+    "category": "Parks & Playfields",
+    "subcategory": "Cleanliness in Parks)",
+    "question": "The park is not clean and littered. How can this be resolved?",
+    "answer": "File a complaint under “Parks & Playground > Cleanliness in Parks.”\nThe sanitation department will be alerted to clean and restore the park environment.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "park",
+      "clean",
+      "littered",
+      "this",
+      "resolved"
+    ]
+  },
+  {
+    "faq_id": "FAQ_058",
+    "category": "Parks & Playfields",
+    "subcategory": "Greenery in Parks)",
+    "question": "Our park lacks proper greenery. Can new plants be added?",
+    "answer": "Yes. Raise a request under “Parks & Playground > Greenery in Parks.”\nGCC will assess and plan for plantation drives or green coverage improvement.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "park",
+      "lacks",
+      "proper",
+      "greenery",
+      "plants"
+    ]
+  },
+  {
+    "faq_id": "FAQ_059",
+    "category": "Parks & Playfields",
+    "subcategory": null,
+    "question": "The play equipment in the park is broken or missing. How do I report?",
+    "answer": "(Subcategory: Play Equipment)\nSelect “Parks & Playground > Play Equipment” and submit your complaint.\nOur team will repair or replace damaged equipment to ensure children's safety.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "play",
+      "equipment",
+      "park",
+      "broken",
+      "missing"
+    ]
+  },
+  {
+    "faq_id": "FAQ_060",
+    "category": "Parks & Playfields",
+    "subcategory": "Opening and Closing Hours)",
+    "question": "The park is not opened/closed on time. What can I do?",
+    "answer": "Report this issue under “Parks & Playground > Opening and Closing Hours.”\nThe park caretaker will be instructed to strictly follow the prescribed schedule.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "park",
+      "openedclosed",
+      "time"
+    ]
+  },
+  {
+    "faq_id": "FAQ_061",
+    "category": "Parks & Playfields",
+    "subcategory": "Toilets in Parks)",
+    "question": "There are no toilets in the park or the toilets are unusable. Whom should I approach?",
+    "answer": "Lodge your complaint under “Parks & Playground > Toilets in Parks.”\nToilet availability and sanitation will be reviewed and corrected by GCC officials.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_062",
+    "category": "Parks & Playfields",
+    "subcategory": "Non-functional Lights / No Lights in Parks)",
+    "question": "There are no lights or the lights are not working inside the park. How can I raise this?",
+    "answer": "Submit your complaint under “Parks & Playground > Non-functional Lights / No Lights in Parks.” The electrical team will check the connection, timers, and repair or replace fixtures as needed.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "lights",
+      "working",
+      "inside",
+      "park"
+    ]
+  },
+  {
+    "faq_id": "FAQ_063",
+    "category": "Parks & Playfields",
+    "subcategory": "Safety in Parks / Playgrounds)",
+    "question": "The park or playground feels unsafe at night. Can this be addressed?",
+    "answer": "Yes. Please report this under “Parks & Playground > Safety in Parks / Playgrounds.”\nYour concern will be shared with local law enforcement and appropriate measures like lighting or watchmen deployment may be considered.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "park",
+      "playground",
+      "feels",
+      "unsafe",
+      "night"
+    ]
+  },
+  {
+    "faq_id": "FAQ_064",
+    "category": "Parks & Playfields",
+    "subcategory": "Women Related Safety Issues in Parks)",
+    "question": "Women feel unsafe using the park in the evenings. Can security be improved?",
+    "answer": "Safety is a priority. Raise your concern under “Parks & Playground > Women Related Safety Issues in Parks.”\nYour complaint will be reviewed, and measures such as security presence, lighting, or surveillance may be taken up.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "women",
+      "feel",
+      "unsafe",
+      "using",
+      "park"
+    ]
+  },
+  {
+    "faq_id": "FAQ_065",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "Why is the public toilet in my area always closed or locked?",
+    "answer": "We regret the inconvenience caused. Public toilets should remain open during designated hours. You may kindly raise a complaint through the GCC Public Grievance Redressal System (PGS) or WhatsApp, so our field officers can inspect and take necessary action promptly.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_066",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "The toilet near the market is very dirty and smells bad. What can be done?",
+    "answer": "Thank you for highlighting this concern. Cleanliness of public toilets is a top priority. Please register your complaint through PGS or WhatsApp with the location details. Our sanitation team will be deployed for immediate cleaning and supervision.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_067",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "Why are we charged for using certain public toilets even when they are unhygienic?",
+    "answer": "Public toilets marked for free usage must not collect any fee. If any unauthorized charges are being collected, you can report this through PGS or WhatsApp. We will initiate an inspection and take corrective steps including penalties if required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_068",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "The toilet at the bus stand has no water supply. How can this be fixed?",
+    "answer": "We apologize for the inconvenience. Lack of water supply affects hygiene and usage. Please register a complaint on PGS or WhatsApp with the exact location. The issue will be resolved at the earliest by our engineering team.\nThere are broken urinals and damaged doors in the toilet near our locality.\nThank you for reporting. Damaged infrastructure will be repaired under our maintenance schedule. Kindly file your complaint via PGS or WhatsApp for faster redressal by our electrical/civil engineering department.\nThere is no dustbin in the public toilet, leading to waste accumulation.\nEvery public toilet should be equipped with functional dustbins. Please report the issue via PGS portal or WhatsApp, and we will ensure dustbins are placed and maintained regularly.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "drinking water supply",
+      "no water supply",
+      "water disruption",
+      "water complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_069",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "Illegal activities are happening around the public toilet. How can this be addressed?",
+    "answer": "Public safety is important to us. Any suspicious or illegal activities around toilets can be immediately reported to us through PGS or WhatsApp. We will coordinate with the concerned enforcement departments and local police to take necessary action.\nThere are no lights in the public toilet, making it unsafe at night.\nWe appreciate your concern. Adequate lighting is essential for safety. Kindly raise a complaint through PGS or WhatsApp, and our electrical team will inspect and install/repair lights as needed.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_070",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "Can GCC construct a new public toilet near our neighborhood?",
+    "answer": "Thank you for your suggestion. Requests for new public toilet construction are considered based on necessity and feasibility. You may raise a formal request through PGS portal or WhatsApp, including the location. Our planning team will evaluate and take appropriate action.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_071",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "Are there measures for women’s safety in public toilets?",
+    "answer": "Yes, ensuring safety and privacy, especially for women, is a priority. If there are safety concerns at any location, please raise a complaint via PGS or WhatsApp. We will coordinate with our law enforcement and engineering teams for suitable improvements.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_072",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "How can I apply for building plan sanction from GCC?",
+    "answer": "Building Plan Sanction must be obtained before beginning any construction. You can apply online through the Greater Chennai Corporation’s Citizen Portal or visit your Zonal Office for assistance. For guidance, please visit: https://chennaicorporation.gov.in",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "building plan sanction",
+      "unauthorized construction",
+      "illegal building",
+      "building bylaws violation",
+      "dcr norms"
+    ]
+  },
+  {
+    "faq_id": "FAQ_073",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "My neighbor is constructing a building without proper permission. What should I do?",
+    "answer": "Thank you for bringing this to our notice. Unauthorized constructions are violations under the Development Control Regulations (DCR). Please raise a complaint through the Public Grievance Redressal System (PGS) or WhatsApp with the location and details. Our enforcement team will inspect and take appropriate legal action.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "neighbor",
+      "constructing",
+      "building",
+      "without",
+      "proper"
+    ]
+  },
+  {
+    "faq_id": "FAQ_074",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "There is a violation of building bylaws near my area. How can I report it?",
+    "answer": "Violations of approved building plans or DCR norms, such as excess height, setback violations, or change in usage, can be reported via PGS or WhatsApp. Kindly include photos and location for quicker verification and response.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "violation",
+      "building",
+      "bylaws",
+      "near",
+      "area"
+    ]
+  },
+  {
+    "faq_id": "FAQ_075",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "Why is my building plan application delayed?",
+    "answer": "We apologize for any delays. Building plan applications go through a multi-stage approval process for safety and compliance. If you have an application pending, please contact your Zonal Assistant Executive Engineer (AEE - Building) or raise a query on PGS with your application ID for a status update.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "building plan sanction",
+      "unauthorized construction",
+      "illegal building",
+      "building bylaws violation",
+      "dcr norms"
+    ]
+  },
+  {
+    "faq_id": "FAQ_076",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "Can I construct additional floors after getting building plan approval?",
+    "answer": "Any deviation from the sanctioned plan requires a revised plan approval. Constructing additional floors without approval is a violation. Please submit a revised plan through the online portal or at your Zonal Office.\nThere is an illegal construction blocking public access in my street.\nObstruction of public pathways or roads due to unauthorized construction is a serious violation. Kindly report the issue through PGS or WhatsApp, and enforcement officials will initiate field inspection and issue notices or demolition orders if required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "building plan sanction",
+      "unauthorized construction",
+      "illegal building",
+      "building bylaws violation",
+      "dcr norms"
+    ]
+  },
+  {
+    "faq_id": "FAQ_077",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "What action does GCC take against illegal constructions?",
+    "answer": "On receiving a complaint, our enforcement team verifies the violation, issues a notice to the concerned parties, and may initiate legal and demolition actions under the Tamil Nadu Town and Country Planning Act, 1971.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "building plan sanction",
+      "unauthorized construction",
+      "illegal building",
+      "building bylaws violation",
+      "dcr norms"
+    ]
+  },
+  {
+    "faq_id": "FAQ_078",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "Can I regularize my unauthorized building?",
+    "answer": "Regularization of unauthorized buildings is subject to government notification under special schemes. Currently, there is no regularization scheme active. You are advised to check the GCC website or reach out to your zonal office for the latest updates.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "regularize",
+      "unauthorized",
+      "building"
+    ]
+  },
+  {
+    "faq_id": "FAQ_079",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "How do I know if a building has been sanctioned properly?",
+    "answer": "You can verify if a building plan has been sanctioned by checking with the Building Department at your Zonal Office or by submitting a request on the PGS Portal with the address. We will provide the sanctioned plan details, if available.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "know",
+      "building",
+      "sanctioned",
+      "properly"
+    ]
+  },
+  {
+    "faq_id": "FAQ_080",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "I am unable to pay my Property Tax online. What should I do?",
+    "answer": "We regret the inconvenience. Please ensure your internet connection is stable and try clearing your browser cache. If the issue persists, share your details via Public Grievance System (PGS) or WhatsApp so our technical team can assist.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_081",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "My property tax amount seems incorrect after the General Revision. How can I raise an objection?",
+    "answer": "You can submit a General Revision Objection online through the GCC Citizen Portal or at your Zonal Office within the prescribed time. The revision will be re-evaluated by the Assessment Committee, and a decision will be communicated.\nI’ve paid my Property Tax but it's not reflecting in the records.\nIf payment has been made but not updated, please share the details via PGS or WhatsApp. Our team will verify with the bank and update the status at the earliest.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_082",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "How do I apply or renew my Trade License?",
+    "answer": "You can apply or renew your Trade License through the GCC online portal or at the Revenue Section of your Zonal Office. Please keep the following ready:\nBusiness details\nAddress proof\nPrevious trade license copy (for renewal)",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_083",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "There is an error in my Trade License details. How can I correct it?",
+    "answer": "You may raise a correction request via the Trade License module on the GCC portal or contact your Zonal Revenue Officer with supporting documents. The correction will be processed after verification.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_084",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "I’m being charged for Professional Tax but I don’t own a business. What should I do?",
+    "answer": "Professional Tax is also applicable to salaried individuals and professionals. If you believe it’s wrongly assessed, please file a complaint via PGS or visit your Revenue Section with salary/employment proof for reassessment.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_085",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "How can I raise a complaint about the Property Tax calculation?",
+    "answer": "If you believe there is an error in your Property Tax assessment (wrong building usage, plinth area, or occupancy), raise a complaint via PGS and relevant documents. Our Revenue officials will verify and take corrective action.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_086",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "What documents are required to apply for a new Property Tax ID?",
+    "answer": "For a new assessment, please submit:\nSale deed or ownership document\nEncumbrance certificate\nBuilding plan approval copy\nPhotograph of the property\nID proof\nYou can apply online or visit your Zonal Revenue Office.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_087",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "Can I pay tax for multiple properties in a single transaction?",
+    "answer": "Currently, each property tax payment must be made individually using the corresponding Property ID.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_088",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage has not been removed from my street. How can I report this?",
+    "answer": "Please raise a complaint through the Namma Chennai App, PGS portal, or WhatsApp with your exact location and landmark. Our team will ensure prompt removal.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_089",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "The garbage bin in our area is overflowing. What should be done?",
+    "answer": "Overflowing bins indicate delayed clearance or increased waste generation. Kindly share the location via WhatsApp or PGS so we can take immediate action.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "overflowing garbage bin",
+      "foul smell waste",
+      "bin clearance",
+      "garbage bin overflow"
+    ]
+  },
+  {
+    "faq_id": "FAQ_090",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Construction debris has been dumped near my house. Will GCC remove it?",
+    "answer": "Debris removal is not part of regular waste collection. Please request a C&D Waste removal through the GCC app or contact your zonal office. Charges may apply as per GCC guidelines.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "construction debris",
+      "c&d waste removal",
+      "building waste disposal",
+      "construction",
+      "debris"
+    ]
+  },
+  {
+    "faq_id": "FAQ_091",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "The street sweeper has not been coming regularly. How do I report absenteeism?",
+    "answer": "You may report the issue by selecting “Absenteeism of Sweeper” in the grievance section of the app/PGS. The concerned supervisor will be alerted and necessary action will be taken.\nThe door-to-door garbage collector has not come for several days.\nWe regret the inconvenience. Please report this through the app/WhatsApp, mentioning your street name. The local health officer will ensure immediate follow-up.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "street",
+      "sweeper",
+      "coming",
+      "regularly",
+      "report"
+    ]
+  },
+  {
+    "faq_id": "FAQ_092",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Our street is not being swept properly. How can this be addressed?",
+    "answer": "Improper sweeping can be reported via PGS or the mobile app. Please provide your Ward Number or Street Name so we can escalate it to the sanitary supervisor.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "street",
+      "swept",
+      "properly",
+      "this",
+      "addressed"
+    ]
+  },
+  {
+    "faq_id": "FAQ_093",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "We need a garbage bin in our area. How can we request one?",
+    "answer": "Please file a request under “Provision of Garbage Bin” via the app or PGS. Our team will assess the need and allocate bins based on availability and zone priority.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage bin request",
+      "broken garbage bin",
+      "shift garbage bin",
+      "dustbin placement"
+    ]
+  },
+  {
+    "faq_id": "FAQ_094",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "The garbage bin in our locality is damaged. What should we do?",
+    "answer": "You can report the “Broken Bin” issue using the app or WhatsApp. A replacement or repair will be arranged depending on the condition and stock availability.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage bin request",
+      "broken garbage bin",
+      "shift garbage bin",
+      "dustbin placement"
+    ]
+  },
+  {
+    "faq_id": "FAQ_095",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Can we shift the location of the garbage bin placed in front of our home?",
+    "answer": "You can raise a request under “Shifting of Garbage Bin”. Our field team will inspect and consider alternate placement based on public convenience and sanitation logistics.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage bin request",
+      "broken garbage bin",
+      "shift garbage bin",
+      "dustbin placement"
+    ]
+  },
+  {
+    "faq_id": "FAQ_096",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "What is water table cleaning and how do I request it?",
+    "answer": "Water table cleaning involves clearing waste and debris from stormwater drains and roadside trenches. Please select “Cleaning of Water Table” on the app or website to raise a request.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "water",
+      "table",
+      "cleaning",
+      "request"
+    ]
+  },
+  {
+    "faq_id": "FAQ_097",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage trucks make a lot of noise and smell. Can I complain?",
+    "answer": "Yes, complaints regarding nuisance from garbage vehicles can be made via the app/PGS. Please mention vehicle number or time of operation, if possible.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage lorry spillage",
+      "waste falling from truck",
+      "lorry net complaint",
+      "garbage transport"
+    ]
+  },
+  {
+    "faq_id": "FAQ_098",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "People are burning garbage in our area. Is that allowed?",
+    "answer": "Burning of garbage is strictly prohibited. Please report such incidents immediately via app/WhatsApp with location details. Strict action will be taken under solid waste management rules.\nGarbage lorries are operating without nets and waste is falling off.\nPlease report the vehicle number and location through PGS or WhatsApp. Lorries transporting waste must use nets to avoid spillage. Action will be taken against violators.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage burning",
+      "waste burning violation",
+      "burning dump ground",
+      "smog hazard"
+    ]
+  },
+  {
+    "faq_id": "FAQ_099",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage spilled on the road from the lorry. Will GCC clean it?",
+    "answer": "Yes, you can report “Spilling of Garbage from Lorry” immediately. Our response team will attend to the spot and ensure cleanup.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage lorry spillage",
+      "waste falling from truck",
+      "lorry net complaint",
+      "garbage transport"
+    ]
+  },
+  {
+    "faq_id": "FAQ_100",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage is being burnt at the dumping ground near my area. Can I report this?",
+    "answer": "Yes, you can report “Burning of Garbage at Dumping Ground” through the app or WhatsApp. This is a violation of SWM norms and will be addressed by the zonal officer.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_101",
+    "category": "Road & Footpath",
+    "subcategory": "Pot hole fill up / Repairs to the damaged surface",
+    "question": "There are dangerous potholes on our street causing accidents. Can they be repaired?",
+    "answer": "Thank you for reporting. You may register your complaint on the GCC Public Grievance Redressal (PGR) system or via WhatsApp at +91 94999 33644. Our Engineering Department will inspect and prioritize repair work based on urgency and location.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_102",
+    "category": "Road & Footpath",
+    "subcategory": null,
+    "question": "The road in our area is badly worn out. When will it be re-laid?",
+    "answer": "(Relaying of Road)\nYou can raise this issue through the PGR portal or WhatsApp. Once received, our field engineers will assess the condition and plan the relaying based on feasibility, budget allocation, and civic priorities.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_103",
+    "category": "Road & Footpath",
+    "subcategory": "Formation of New Road",
+    "question": "We don’t have a proper road in our locality. Can a new road be constructed?",
+    "answer": "Kindly lodge your request on the GCC PGR platform. After verification of land ownership and usage patterns, our Engineering team will initiate necessary approvals and budget provisioning.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_104",
+    "category": "Road & Footpath",
+    "subcategory": "Repairs to existing Footpath",
+    "question": "The footpath is broken and risky for pedestrians. Can this be fixed?",
+    "answer": "Please submit the location details through the PGR app or WhatsApp. We will forward the complaint to the concerned Zonal Office for immediate assessment and repair.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_105",
+    "category": "Road & Footpath",
+    "subcategory": "Request to provide Footpath",
+    "question": "Our street lacks footpaths. Can GCC construct one for public safety?",
+    "answer": "Yes, you may request this through the PGR portal or WhatsApp. Post-site verification, the feasibility of footpath provision will be examined and planned accordingly.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_106",
+    "category": "Road & Footpath",
+    "subcategory": "Milling/Scraping of Road before Relaying of Road",
+    "question": "Footpaths are blocked by vendors and shops. Can they be removed?",
+    "answer": "Kindly register your complaint with details. Our enforcement team will take appropriate action based on encroachment rules and initiate clearance if necessary.\nVehicles are constantly parked on the footpath, blocking pedestrian access.\nYou can report this violation on the PGR system. The Traffic and Corporation enforcement team will take penal action against violators and remove illegal parking.\nRoads are milled but not re-laid, causing inconvenience.\nIf the re-laying is delayed, please report it via the PGR app or WhatsApp. Our Engineering Department will be alerted to expedite the pending work.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_107",
+    "category": "Road & Footpath",
+    "subcategory": "Electrical wires/obstruction on footpath",
+    "question": "The footpath in our locality is very dirty. Can it be cleaned regularly?",
+    "answer": "You can raise a sanitation complaint in the PGR system. Our Solid Waste Management team will schedule cleaning of the footpath as part of routine sweeping operations.\nThere are low-hanging wires and poles on the footpath, making it unsafe.\nPlease raise this in the PGR portal under the appropriate subcategory. Coordination will be done with TNEB and relevant agencies to address the issue.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_108",
+    "category": "Road & Footpath",
+    "subcategory": "Unsafe dark spots/ corners",
+    "question": "There are dark and unsafe corners on our street. Can additional lighting be provided?",
+    "answer": "Yes, please raise a complaint via PGR or WhatsApp. The Electrical Department will inspect and propose installation of new street lights in coordination with the concerned zone.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "dark",
+      "unsafe",
+      "corners",
+      "street",
+      "additional"
+    ]
+  },
+  {
+    "faq_id": "FAQ_109",
+    "category": "Road & Footpath",
+    "subcategory": "Women related safety issues",
+    "question": "People are urinating/defecating on footpaths. What action can be taken?",
+    "answer": "Please report this issue on the PGR app. Awareness drives and enforcement actions will be initiated, and mobile toilets or urinals may be installed if required.\nThe footpath area feels unsafe for women during night time.\nYou can file this as a safety concern through the PGR app or WhatsApp. GCC will coordinate with the Police Department and enhance lighting and patrols wherever needed.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_110",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "My name is wrongly spelled in the voter ID. How can I correct it?",
+    "answer": "Name Error (Spelling Related)\nYou can apply for correction by filling Form 8 online through the Voter Services Portal or visit your nearest Electoral Registration Office (ERO) with valid identity proof.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_111",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "I’ve recently moved. How do I update my address in the voter list?",
+    "answer": "Change of Address in Electoral Roll\nPlease fill Form 8 on the Voter Services Portal or visit your local ERO. You'll need to upload/address proof for the new location. Once verified, your address will be updated in the electoral roll.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_112",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "I haven’t received my voter ID after registration. What should I do?",
+    "answer": "Issue of Voter ID\nIf you’ve applied and haven’t received your voter card, check the status on voters.eci.gov.in. If delayed, lodge a complaint via the PGR system or visit your Zonal Election Office for assistance.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_113",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "How can I add or remove a name from the electoral list or make corrections?",
+    "answer": "Inclusion, Deletion, Correction in Voter List\nUse the following forms on voters.eci.gov.in:\nForm 6 – Inclusion (new voter)\nForm 7 – Deletion (due to death/shifting)\nForm 8 – Correction or address change\nAlternatively, visit your nearest ERO or raise the request through the PGR system.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_114",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "There are errors in our locality’s voter list. Whom should I contact?",
+    "answer": "Complaints regarding Voter List\nReport inaccuracies or missing entries via the Public Grievance Redressal (PGR) app/portal or visit your Zonal ERO. The issue will be verified and resolved through official scrutiny.\nMy name is missing from the voter list, even though I registered.\nName not found in the Electoral Roll\nCheck your status online at voters.eci.gov.in. If not listed, apply again using Form 6. For further help, contact the local Electoral Officer or raise a complaint through GCC’s PGR platform.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_115",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "How can I track the status of my voter ID application?",
+    "answer": "Tracking Voter ID Application Status\nYou can track your application by visiting https://voters.eci.gov.in, clicking on \"Track Application Status,\" and entering your reference number. You may also contact your local ERO for updates.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_116",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "I lost my voter ID card. Can I get a duplicate?",
+    "answer": "Voter ID Not Delivered / Lost Voter ID\nYes. You can apply for a duplicate voter ID at your nearest Electoral Registration Office by submitting Form 002 along with FIR copy and valid ID/address proof.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_117",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "I didn’t receive my voter slip before the elections. What should I do?",
+    "answer": "Non-receipt of Voter Slip before Elections\nVoter slips are usually distributed door-to-door. If you haven’t received it, you can download your digital voter slip from the voter portal or collect it at the polling booth on the election day using valid ID proof.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_118",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "My name appears in two places in the voter list. How can I remove the duplicate?",
+    "answer": "Multiple Entries in Electoral Roll\nYou must fill Form 7 for deletion of duplicate entry. Attach supporting documents and submit online or at your ERO office. Having multiple entries is a punishable offense under electoral laws.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_119",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "I turned 18 recently. How do I apply for a voter ID?",
+    "answer": "Voter ID for First-time Voters (18+ age)\nCongratulations! You can register as a new voter using Form 6 via the Voter Services Portal or the Voter Helpline App. You'll need a photo, age proof, and address proof to complete the application.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_120",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "I’m an NRI. Can I vote or apply for a voter ID?",
+    "answer": "Voter ID for NRIs (Non-Resident Indians)\nYes. NRIs can apply using Form 6A. Visit the Voter Portal, upload your passport and visa documents, and choose your native constituency. However, NRIs must vote in person in India.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_121",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "How can I contact the Booth Level Officer (BLO) in my area?",
+    "answer": "Booth Level Officer (BLO) Contact Details\nYou can find your BLO's contact details by checking the voter list at your polling station or through the Voter Helpline App. BLOs assist with all voter services at the ward level.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "contact",
+      "booth",
+      "level",
+      "officer",
+      "area"
+    ]
+  },
+  {
+    "faq_id": "FAQ_122",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "Can I change my polling booth to a more convenient location?",
+    "answer": "Change of Polling Booth\nNo, polling booths are assigned based on your registered residential address. To change polling booth, you must update your address using Form 8, after which the new booth will be assigned based on jurisdiction.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "change",
+      "polling",
+      "booth",
+      "convenient",
+      "location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_123",
+    "category": "Voter ID:",
+    "subcategory": null,
+    "question": "Can I vote if I don’t have my voter ID card?",
+    "answer": "Voting without Voter ID\nYes. If your name is in the electoral roll, you can vote using any approved photo ID like Aadhaar, passport, or driving license. Carry the ID to the polling booth to establish your identity.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_124",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "A pack of street dogs is causing trouble. Can GCC help?",
+    "answer": "Street Dogs\nYes. File a complaint via the GCC app or 1913. The Animal Birth Control team will take necessary action.\nStray cattle are roaming on busy roads. Whom should I contact?\nStray Cattle\nGCC impounds stray cattle. Lodge your complaint through the GCC app or 1913 for quick action.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "stray dog menace",
+      "dog sterilization",
+      "animal birth control",
+      "aggressive dogs"
+    ]
+  },
+  {
+    "faq_id": "FAQ_125",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Stray pigs are creating a nuisance. What action will be taken?",
+    "answer": "Stray Pigs\nReport the issue to GCC. The veterinary department will remove and relocate them.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "stray",
+      "pigs",
+      "creating",
+      "nuisance",
+      "action"
+    ]
+  },
+  {
+    "faq_id": "FAQ_126",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "A dead animal is lying in our street. How to report it?",
+    "answer": "Death of Stray Animals\nUse the GCC app or call 1913. Sanitary workers will be assigned to remove the carcass immediately.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "dead animal removal",
+      "carcass disposal",
+      "sanitary inspector",
+      "stray animal carcass"
+    ]
+  },
+  {
+    "faq_id": "FAQ_127",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "We have dengue cases nearby. Will GCC intervene?",
+    "answer": "Public Health / Dengue / Malaria / Gastroenteritis\nYes. Report it to GCC. They will inspect the area, eliminate mosquito breeding sources, and conduct awareness campaigns.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "have",
+      "dengue",
+      "cases",
+      "nearby",
+      "intervene"
+    ]
+  },
+  {
+    "faq_id": "FAQ_128",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "The transfer station near my house emits foul smell. What can I do?",
+    "answer": "Transfer Station Smell\nFile a complaint. GCC will ensure deodorization and better waste handling.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "transfer",
+      "station",
+      "near",
+      "house",
+      "emits"
+    ]
+  },
+  {
+    "faq_id": "FAQ_129",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Flies from a nearby dumping ground are a problem. Any solution?",
+    "answer": "Flies Menace from Dumping Ground\nYes. GCC will take measures like fly control spray and proper waste covering. Register your concern through the app.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_130",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "People are defecating in the open near my residence. How can I complain?",
+    "answer": "Open Defecation\nUse the GCC app or helpline. The corporation will address the issue and educate residents, and ensure sanitation facilities are provided.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "people",
+      "defecating",
+      "open",
+      "near",
+      "residence"
+    ]
+  },
+  {
+    "faq_id": "FAQ_131",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "My neighbor is discharging sewage into an open drain. Whom to inform?",
+    "answer": "Illegal Draining of Sewage to SWD / Open Site\nReport such violations to GCC Health or Engineering department. Strict action will be taken under municipal laws.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "overflowing sewage",
+      "sewage leak",
+      "drainage overflow",
+      "cmwssb sewage"
+    ]
+  },
+  {
+    "faq_id": "FAQ_132",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "A nearby restaurant is unhygienic. Can I raise a complaint?",
+    "answer": "Unhygienic Restaurants\nYes. You can report to the Health Officer through GCC’s helpline or app. Action includes inspection and fines.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "unhygienic food",
+      "roadside eatery complaint",
+      "food safety inspection",
+      "hotel hygiene"
+    ]
+  },
+  {
+    "faq_id": "FAQ_133",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Food served in a hotel seems spoiled. Where can I report?",
+    "answer": "Quality of Food in Hotels\nGCC's Public Health Department will inspect and take action upon receiving your complaint.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "unhygienic food",
+      "roadside eatery complaint",
+      "food safety inspection",
+      "hotel hygiene"
+    ]
+  },
+  {
+    "faq_id": "FAQ_134",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Are roadside eateries monitored for hygiene?",
+    "answer": "Roadside Eateries\nYes. You can raise hygiene concerns about street vendors to the Public Health Department.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_135",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "There is bad odour and pollution near a slaughterhouse. What should I do?",
+    "answer": "Slaughter House Complaints\nRegister a complaint. GCC ensures slaughterhouses follow health regulations. Violations are dealt with seriously.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "odour",
+      "pollution",
+      "near",
+      "slaughterhouse"
+    ]
+  },
+  {
+    "faq_id": "FAQ_136",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Is it legal to sell meat without a license?",
+    "answer": "Unauthorized Sale of Meat and Products\nNo. Report unauthorized meat sales to GCC. The enforcement team will investigate.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "legal",
+      "sell",
+      "meat",
+      "without",
+      "license"
+    ]
+  },
+  {
+    "faq_id": "FAQ_137",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "I suspect illegal slaughtering in my area. How to alert authorities?",
+    "answer": "Illegal Slaughtering\nImmediately inform GCC through their app or helpline. Violations are punishable under law.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "suspect",
+      "illegal",
+      "slaughtering",
+      "area",
+      "alert"
+    ]
+  },
+  {
+    "faq_id": "FAQ_138",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Meat is being transported in an unhygienic manner. Is that allowed?",
+    "answer": "Improper Transport of Meat/Livestock\nNo. Report to Public Health Department. They will inspect and penalize accordingly.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "meat",
+      "transported",
+      "unhygienic",
+      "manner",
+      "that"
+    ]
+  },
+  {
+    "faq_id": "FAQ_139",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Biomedical waste is dumped in open grounds. What action will be taken?",
+    "answer": "Biomedical / Hazardous Waste\nFile a complaint. GCC will coordinate with authorized waste handlers and penalize violators.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_140",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "The facilities in my nearby GCC hospital are poor. How to raise this?",
+    "answer": "Complaints Regarding Corporation Hospitals\nUse the GCC grievance portal or app. Your complaint will be routed to the hospital administrator.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "gcc hospital complaint",
+      "uphc doctor availability",
+      "government hospital medicine",
+      "maternity benefit scheme"
+    ]
+  },
+  {
+    "faq_id": "FAQ_141",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "CDH staff is unresponsive. What should I do?",
+    "answer": "Complaints Regarding CDH (Chennai Dental Hospital)\nLodge a formal complaint via GCC's 1913 helpline or digital portal. Feedback is reviewed by the health officer.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "staff",
+      "unresponsive"
+    ]
+  },
+  {
+    "faq_id": "FAQ_142",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Shops in my area are using banned plastic bags. Whom to inform?",
+    "answer": "Complaints Regarding Plastics\nReport to the GCC enforcement team. They will inspect and impose fines on violators.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "shops",
+      "area",
+      "using",
+      "banned",
+      "plastic"
+    ]
+  },
+  {
+    "faq_id": "FAQ_143",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Public toilet near my home has no lights. How can I get it fixed?",
+    "answer": "No Electricity in Public Toilet\nRegister the issue on the GCC app. The engineering department will attend to electrical issues.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_144",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "There's no water in our area’s public toilet. How to raise it?",
+    "answer": "No Water in Public Toilet\nInform through the app or 1913. GCC maintenance team will be sent.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_145",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Public toilet is blocked and overflowing. What should I do?",
+    "answer": "Public Toilet Blockage\nFile a sanitation complaint on the app. It will be addressed by the field sanitation officer.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_146",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Our public toilet is not cleaned regularly. How can I request cleaning?",
+    "answer": "Public Toilet Cleaning\nLodge a sanitation complaint via GCC services. Daily monitoring is carried out post-complaints.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_147",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Doctors are unavailable in our UPHC. Whom should I approach?",
+    "answer": "Non-availability of Doctors\nReport via GCC helpline. Health department will ensure attendance and redress.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "gcc hospital complaint",
+      "uphc doctor availability",
+      "government hospital medicine",
+      "maternity benefit scheme"
+    ]
+  },
+  {
+    "faq_id": "FAQ_148",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "The government hospital doesn’t have essential medicines. What can I do?",
+    "answer": "Non-availability of Medicines\nReport this through the GCC platform. Medical officers will be instructed to restock.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "gcc hospital complaint",
+      "uphc doctor availability",
+      "government hospital medicine",
+      "maternity benefit scheme"
+    ]
+  },
+  {
+    "faq_id": "FAQ_149",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "Lab services are not functioning. Can GCC resolve it?",
+    "answer": "Laboratory Issues in Government Health Centers\nYes. You can report to the concerned zonal health office through the grievance portal.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "services",
+      "functioning",
+      "resolve"
+    ]
+  },
+  {
+    "faq_id": "FAQ_150",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "I didn’t receive the Amma Baby Kit after delivery. Whom to contact?",
+    "answer": "Amma Baby Care Kit Issues (Post Delivery)\nRegister your concern with the hospital or via the GCC app. The health department will verify and ensure delivery.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "didnt",
+      "receive",
+      "amma",
+      "baby",
+      "delivery"
+    ]
+  },
+  {
+    "faq_id": "FAQ_151",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "How do I claim the Amma Nutrition Kit?",
+    "answer": "Amma Nutrition Kit for Pregnant Women\nThe kits are provided through government health centers during antenatal checkups. Report any delay to your PHC or GCC helpdesk.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "claim",
+      "amma",
+      "nutrition"
+    ]
+  },
+  {
+    "faq_id": "FAQ_152",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "I applied for MRMBS but didn’t receive the money. What should I do?",
+    "answer": "Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)\nContact your UPHC or report through GCC. Your application status will be verified by the department.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "applied",
+      "mrmbs",
+      "didnt",
+      "receive",
+      "money"
+    ]
+  },
+  {
+    "faq_id": "FAQ_153",
+    "category": "Public Health",
+    "subcategory": null,
+    "question": "I am eligible for JSY but haven’t received the benefit. Where to raise this?",
+    "answer": "Janani Suraksha Yojana (JSY) Scheme Issues\nLodge a complaint with your health center or via the GCC grievance system. Eligibility and status will be rechecked.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "eligible",
+      "havent",
+      "received",
+      "benefit",
+      "raise"
+    ]
+  },
+  {
+    "faq_id": "FAQ_154",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "There are broken urinals and damaged doors in the toilet near our locality.",
+    "answer": "Thank you for reporting. Damaged infrastructure will be repaired under our maintenance schedule. Kindly file your complaint via PGS or WhatsApp for faster redressal by our electrical/civil engineering department.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_155",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "There is no dustbin in the public toilet, leading to waste accumulation.",
+    "answer": "Every public toilet should be equipped with functional dustbins. Please report the issue via PGS portal or WhatsApp, and we will ensure dustbins are placed and maintained regularly.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage bin request",
+      "broken garbage bin",
+      "shift garbage bin",
+      "dustbin placement"
+    ]
+  },
+  {
+    "faq_id": "FAQ_156",
+    "category": "Public Toilets",
+    "subcategory": null,
+    "question": "There are no lights in the public toilet, making it unsafe at night.",
+    "answer": "We appreciate your concern. Adequate lighting is essential for safety. Kindly raise a complaint through PGS or WhatsApp, and our electrical team will inspect and install/repair lights as needed.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "public toilet cleaning",
+      "toilet maintenance",
+      "public toilet water supply",
+      "unhygienic toilet",
+      "public toilet location"
+    ]
+  },
+  {
+    "faq_id": "FAQ_157",
+    "category": "Building Plan Permission",
+    "subcategory": null,
+    "question": "There is an illegal construction blocking public access in my street.",
+    "answer": "Obstruction of public pathways or roads due to unauthorized construction is a serious violation. Kindly report the issue through PGS or WhatsApp, and enforcement officials will initiate field inspection and issue notices or demolition orders if required.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "building plan sanction",
+      "unauthorized construction",
+      "illegal building",
+      "building bylaws violation",
+      "dcr norms"
+    ]
+  },
+  {
+    "faq_id": "FAQ_158",
+    "category": "Tax & license",
+    "subcategory": null,
+    "question": "I’ve paid my Property Tax but it's not reflecting in the records.",
+    "answer": "If payment has been made but not updated, please share the details via PGS or WhatsApp. Our team will verify with the bank and update the status at the earliest.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "property tax online payment",
+      "trade license renewal",
+      "tax calculation error",
+      "property tax id",
+      "professional tax"
+    ]
+  },
+  {
+    "faq_id": "FAQ_159",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "The door-to-door garbage collector has not come for several days.",
+    "answer": "We regret the inconvenience. Please report this through the app/WhatsApp, mentioning your street name. The local health officer will ensure immediate follow-up.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "door to door garbage",
+      "waste collection request",
+      "conservancy worker",
+      "garbage collector"
+    ]
+  },
+  {
+    "faq_id": "FAQ_160",
+    "category": "Garbage",
+    "subcategory": null,
+    "question": "Garbage lorries are operating without nets and waste is falling off.",
+    "answer": "Please report the vehicle number and location through PGS or WhatsApp. Lorries transporting waste must use nets to avoid spillage. Action will be taken against violators.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "garbage collection complaint",
+      "uncollected waste",
+      "garbage disposal",
+      "solid waste management",
+      "sanitation complaint"
+    ]
+  },
+  {
+    "faq_id": "FAQ_161",
+    "category": "Road & Footpath",
+    "subcategory": "Illegal Parking on foot path",
+    "question": "Vehicles are constantly parked on the footpath, blocking pedestrian access.",
+    "answer": "You can report this violation on the PGR system. The Traffic and Corporation enforcement team will take penal action against violators and remove illegal parking.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_162",
+    "category": "Road & Footpath",
+    "subcategory": "Milling/Scraping of Road before Relaying of Road",
+    "question": "Roads are milled but not re-laid, causing inconvenience.",
+    "answer": "If the re-laying is delayed, please report it via the PGR app or WhatsApp. Our Engineering Department will be alerted to expedite the pending work",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_163",
+    "category": "Road & Footpath",
+    "subcategory": "Electrical wires/obstruction on footpath",
+    "question": "There are low-hanging wires and poles on the footpath, making it unsafe.",
+    "answer": "Please raise this in the PGR portal under the appropriate subcategory. Coordination will be done with TNEB and relevant agencies to address the issue",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_164",
+    "category": "Road & Footpath",
+    "subcategory": "Women related safety issues",
+    "question": "The footpath area feels unsafe for women during night time.",
+    "answer": "You can file this as a safety concern through the PGR app or WhatsApp. GCC will coordinate with the Police Department and enhance lighting and patrols wherever needed",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  },
+  {
+    "faq_id": "FAQ_165",
+    "category": "Voter ID",
+    "subcategory": "Name not found in the Electoral Roll",
+    "question": "My name is missing from the voter list, even though I registered.",
+    "answer": "Check your status online at voters.eci.gov.in. If not listed, apply again using Form 6. For further help, contact the local Electoral Officer or raise a complaint through GCC’s PGR platform",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "voter id correction",
+      "voter list address change",
+      "duplicate voter id",
+      "form 8 voter portal",
+      "electoral roll"
+    ]
+  },
+  {
+    "faq_id": "FAQ_166",
+    "category": "Public Health",
+    "subcategory": "Mosquito Menace",
+    "question": "There is a high mosquito problem in my area. What should I do?",
+    "answer": "You can register a complaint through the GCC official app or call 1913. The health department will carry out fogging and source reduction activities",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "mosquito control",
+      "fogging request",
+      "larvicide spray",
+      "mosquito breeding",
+      "vector control"
+    ]
+  },
+  {
+    "faq_id": "FAQ_167",
+    "category": "Public Health",
+    "subcategory": "Stray Cattle",
+    "question": "Stray cattle are roaming on busy roads. Whom should I contact?",
+    "answer": "GCC impounds stray cattle. Lodge your complaint through the GCC app or 1913 for quick action.",
+    "source_document": "PGR KBD v0.3",
+    "source_type": "FAQ",
+    "source_page": null,
+    "keywords": [
+      "pothole repair",
+      "road damage",
+      "footpath repair",
+      "illegal parking on footpath",
+      "road relaying"
+    ]
+  }
+]
