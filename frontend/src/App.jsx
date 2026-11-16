@@ -62,6 +62,7 @@ function App() {
   const [errors, setErrors] = useState({});
   const [confirmDeleteId, setConfirmDeleteId] = useState(null);
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [sessionId, setSessionId] = useState(null);
 
   const messagesEndRef = useRef(null);
   const inputRef = useRef(null);
@@ -173,9 +174,9 @@ function App() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          session_id: conversationSessionId,
-          message: question,
-          language,
+        session_id: conversationSessionId,
+        message: userMessage.content,
+        language: "en",
         }),
       });
 
@@ -186,6 +187,7 @@ function App() {
       }
 
       const data = await response.json();
+      setSessionId(data.session_id);
 
       const answer =
         data.answer ??
@@ -248,6 +250,7 @@ function App() {
       };
     });
     setInput("");
+    setSessionId(null);
     setConfirmDeleteId(null);
     setSidebarOpen(false);
     inputRef.current?.focus();

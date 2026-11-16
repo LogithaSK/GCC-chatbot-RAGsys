@@ -1,0 +1,10 @@
+﻿Metric,Value
+Recall@1,1.0
+Recall@3,1.0
+Recall@5,1.0
+Recall@10,1.0
+MRR,1.0
+Answerable queries,668
+Unknown queries,40
+Unknown false positives,32
+Unknown false positive rate,0.8

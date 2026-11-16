@@ -1,0 +1,13 @@
+
+[
+  {
+    "id": "A001",
+    "question": "How can I report garbage accumulation?",
+    "expected_faq_ids": [
+      "GCC_GARBAGE_001"
+    ],
+    "expected_answer_contains": [
+      "verified"
+    ]
+  }
+]

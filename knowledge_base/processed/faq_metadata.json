@@ -1,11 +1,22 @@
-
 {
-  "dataset_name": "GCC PGR FAQ Knowledge Base",
   "version": "0.3.1",
-  "source_document": "PGR KBD v0.3",
-  "total_records": 167,
-  "verified_records": 0,
-  "verification_status": "pending",
-  "last_updated": "2026-11-04",
-  "schema_version": "1.0"
+  "source": "PGR_KBD.docx",
+  "total_faqs": 167,
+  "categories": {
+    "General PGR FAQs": 5,
+    "Water / Electricity": 6,
+    "Health": 6,
+    "Public Toilets": 15,
+    "Garbage": 20,
+    "Strom Water Drain": 5,
+    "General": 9,
+    "Street Light": 8,
+    "Parks & Playfields": 15,
+    "Building Plan Permission": 9,
+    "Tax & license": 9,
+    "Road & Footpath": 13,
+    "Voter ID:": 14,
+    "Public Health": 32,
+    "Voter ID": 1
+  }
 }

@@ -1,0 +1,15 @@
+
+def test_session_isolation():
+
+    session_a = create_session()
+    session_b = create_session()
+
+    add_message(session_a, "user", "Garbage complaint")
+    add_message(session_b, "user", "Property tax")
+
+    a = get_session(session_a)
+    b = get_session(session_b)
+
+    assert "Garbage complaint" in a["messages"][0]["content"]
+    assert "Property tax" in b["messages"][0]["content"]
+    assert a["active_topic"] != b["active_topic"]

@@ -1,0 +1,739 @@
+test_id,case_type,query,expected_faq_ids,retrieved_faq_ids,hit_at_1,hit_at_3,hit_at_5,reciprocal_rank,category,query_type
+RET_0001_1,answerable,Can I raise a complaint without a photo?,FAQ_001,FAQ_001|FAQ_073|FAQ_005|FAQ_136|FAQ_132,1,1,1,1.0,General PGR FAQs,original
+RET_0001_2,answerable,Is it possible to raise a complaint without a photo?,FAQ_001,FAQ_001|FAQ_010|FAQ_005|FAQ_013|FAQ_132,1,1,1,1.0,General PGR FAQs,paraphrase
+RET_0001_3,answerable,Can we raise a complaint without a photo?,FAQ_001,FAQ_001|FAQ_073|FAQ_023|FAQ_013|FAQ_005,1,1,1,1.0,General PGR FAQs,grammar_or_conversational
+RET_0001_4,answerable,Raise complaint without photo?,FAQ_001,FAQ_001|FAQ_123|FAQ_002|FAQ_073|FAQ_003,1,1,1,1.0,General PGR FAQs,short_or_keyword
+RET_0002_1,answerable,How do I know who is handling my complaint?,FAQ_002,FAQ_002|FAQ_079|FAQ_018|FAQ_128|FAQ_023,1,1,1,1.0,General PGR FAQs,original
+RET_0002_2,answerable,What is the process to know who is handling my complaint?,FAQ_002,FAQ_002|FAQ_128|FAQ_018|FAQ_010|FAQ_003,1,1,1,1.0,General PGR FAQs,paraphrase
+RET_0002_3,answerable,Please tell me how do I know who is handling my complaint?,FAQ_002,FAQ_002|FAQ_079|FAQ_018|FAQ_128|FAQ_023,1,1,1,1.0,General PGR FAQs,grammar_or_conversational
+RET_0002_4,answerable,Know who is handling complaint?,FAQ_002,FAQ_002|FAQ_079|FAQ_018|FAQ_128|FAQ_139,1,1,1,1.0,General PGR FAQs,short_or_keyword
+RET_0003_1,answerable,What if my complaint is not resolved?,FAQ_003,FAQ_003|FAQ_057|FAQ_002|FAQ_114|FAQ_023,1,1,1,1.0,General PGR FAQs,original
+RET_0003_2,answerable,Could you explain what if my complaint is not resolved?,FAQ_003,FAQ_003|FAQ_057|FAQ_002|FAQ_114|FAQ_052,1,1,1,1.0,General PGR FAQs,paraphrase
+RET_0003_3,answerable,Please tell me what if my complaint is not resolved?,FAQ_003,FAQ_003|FAQ_057|FAQ_002|FAQ_114|FAQ_023,1,1,1,1.0,General PGR FAQs,grammar_or_conversational
+RET_0003_4,answerable,What if complaint is not resolved?,FAQ_003,FAQ_003|FAQ_057|FAQ_002|FAQ_114|FAQ_023,1,1,1,1.0,General PGR FAQs,short_or_keyword
+RET_0004_1,answerable,Is there any helpline?,FAQ_004,FAQ_004|FAQ_141|FAQ_041|FAQ_071|FAQ_002,1,1,1,1.0,General PGR FAQs,original
+RET_0004_2,answerable,Could you explain is there any helpline?,FAQ_004,FAQ_004|FAQ_141|FAQ_041|FAQ_071|FAQ_002,1,1,1,1.0,General PGR FAQs,paraphrase
+RET_0004_3,answerable,Please tell me is there any helpline?,FAQ_004,FAQ_004|FAQ_071|FAQ_041|FAQ_141|FAQ_002,1,1,1,1.0,General PGR FAQs,grammar_or_conversational
+RET_0004_4,answerable,Is there any helpline?,FAQ_004,FAQ_004|FAQ_141|FAQ_041|FAQ_071|FAQ_002,1,1,1,1.0,General PGR FAQs,short_or_keyword
+RET_0005_1,answerable,Can I lodge a complaint for another location?,FAQ_005,FAQ_005|FAQ_146|FAQ_132|FAQ_124|FAQ_074,1,1,1,1.0,General PGR FAQs,original
+RET_0005_2,answerable,Is it possible to lodge a complaint for another location?,FAQ_005,FAQ_005|FAQ_010|FAQ_132|FAQ_013|FAQ_074,1,1,1,1.0,General PGR FAQs,paraphrase
+RET_0005_3,answerable,Can we lodge a complaint for another location?,FAQ_005,FAQ_005|FAQ_103|FAQ_132|FAQ_011|FAQ_074,1,1,1,1.0,General PGR FAQs,grammar_or_conversational
+RET_0005_4,answerable,Lodge complaint for another location?,FAQ_005,FAQ_005|FAQ_146|FAQ_074|FAQ_007|FAQ_128,1,1,1,1.0,General PGR FAQs,short_or_keyword
+RET_0006_1,answerable,There is no drinking water supply in our area. How can I report this?,FAQ_006,FAQ_006|FAQ_068|FAQ_020|FAQ_144|FAQ_143,1,1,1,1.0,Water / Electricity,original
+RET_0006_2,answerable,We have no drinking water supply in our area. How can I report this?,FAQ_006,FAQ_006|FAQ_068|FAQ_020|FAQ_144|FAQ_143,1,1,1,1.0,Water / Electricity,paraphrase
+RET_0006_3,answerable,There is no drinking water supply in in our area. How I can report this?,FAQ_006,FAQ_006|FAQ_068|FAQ_020|FAQ_144|FAQ_007,1,1,1,1.0,Water / Electricity,grammar_or_conversational
+RET_0006_4,answerable,No drinking water supply area. How can I report this?,FAQ_006,FAQ_006|FAQ_068|FAQ_020|FAQ_144|FAQ_143,1,1,1,1.0,Water / Electricity,short_or_keyword
+RET_0007_1,answerable,The water pressure in our area is very low. Can GCC improve it?,FAQ_007,FAQ_007|FAQ_011|FAQ_107|FAQ_049|FAQ_041,1,1,1,1.0,Water / Electricity,original
+RET_0007_2,answerable,Our water pressure in our area is very low. Can GCC improve it?,FAQ_007,FAQ_007|FAQ_011|FAQ_107|FAQ_049|FAQ_041,1,1,1,1.0,Water / Electricity,paraphrase
+RET_0007_3,answerable,The water pressure in in our area is very low. Can GCC improve it?,FAQ_007,FAQ_007|FAQ_011|FAQ_107|FAQ_049|FAQ_041,1,1,1,1.0,Water / Electricity,grammar_or_conversational
+RET_0007_4,answerable,Water pressure area is very low. Can GCC improve it?,FAQ_007,FAQ_007|FAQ_107|FAQ_011|FAQ_021|FAQ_017,1,1,1,1.0,Water / Electricity,short_or_keyword
+RET_0008_1,answerable,There is a water pipeline leakage on our street. What should I do?,FAQ_008,FAQ_008|FAQ_030|FAQ_043|FAQ_131|FAQ_039,1,1,1,1.0,Water / Electricity,original
+RET_0008_2,answerable,We have a water pipeline leakage on our street. What should I do?,FAQ_008,FAQ_008|FAQ_009|FAQ_131|FAQ_043|FAQ_028,1,1,1,1.0,Water / Electricity,paraphrase
+RET_0008_3,answerable,There is a water pipeline leakage on our street. What I should do?,FAQ_008,FAQ_008|FAQ_030|FAQ_043|FAQ_131|FAQ_039,1,1,1,1.0,Water / Electricity,grammar_or_conversational
+RET_0008_4,answerable,Water pipeline leakage on street. What should I do?,FAQ_008,FAQ_008|FAQ_043|FAQ_131|FAQ_145|FAQ_039,1,1,1,1.0,Water / Electricity,short_or_keyword
+RET_0009_1,answerable,Street lights are not functioning on our road. Whom should we inform?,FAQ_009,FAQ_009|FAQ_045|FAQ_042|FAQ_149|FAQ_049,1,1,1,1.0,Water / Electricity,original
+RET_0009_2,answerable,Could you explain street lights are not functioning on our road. Whom should we inform?,FAQ_009,FAQ_009|FAQ_042|FAQ_045|FAQ_149|FAQ_049,1,1,1,1.0,Water / Electricity,paraphrase
+RET_0009_3,answerable,Please tell me street lights are not functioning on our road. Whom should we inform?,FAQ_009,FAQ_009|FAQ_045|FAQ_042|FAQ_108|FAQ_049,1,1,1,1.0,Water / Electricity,grammar_or_conversational
+RET_0009_4,answerable,Street lights are not functioning on road. Whom should we inform?,FAQ_009,FAQ_009|FAQ_045|FAQ_042|FAQ_149|FAQ_049,1,1,1,1.0,Water / Electricity,short_or_keyword
+RET_0010_1,answerable,There is an electric pole tilted dangerously near our house. What is the process to report it?,FAQ_010,FAQ_010|FAQ_043|FAQ_044|FAQ_135|FAQ_015,1,1,1,1.0,Water / Electricity,original
+RET_0010_2,answerable,We have an electric pole tilted dangerously near our house. What is the process to report it?,FAQ_010,FAQ_010|FAQ_043|FAQ_044|FAQ_128|FAQ_074,1,1,1,1.0,Water / Electricity,paraphrase
+RET_0010_3,answerable,There is an electric pole tilted dangerously  near my home. What is the process to report it?,FAQ_010,FAQ_010|FAQ_043|FAQ_044|FAQ_016|FAQ_015,1,1,1,1.0,Water / Electricity,grammar_or_conversational
+RET_0010_4,answerable,Electric pole tilted dangerously house. What is process to report it?,FAQ_010,FAQ_010|FAQ_043|FAQ_044|FAQ_128|FAQ_074,1,1,1,1.0,Water / Electricity,short_or_keyword
+RET_0011_1,answerable,We experience frequent power fluctuations in our area. Can GCC help?,FAQ_011,FAQ_011|FAQ_017|FAQ_007|FAQ_051|FAQ_127,1,1,1,1.0,Water / Electricity,original
+RET_0011_2,answerable,Could you explain we experience frequent power fluctuations in our area. Can GCC help?,FAQ_011,FAQ_011|FAQ_017|FAQ_007|FAQ_051|FAQ_041,1,1,1,1.0,Water / Electricity,paraphrase
+RET_0011_3,answerable,We experience frequent power fluctuations in in our area. Can GCC help?,FAQ_011,FAQ_011|FAQ_017|FAQ_051|FAQ_007|FAQ_127,1,1,1,1.0,Water / Electricity,grammar_or_conversational
+RET_0011_4,answerable,Experience frequent power fluctuations area. Can GCC help?,FAQ_011,FAQ_011|FAQ_017|FAQ_007|FAQ_124|FAQ_140,1,1,1,1.0,Water / Electricity,short_or_keyword
+RET_0012_1,answerable,There are a lot of mosquitoes in our locality. What can be done to control them?,FAQ_012,FAQ_012|FAQ_166|FAQ_107|FAQ_127|FAQ_016,1,1,1,1.0,Health,original
+RET_0012_2,answerable,Could you explain there are a lot of mosquitoes in our locality. What can be done to control them?,FAQ_012,FAQ_012|FAQ_166|FAQ_107|FAQ_127|FAQ_016,1,1,1,1.0,Health,paraphrase
+RET_0012_3,answerable,Please tell me there are a lot of mosquitoes in our locality. What can be done to control them?,FAQ_012,FAQ_012|FAQ_166|FAQ_107|FAQ_127|FAQ_016,1,1,1,1.0,Health,grammar_or_conversational
+RET_0012_4,answerable,There are lot of mosquitoes locality. What can be done to control them?,FAQ_012,FAQ_012|FAQ_166|FAQ_107|FAQ_127|FAQ_125,1,1,1,1.0,Health,short_or_keyword
+RET_0013_1,answerable,A dead animal has been lying on the street for more than a day. Whom should I contact?,FAQ_013,FAQ_013|FAQ_126|FAQ_124|FAQ_050|FAQ_167,1,1,1,1.0,Health,original
+RET_0013_2,answerable,Could you explain a dead animal has been lying on the street for more than a day. Whom should I contact?,FAQ_013,FAQ_013|FAQ_126|FAQ_124|FAQ_079|FAQ_167,1,1,1,1.0,Health,paraphrase
+RET_0013_3,answerable,Please tell me a dead animal has been lying on the street for more than a day. Whom should I contact?,FAQ_013,FAQ_013|FAQ_126|FAQ_124|FAQ_050|FAQ_167,1,1,1,1.0,Health,grammar_or_conversational
+RET_0013_4,answerable,Dead animal has been lying on street for more than day. Whom should I contact?,FAQ_013,FAQ_013|FAQ_126|FAQ_124|FAQ_167|FAQ_050,1,1,1,1.0,Health,short_or_keyword
+RET_0014_1,answerable,An unauthorized roadside eatery in our area is operating in unhygienic conditions. What can I do?,FAQ_014,FAQ_014|FAQ_132|FAQ_133|FAQ_134|FAQ_040,1,1,1,1.0,Health,original
+RET_0014_2,answerable,Could you explain an unauthorized roadside eatery in our area is operating in unhygienic conditions. What can I do?,FAQ_014,FAQ_014|FAQ_132|FAQ_133|FAQ_134|FAQ_040,1,1,1,1.0,Health,paraphrase
+RET_0014_3,answerable,An unauthorized roadside eatery in in our area is operating in unhygienic conditions. What Can we do?,FAQ_014,FAQ_014|FAQ_132|FAQ_133|FAQ_040|FAQ_134,1,1,1,1.0,Health,grammar_or_conversational
+RET_0014_4,answerable,Unauthorized roadside eatery area is operating unhygienic conditions. What can I do?,FAQ_014,FAQ_014|FAQ_132|FAQ_133|FAQ_021|FAQ_134,1,1,1,1.0,Health,short_or_keyword
+RET_0015_1,answerable,"Garbage is being openly dumped near our residence, causing bad smell and mosquito breeding. How do I report this?",FAQ_015,FAQ_015|FAQ_025|FAQ_024|FAQ_100|FAQ_023,1,1,1,1.0,Health,original
+RET_0015_2,answerable,"Could you explain garbage is being openly dumped near our residence, causing bad smell and mosquito breeding. How do I report this?",FAQ_015,FAQ_015|FAQ_025|FAQ_024|FAQ_166|FAQ_100,1,1,1,1.0,Health,paraphrase
+RET_0015_3,answerable,"Please tell me garbage is being openly dumped near our residence, causing bad smell and mosquito breeding. How do I report this?",FAQ_015,FAQ_015|FAQ_025|FAQ_024|FAQ_100|FAQ_166,1,1,1,1.0,Health,grammar_or_conversational
+RET_0015_4,answerable,"Garbage is being openly dumped residence, causing bad smell and mosquito breeding. How do I report this?",FAQ_015,FAQ_015|FAQ_025|FAQ_024|FAQ_166|FAQ_023,1,1,1,1.0,Health,short_or_keyword
+RET_0016_1,answerable,Stray dogs in our area are aggressive and pose a danger to the public. What is the process to report?,FAQ_016,FAQ_016|FAQ_124|FAQ_125|FAQ_126|FAQ_010,1,1,1,1.0,Health,original
+RET_0016_2,answerable,Could you explain stray dogs in our area are aggressive and pose a danger to the public. What is the process to report?,FAQ_016,FAQ_016|FAQ_124|FAQ_125|FAQ_126|FAQ_010,1,1,1,1.0,Health,paraphrase
+RET_0016_3,answerable,Stray dogs in in our area are aggressive and pose a danger to the public. What is the process to report?,FAQ_016,FAQ_016|FAQ_124|FAQ_125|FAQ_126|FAQ_010,1,1,1,1.0,Health,grammar_or_conversational
+RET_0016_4,answerable,Stray dogs area are aggressive and pose danger to public. What is process to report?,FAQ_016,FAQ_016|FAQ_124|FAQ_125|FAQ_126|FAQ_010,1,1,1,1.0,Health,short_or_keyword
+RET_0017_1,answerable,There’s an overflowing sewage issue that is affecting the nearby houses. Can GCC help?,FAQ_017,FAQ_017|FAQ_131|FAQ_041|FAQ_132|FAQ_138,1,1,1,1.0,Health,original
+RET_0017_2,answerable,Could you explain there’s an overflowing sewage issue that is affecting the nearby houses. Can GCC help?,FAQ_017,FAQ_017|FAQ_131|FAQ_132|FAQ_041|FAQ_138,1,1,1,1.0,Health,paraphrase
+RET_0017_3,answerable,Please tell me there’s an overflowing sewage issue that is affecting the nearby houses. Can GCC help?,FAQ_017,FAQ_017|FAQ_131|FAQ_132|FAQ_028|FAQ_027,1,1,1,1.0,Health,grammar_or_conversational
+RET_0017_4,answerable,There’s overflowing sewage issue that is affecting nearby houses. Can GCC help?,FAQ_017,FAQ_017|FAQ_131|FAQ_132|FAQ_041|FAQ_089,1,1,1,1.0,Health,short_or_keyword
+RET_0018_1,answerable,The public toilet near our street is not being cleaned regularly. Whom should I contact?,FAQ_018,FAQ_018|FAQ_146|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Toilets,original
+RET_0018_2,answerable,Our public toilet near our street is not being cleaned regularly. Whom should I contact?,FAQ_018,FAQ_018|FAQ_146|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Toilets,paraphrase
+RET_0018_3,answerable,Please tell me the public toilet near our street is not being cleaned regularly. Whom should I contact?,FAQ_018,FAQ_018|FAQ_146|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0018_4,answerable,Public toilet street is not being cleaned regularly. Whom should I contact?,FAQ_018,FAQ_018|FAQ_146|FAQ_155|FAQ_066|FAQ_124,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0019_1,answerable,The public toilet in our area is locked or inaccessible. Can GCC fix this?,FAQ_019,FAQ_019|FAQ_065|FAQ_020|FAQ_022|FAQ_144,1,1,1,1.0,Public Toilets,original
+RET_0019_2,answerable,Our public toilet in our area is locked or inaccessible. Can GCC fix this?,FAQ_019,FAQ_019|FAQ_065|FAQ_020|FAQ_022|FAQ_144,1,1,1,1.0,Public Toilets,paraphrase
+RET_0019_3,answerable,The public toilet in in our area is locked or inaccessible. Can GCC fix this?,FAQ_019,FAQ_019|FAQ_065|FAQ_022|FAQ_020|FAQ_144,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0019_4,answerable,Public toilet area is locked or inaccessible. Can GCC fix this?,FAQ_019,FAQ_019|FAQ_065|FAQ_020|FAQ_022|FAQ_021,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0020_1,answerable,There is no water or electricity supply in the public toilet. How to report it?,FAQ_020,FAQ_020|FAQ_143|FAQ_144|FAQ_068|FAQ_006,1,1,1,1.0,Public Toilets,original
+RET_0020_2,answerable,We have no water or electricity supply in the public toilet. How to report it?,FAQ_020,FAQ_020|FAQ_143|FAQ_068|FAQ_144|FAQ_006,1,1,1,1.0,Public Toilets,paraphrase
+RET_0020_3,answerable,Please tell me there is no water or electricity supply in the public toilet. How to report it?,FAQ_020,FAQ_020|FAQ_144|FAQ_068|FAQ_143|FAQ_006,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0020_4,answerable,No water or electricity supply public toilet. How to report it?,FAQ_020,FAQ_020|FAQ_143|FAQ_144|FAQ_068|FAQ_006,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0021_1,answerable,The toilet near the bus stand is being misused and is very unhygienic. What can be done?,FAQ_021,FAQ_021|FAQ_066|FAQ_068|FAQ_018|FAQ_069,1,1,1,1.0,Public Toilets,original
+RET_0021_2,answerable,Our toilet near the bus stand is being misused and is very unhygienic. What can be done?,FAQ_021,FAQ_021|FAQ_066|FAQ_068|FAQ_018|FAQ_069,1,1,1,1.0,Public Toilets,paraphrase
+RET_0021_3,answerable,Please tell me the toilet near the bus stand is being misused and is very unhygienic. What can be done?,FAQ_021,FAQ_021|FAQ_066|FAQ_068|FAQ_018|FAQ_014,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0021_4,answerable,Toilet bus stand is being misused and is very unhygienic. What can be done?,FAQ_021,FAQ_021|FAQ_066|FAQ_068|FAQ_145|FAQ_014,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0022_1,answerable,Can the GCC install a public toilet in our locality where none exists currently?,FAQ_022,FAQ_022|FAQ_019|FAQ_156|FAQ_070|FAQ_069,1,1,1,1.0,Public Toilets,original
+RET_0022_2,answerable,Could you explain can the GCC install a public toilet in our locality where none exists currently?,FAQ_022,FAQ_022|FAQ_065|FAQ_156|FAQ_070|FAQ_069,1,1,1,1.0,Public Toilets,paraphrase
+RET_0022_3,answerable,Please tell me can the GCC install a public toilet in our locality where none exists currently?,FAQ_022,FAQ_022|FAQ_019|FAQ_156|FAQ_070|FAQ_069,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0022_4,answerable,Can GCC install public toilet locality where none exists currently?,FAQ_022,FAQ_022|FAQ_156|FAQ_070|FAQ_069|FAQ_019,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0023_1,answerable,Garbage is not being collected regularly from our street. How can I report this?,FAQ_023,FAQ_023|FAQ_088|FAQ_091|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,original
+RET_0023_2,answerable,Could you explain garbage is not being collected regularly from our street. How can I report this?,FAQ_023,FAQ_023|FAQ_088|FAQ_091|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,paraphrase
+RET_0023_3,answerable,Garbage is not being collected regularly from our street. How I can report this?,FAQ_023,FAQ_023|FAQ_088|FAQ_091|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0023_4,answerable,Garbage is not being collected regularly from street. How can I report this?,FAQ_023,FAQ_023|FAQ_088|FAQ_091|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,short_or_keyword
+RET_0024_1,answerable,Garbage is being dumped in an open space illegally. What should I do?,FAQ_024,FAQ_024|FAQ_139|FAQ_015|FAQ_031|FAQ_098,1,1,1,1.0,Garbage,original
+RET_0024_2,answerable,Could you explain garbage is being dumped in an open space illegally. What should I do?,FAQ_024,FAQ_024|FAQ_139|FAQ_031|FAQ_098|FAQ_015,1,1,1,1.0,Garbage,paraphrase
+RET_0024_3,answerable,Garbage is being dumped in an open space illegally. What I should do?,FAQ_024,FAQ_024|FAQ_139|FAQ_015|FAQ_031|FAQ_098,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0024_4,answerable,Garbage is being dumped open space illegally. What should I do?,FAQ_024,FAQ_024|FAQ_139|FAQ_031|FAQ_015|FAQ_098,1,1,1,1.0,Garbage,short_or_keyword
+RET_0025_1,answerable,Overflowing bins are causing a foul smell and attracting animals. How do I complain?,FAQ_025,FAQ_025|FAQ_089|FAQ_097|FAQ_128|FAQ_015,1,1,1,1.0,Garbage,original
+RET_0025_2,answerable,Could you explain overflowing bins are causing a foul smell and attracting animals. How do I complain?,FAQ_025,FAQ_025|FAQ_089|FAQ_097|FAQ_015|FAQ_128,1,1,1,1.0,Garbage,paraphrase
+RET_0025_3,answerable,Please tell me overflowing bins are causing a foul smell and attracting animals. How do I complain?,FAQ_025,FAQ_025|FAQ_089|FAQ_097|FAQ_128|FAQ_015,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0025_4,answerable,Overflowing bins are causing foul smell and attracting animals. How do I complain?,FAQ_025,FAQ_025|FAQ_089|FAQ_128|FAQ_097|FAQ_015,1,1,1,1.0,Garbage,short_or_keyword
+RET_0026_1,answerable,My apartment doesn't get door-to-door waste collection. Can GCC arrange this?,FAQ_026,FAQ_026|FAQ_159|FAQ_090|FAQ_117|FAQ_148,1,1,1,1.0,Garbage,original
+RET_0026_2,answerable,I have a apartment doesn't get door-to-door waste collection. Can GCC arrange this?,FAQ_026,FAQ_026|FAQ_159|FAQ_090|FAQ_148|FAQ_027,1,1,1,1.0,Garbage,paraphrase
+RET_0026_3,answerable,Please tell me my apartment doesn't get door-to-door waste collection. Can GCC arrange this?,FAQ_026,FAQ_026|FAQ_159|FAQ_090|FAQ_117|FAQ_148,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0026_4,answerable,Apartment doesn't get door-to-door waste collection. Can GCC arrange this?,FAQ_026,FAQ_026|FAQ_159|FAQ_090|FAQ_117|FAQ_027,1,1,1,1.0,Garbage,short_or_keyword
+RET_0027_1,answerable,There is no proper segregation of waste in our street. What can GCC do?,FAQ_027,FAQ_027|FAQ_139|FAQ_058|FAQ_090|FAQ_015,1,1,1,1.0,Garbage,original
+RET_0027_2,answerable,We have no proper segregation of waste in our street. What can GCC do?,FAQ_027,FAQ_027|FAQ_103|FAQ_090|FAQ_045|FAQ_026,1,1,1,1.0,Garbage,paraphrase
+RET_0027_3,answerable,Please tell me there is no proper segregation of waste in our street. What can GCC do?,FAQ_027,FAQ_027|FAQ_015|FAQ_090|FAQ_155|FAQ_023,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0027_4,answerable,No proper segregation of waste street. What can GCC do?,FAQ_027,FAQ_027|FAQ_128|FAQ_090|FAQ_129|FAQ_026,1,1,1,1.0,Garbage,short_or_keyword
+RET_0028_1,answerable,The storm water drain near our house is clogged and causing water stagnation. How do I report this?,FAQ_028,FAQ_028|FAQ_029|FAQ_030|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,original
+RET_0028_2,answerable,Our storm water drain near our house is clogged and causing water stagnation. How do I report this?,FAQ_028,FAQ_028|FAQ_029|FAQ_030|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,paraphrase
+RET_0028_3,answerable,The storm water drain  near my home is clogged and causing water stagnation. How do I report this?,FAQ_028,FAQ_028|FAQ_029|FAQ_030|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,grammar_or_conversational
+RET_0028_4,answerable,Storm water drain house is clogged and causing water stagnation. How do I report this?,FAQ_028,FAQ_028|FAQ_030|FAQ_032|FAQ_029|FAQ_036,1,1,1,1.0,Strom Water Drain,short_or_keyword
+RET_0029_1,answerable,The storm water drain near our street is damaged or broken. Can GCC repair it?,FAQ_029,FAQ_029|FAQ_028|FAQ_030|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,original
+RET_0029_2,answerable,Our storm water drain near our street is damaged or broken. Can GCC repair it?,FAQ_029,FAQ_029|FAQ_028|FAQ_030|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,paraphrase
+RET_0029_3,answerable,Please tell me the storm water drain near our street is damaged or broken. Can GCC repair it?,FAQ_029,FAQ_029|FAQ_028|FAQ_030|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,grammar_or_conversational
+RET_0029_4,answerable,Storm water drain street is damaged or broken. Can GCC repair it?,FAQ_029,FAQ_029|FAQ_030|FAQ_028|FAQ_032|FAQ_036,1,1,1,1.0,Strom Water Drain,short_or_keyword
+RET_0030_1,answerable,"There is no storm water drain in our street, and rainwater accumulates during monsoon. Whom should I approach?",FAQ_030,FAQ_030|FAQ_029|FAQ_028|FAQ_036|FAQ_006,1,1,1,1.0,Strom Water Drain,original
+RET_0030_2,answerable,"We have no storm water drain in our street, and rainwater accumulates during monsoon. Whom should I approach?",FAQ_030,FAQ_030|FAQ_029|FAQ_028|FAQ_036|FAQ_006,1,1,1,1.0,Strom Water Drain,paraphrase
+RET_0030_3,answerable,"Please tell me there is no storm water drain in our street, and rainwater accumulates during monsoon. Whom should I approach?",FAQ_030,FAQ_030|FAQ_029|FAQ_028|FAQ_036|FAQ_032,1,1,1,1.0,Strom Water Drain,grammar_or_conversational
+RET_0030_4,answerable,"No storm water drain street, and rainwater accumulates during monsoon. Whom should I approach?",FAQ_030,FAQ_030|FAQ_029|FAQ_028|FAQ_036|FAQ_032,1,1,1,1.0,Strom Water Drain,short_or_keyword
+RET_0031_1,answerable,Waste materials and plastic are dumped inside the storm water drains. What should I do?,FAQ_031,FAQ_031|FAQ_030|FAQ_028|FAQ_032|FAQ_096,1,1,1,1.0,Strom Water Drain,original
+RET_0031_2,answerable,Could you explain waste materials and plastic are dumped inside the storm water drains. What should I do?,FAQ_031,FAQ_031|FAQ_028|FAQ_030|FAQ_032|FAQ_096,1,1,1,1.0,Strom Water Drain,paraphrase
+RET_0031_3,answerable,Waste materials and plastic are dumped inside the storm water drains. What I should do?,FAQ_031,FAQ_031|FAQ_030|FAQ_028|FAQ_032|FAQ_096,1,1,1,1.0,Strom Water Drain,grammar_or_conversational
+RET_0031_4,answerable,Waste materials and plastic are dumped inside storm water drains. What should I do?,FAQ_031,FAQ_031|FAQ_028|FAQ_030|FAQ_032|FAQ_096,1,1,1,1.0,Strom Water Drain,short_or_keyword
+RET_0032_1,answerable,The newly constructed storm water drain is not properly aligned and causes flooding. Can this be fixed?,FAQ_032,FAQ_032|FAQ_028|FAQ_029|FAQ_030|FAQ_036,1,1,1,1.0,Strom Water Drain,original
+RET_0032_2,answerable,Our newly constructed storm water drain is not properly aligned and causes flooding. Can this be fixed?,FAQ_032,FAQ_032|FAQ_028|FAQ_029|FAQ_030|FAQ_036,1,1,1,1.0,Strom Water Drain,paraphrase
+RET_0032_3,answerable,Please tell me the newly constructed storm water drain is not properly aligned and causes flooding. Can this be fixed?,FAQ_032,FAQ_032|FAQ_028|FAQ_029|FAQ_030|FAQ_036,1,1,1,1.0,Strom Water Drain,grammar_or_conversational
+RET_0032_4,answerable,Newly constructed storm water drain is not properly aligned and causes flooding. Can this be fixed?,FAQ_032,FAQ_032|FAQ_028|FAQ_029|FAQ_030|FAQ_036,1,1,1,1.0,Strom Water Drain,short_or_keyword
+RET_0033_1,answerable,A shop has encroached onto the footpath. Can GCC remove it?,FAQ_033,FAQ_033|FAQ_050|FAQ_106|FAQ_090|FAQ_105,1,1,1,1.0,General,original
+RET_0033_2,answerable,Could you explain a shop has encroached onto the footpath. Can GCC remove it?,FAQ_033,FAQ_033|FAQ_050|FAQ_106|FAQ_161|FAQ_105,1,1,1,1.0,General,paraphrase
+RET_0033_3,answerable,Please tell me a shop has encroached onto the footpath. Can GCC remove it?,FAQ_033,FAQ_033|FAQ_050|FAQ_106|FAQ_090|FAQ_105,1,1,1,1.0,General,grammar_or_conversational
+RET_0033_4,answerable,Shop has encroached onto footpath. Can GCC remove it?,FAQ_033,FAQ_033|FAQ_106|FAQ_050|FAQ_161|FAQ_105,1,1,1,1.0,General,short_or_keyword
+RET_0034_1,answerable,My marriage assistance application is pending.,FAQ_034,FAQ_034|FAQ_075|FAQ_115|FAQ_152|FAQ_035,1,1,1,1.0,General,original
+RET_0034_2,answerable,I have a marriage assistance application is pending?,FAQ_034,FAQ_034|FAQ_075|FAQ_115|FAQ_152|FAQ_127,1,1,1,1.0,General,paraphrase
+RET_0034_3,answerable,Please tell me my marriage assistance application is pending?,FAQ_034,FAQ_034|FAQ_075|FAQ_115|FAQ_152|FAQ_035,1,1,1,1.0,General,grammar_or_conversational
+RET_0034_4,answerable,Marriage assistance application is pending?,FAQ_034,FAQ_034|FAQ_075|FAQ_115|FAQ_152|FAQ_162,1,1,1,1.0,General,short_or_keyword
+RET_0035_1,answerable,I'm facing a delay in getting my trade license certificate.,FAQ_035,FAQ_035|FAQ_083|FAQ_082|FAQ_086|FAQ_084,1,1,1,1.0,General,original
+RET_0035_2,answerable,Could you explain i'm facing a delay in getting my trade license certificate?,FAQ_035,FAQ_035|FAQ_083|FAQ_082|FAQ_086|FAQ_084,1,1,1,1.0,General,paraphrase
+RET_0035_3,answerable,Please tell me i'm facing a delay in getting my trade license certificate?,FAQ_035,FAQ_035|FAQ_083|FAQ_082|FAQ_086|FAQ_084,1,1,1,1.0,General,grammar_or_conversational
+RET_0035_4,answerable,Facing delay getting trade license certificate?,FAQ_035,FAQ_035|FAQ_082|FAQ_086|FAQ_083|FAQ_087,1,1,1,1.0,General,short_or_keyword
+RET_0036_1,answerable,Drainage construction in our street is taking too long.,FAQ_036,FAQ_036|FAQ_157|FAQ_030|FAQ_076|FAQ_029,1,1,1,1.0,General,original
+RET_0036_2,answerable,Could you explain drainage construction in our street is taking too long?,FAQ_036,FAQ_036|FAQ_157|FAQ_030|FAQ_076|FAQ_032,1,1,1,1.0,General,paraphrase
+RET_0036_3,answerable,Please tell me drainage construction in our street is taking too long?,FAQ_036,FAQ_036|FAQ_157|FAQ_030|FAQ_076|FAQ_032,1,1,1,1.0,General,grammar_or_conversational
+RET_0036_4,answerable,Drainage construction street is taking too long?,FAQ_036,FAQ_036|FAQ_131|FAQ_157|FAQ_030|FAQ_076,1,1,1,1.0,General,short_or_keyword
+RET_0037_1,answerable,Recently laid roads are already damaged.,FAQ_037,FAQ_037|FAQ_162|FAQ_102|FAQ_106|FAQ_103,1,1,1,1.0,General,original
+RET_0037_2,answerable,Could you explain recently laid roads are already damaged?,FAQ_037,FAQ_037|FAQ_162|FAQ_102|FAQ_106|FAQ_154,1,1,1,1.0,General,paraphrase
+RET_0037_3,answerable,Please tell me recently laid roads are already damaged?,FAQ_037,FAQ_037|FAQ_162|FAQ_102|FAQ_106|FAQ_052,1,1,1,1.0,General,grammar_or_conversational
+RET_0037_4,answerable,Recently laid roads are already damaged?,FAQ_037,FAQ_037|FAQ_162|FAQ_102|FAQ_106|FAQ_103,1,1,1,1.0,General,short_or_keyword
+RET_0038_1,answerable,Illegal banners and hoardings are blocking visibility.,FAQ_038,FAQ_038|FAQ_157|FAQ_161|FAQ_024|FAQ_137,1,1,1,1.0,General,original
+RET_0038_2,answerable,Could you explain illegal banners and hoardings are blocking visibility?,FAQ_038,FAQ_038|FAQ_157|FAQ_161|FAQ_024|FAQ_106,1,1,1,1.0,General,paraphrase
+RET_0038_3,answerable,Please tell me illegal banners and hoardings are blocking visibility?,FAQ_038,FAQ_038|FAQ_157|FAQ_161|FAQ_024|FAQ_106,1,1,1,1.0,General,grammar_or_conversational
+RET_0038_4,answerable,Illegal banners and hoardings are blocking visibility?,FAQ_038,FAQ_038|FAQ_161|FAQ_024|FAQ_157|FAQ_137,1,1,1,1.0,General,short_or_keyword
+RET_0039_1,answerable,The pedestrian subway near our area is waterlogged.,FAQ_039,FAQ_039|FAQ_052|FAQ_068|FAQ_100|FAQ_028,1,1,1,1.0,General,original
+RET_0039_2,answerable,Our pedestrian subway near our area is waterlogged?,FAQ_039,FAQ_039|FAQ_052|FAQ_028|FAQ_074|FAQ_068,1,1,1,1.0,General,paraphrase
+RET_0039_3,answerable,The pedestrian subway near in our area is waterlogged?,FAQ_039,FAQ_039|FAQ_052|FAQ_028|FAQ_074|FAQ_068,1,1,1,1.0,General,grammar_or_conversational
+RET_0039_4,answerable,Pedestrian subway area is waterlogged?,FAQ_039,FAQ_039|FAQ_161|FAQ_145|FAQ_106|FAQ_109,1,1,1,1.0,General,short_or_keyword
+RET_0040_1,answerable,We need food assistance for a group of migrant workers.,FAQ_040,FAQ_040|FAQ_093|FAQ_041|FAQ_133|FAQ_014,1,1,1,1.0,General,original
+RET_0040_2,answerable,Could you explain we need food assistance for a group of migrant workers?,FAQ_040,FAQ_040|FAQ_093|FAQ_041|FAQ_133|FAQ_014,1,1,1,1.0,General,paraphrase
+RET_0040_3,answerable,Please tell me we need food assistance for a group of migrant workers?,FAQ_040,FAQ_040|FAQ_093|FAQ_041|FAQ_133|FAQ_014,1,1,1,1.0,General,grammar_or_conversational
+RET_0040_4,answerable,Need food assistance for group of migrant workers?,FAQ_040,FAQ_040|FAQ_133|FAQ_041|FAQ_027|FAQ_014,1,1,1,1.0,General,short_or_keyword
+RET_0041_1,answerable,"Due to flooding, our area needs a relief shelter.",FAQ_041,FAQ_041|FAQ_049|FAQ_017|FAQ_040|FAQ_028,1,1,1,1.0,General,original
+RET_0041_2,answerable,"Could you explain due to flooding, our area needs a relief shelter?",FAQ_041,FAQ_041|FAQ_049|FAQ_017|FAQ_040|FAQ_030,1,1,1,1.0,General,paraphrase
+RET_0041_3,answerable,"Please tell me due to flooding, our area needs a relief shelter?",FAQ_041,FAQ_041|FAQ_040|FAQ_017|FAQ_049|FAQ_030,1,1,1,1.0,General,grammar_or_conversational
+RET_0041_4,answerable,"Due to flooding, area needs relief shelter?",FAQ_041,FAQ_041|FAQ_032|FAQ_017|FAQ_040|FAQ_030,1,1,1,1.0,General,short_or_keyword
+RET_0042_1,answerable,The street light in our area is not working. How can I report it?,FAQ_042,FAQ_042|FAQ_009|FAQ_049|FAQ_048|FAQ_062,1,1,1,1.0,Street Light,original
+RET_0042_2,answerable,Our street light in our area is not working. How can I report it?,FAQ_042,FAQ_042|FAQ_009|FAQ_049|FAQ_043|FAQ_062,1,1,1,1.0,Street Light,paraphrase
+RET_0042_3,answerable,The street light in in our area is not working. How I can report it?,FAQ_042,FAQ_042|FAQ_049|FAQ_009|FAQ_062|FAQ_048,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0042_4,answerable,Street light area is not working. How can I report it?,FAQ_042,FAQ_042|FAQ_009|FAQ_049|FAQ_043|FAQ_062,1,1,1,1.0,Street Light,short_or_keyword
+RET_0043_1,answerable,There is an electric shock when touching the street light pole near our house. What should we do immediately?,FAQ_043,FAQ_043|FAQ_010|FAQ_044|FAQ_046|FAQ_009,1,1,1,1.0,Street Light,original
+RET_0043_2,answerable,We have an electric shock when touching the street light pole near our house. What should we do immediately?,FAQ_043,FAQ_043|FAQ_044|FAQ_010|FAQ_009|FAQ_046,1,1,1,1.0,Street Light,paraphrase
+RET_0043_3,answerable,There is an electric shock when touching the street light pole  near my home. What should we do immediately?,FAQ_043,FAQ_043|FAQ_044|FAQ_010|FAQ_046|FAQ_009,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0043_4,answerable,Electric shock when touching street light pole house. What should we do immediately?,FAQ_043,FAQ_043|FAQ_044|FAQ_010|FAQ_046|FAQ_009,1,1,1,1.0,Street Light,short_or_keyword
+RET_0044_1,answerable,The electric pole is damaged and poses a safety hazard. How do I complain?,FAQ_044,FAQ_044|FAQ_043|FAQ_010|FAQ_052|FAQ_054,1,1,1,1.0,Street Light,original
+RET_0044_2,answerable,Our electric pole is damaged and poses a safety hazard. How do I complain?,FAQ_044,FAQ_044|FAQ_043|FAQ_010|FAQ_052|FAQ_042,1,1,1,1.0,Street Light,paraphrase
+RET_0044_3,answerable,Please tell me the electric pole is damaged and poses a safety hazard. How do I complain?,FAQ_044,FAQ_044|FAQ_043|FAQ_010|FAQ_052|FAQ_054,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0044_4,answerable,Electric pole is damaged and poses safety hazard. How do I complain?,FAQ_044,FAQ_044|FAQ_043|FAQ_010|FAQ_052|FAQ_046,1,1,1,1.0,Street Light,short_or_keyword
+RET_0045_1,answerable,Our street does not have any street lights. Can GCC install new lights?,FAQ_045,FAQ_045|FAQ_009|FAQ_042|FAQ_108|FAQ_049,1,1,1,1.0,Street Light,original
+RET_0045_2,answerable,Could you explain our street does not have any street lights. Can GCC install new lights?,FAQ_045,FAQ_045|FAQ_009|FAQ_042|FAQ_108|FAQ_049,1,1,1,1.0,Street Light,paraphrase
+RET_0045_3,answerable,Please tell me our street does not have any street lights. Can GCC install new lights?,FAQ_045,FAQ_045|FAQ_009|FAQ_042|FAQ_108|FAQ_049,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0045_4,answerable,Street does not have any street lights. Can GCC install new lights?,FAQ_045,FAQ_045|FAQ_009|FAQ_042|FAQ_108|FAQ_049,1,1,1,1.0,Street Light,short_or_keyword
+RET_0046_1,answerable,We request to shift the current street light pole due to obstruction. How can we raise this?,FAQ_046,FAQ_046|FAQ_044|FAQ_043|FAQ_049|FAQ_048,1,1,1,1.0,Street Light,original
+RET_0046_2,answerable,Could you explain we request to shift the current street light pole due to obstruction. How can we raise this?,FAQ_046,FAQ_046|FAQ_044|FAQ_043|FAQ_049|FAQ_048,1,1,1,1.0,Street Light,paraphrase
+RET_0046_3,answerable,Please tell me we request to shift the current street light pole due to obstruction. How can we raise this?,FAQ_046,FAQ_046|FAQ_044|FAQ_043|FAQ_049|FAQ_048,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0046_4,answerable,Request to shift current street light pole due to obstruction. How can we raise this?,FAQ_046,FAQ_046|FAQ_044|FAQ_049|FAQ_043|FAQ_010,1,1,1,1.0,Street Light,short_or_keyword
+RET_0047_1,answerable,Overhead electrical wires in our street are tangled and hanging dangerously. Can this be fixed?,FAQ_047,FAQ_047|FAQ_163|FAQ_107|FAQ_044|FAQ_108,1,1,1,1.0,Street Light,original
+RET_0047_2,answerable,Could you explain overhead electrical wires in our street are tangled and hanging dangerously. Can this be fixed?,FAQ_047,FAQ_047|FAQ_163|FAQ_107|FAQ_044|FAQ_108,1,1,1,1.0,Street Light,paraphrase
+RET_0047_3,answerable,Please tell me overhead electrical wires in our street are tangled and hanging dangerously. Can this be fixed?,FAQ_047,FAQ_047|FAQ_163|FAQ_044|FAQ_107|FAQ_010,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0047_4,answerable,Overhead electrical wires street are tangled and hanging dangerously. Can this be fixed?,FAQ_047,FAQ_047|FAQ_163|FAQ_107|FAQ_010|FAQ_044,1,1,1,1.0,Street Light,short_or_keyword
+RET_0048_1,answerable,The street light in our street remains on even during the day. What is the reason?,FAQ_048,FAQ_048|FAQ_042|FAQ_009|FAQ_046|FAQ_043,1,1,1,1.0,Street Light,original
+RET_0048_2,answerable,Our street light in our street remains on even during the day. What is the reason?,FAQ_048,FAQ_048|FAQ_042|FAQ_009|FAQ_046|FAQ_043,1,1,1,1.0,Street Light,paraphrase
+RET_0048_3,answerable,Please tell me the street light in our street remains on even during the day. What is the reason?,FAQ_048,FAQ_048|FAQ_042|FAQ_009|FAQ_046|FAQ_043,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0048_4,answerable,Street light street remains on even during day. What is reason?,FAQ_048,FAQ_048|FAQ_042|FAQ_046|FAQ_043|FAQ_009,1,1,1,1.0,Street Light,short_or_keyword
+RET_0049_1,answerable,Our area is very dark at night due to inadequate lighting. Can this be improved?,FAQ_049,FAQ_049|FAQ_108|FAQ_063|FAQ_156|FAQ_164,1,1,1,1.0,Street Light,original
+RET_0049_2,answerable,Could you explain our area is very dark at night due to inadequate lighting. Can this be improved?,FAQ_049,FAQ_049|FAQ_108|FAQ_063|FAQ_156|FAQ_164,1,1,1,1.0,Street Light,paraphrase
+RET_0049_3,answerable,Please tell me our area is very dark at night due to inadequate lighting. Can this be improved?,FAQ_049,FAQ_049|FAQ_108|FAQ_063|FAQ_156|FAQ_164,1,1,1,1.0,Street Light,grammar_or_conversational
+RET_0049_4,answerable,Area is very dark at night due to inadequate lighting. Can this be improved?,FAQ_049,FAQ_049|FAQ_108|FAQ_063|FAQ_156|FAQ_164,1,1,1,1.0,Street Light,short_or_keyword
+RET_0050_1,answerable,A tree has fallen inside the park or on the road. Whom should I contact?,FAQ_050,FAQ_050|FAQ_167|FAQ_055|FAQ_013|FAQ_054,1,1,1,1.0,Parks & Playfields,original
+RET_0050_2,answerable,Could you explain a tree has fallen inside the park or on the road. Whom should I contact?,FAQ_050,FAQ_050|FAQ_167|FAQ_054|FAQ_013|FAQ_051,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0050_3,answerable,Please tell me a tree has fallen inside the park or on the road. Whom should I contact?,FAQ_050,FAQ_050|FAQ_013|FAQ_051|FAQ_167|FAQ_054,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0050_4,answerable,Tree has fallen inside park or on road. Whom should I contact?,FAQ_050,FAQ_050|FAQ_055|FAQ_167|FAQ_062|FAQ_054,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0051_1,answerable,The park in our area is not well maintained. How can we report this?,FAQ_051,FAQ_051|FAQ_057|FAQ_060|FAQ_059|FAQ_062,1,1,1,1.0,Parks & Playfields,original
+RET_0051_2,answerable,Our park in our area is not well maintained. How can we report this?,FAQ_051,FAQ_051|FAQ_057|FAQ_060|FAQ_059|FAQ_062,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0051_3,answerable,The park in in our area is not well maintained. How can we report this?,FAQ_051,FAQ_051|FAQ_057|FAQ_052|FAQ_062|FAQ_060,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0051_4,answerable,Park area is not well maintained. How can we report this?,FAQ_051,FAQ_051|FAQ_057|FAQ_060|FAQ_054|FAQ_092,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0052_1,answerable,The playground near our area is damaged or unusable. Where do I complain?,FAQ_052,FAQ_052|FAQ_059|FAQ_051|FAQ_053|FAQ_044,1,1,1,1.0,Parks & Playfields,original
+RET_0052_2,answerable,Our playground near our area is damaged or unusable. Where do I complain?,FAQ_052,FAQ_052|FAQ_051|FAQ_059|FAQ_053|FAQ_044,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0052_3,answerable,The playground near in our area is damaged or unusable. Where do I complain?,FAQ_052,FAQ_052|FAQ_051|FAQ_059|FAQ_044|FAQ_054,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0052_4,answerable,Playground area is damaged or unusable. Where do I complain?,FAQ_052,FAQ_052|FAQ_051|FAQ_059|FAQ_044|FAQ_054,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0053_1,answerable,There’s a problem with the center median near the park area. What should I do?,FAQ_053,FAQ_053|FAQ_166|FAQ_051|FAQ_135|FAQ_052,1,1,1,1.0,Parks & Playfields,original
+RET_0053_2,answerable,Could you explain there’s a problem with the center median near the park area. What should I do?,FAQ_053,FAQ_053|FAQ_166|FAQ_051|FAQ_135|FAQ_054,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0053_3,answerable,There’s a problem with the center median near the park area. What I should do?,FAQ_053,FAQ_053|FAQ_166|FAQ_051|FAQ_135|FAQ_052,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0053_4,answerable,There’s problem with center median park area. What should I do?,FAQ_053,FAQ_053|FAQ_166|FAQ_051|FAQ_135|FAQ_054,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0054_1,answerable,The traffic island in our junction is unclean or poorly maintained. Can I report it?,FAQ_054,FAQ_054|FAQ_051|FAQ_132|FAQ_155|FAQ_014,1,1,1,1.0,Parks & Playfields,original
+RET_0054_2,answerable,Our traffic island in our junction is unclean or poorly maintained. Can I report it?,FAQ_054,FAQ_054|FAQ_051|FAQ_132|FAQ_155|FAQ_014,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0054_3,answerable,The traffic island in our junction is unclean or poorly maintained. Can we report it?,FAQ_054,FAQ_054|FAQ_051|FAQ_132|FAQ_155|FAQ_014,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0054_4,answerable,Traffic island junction is unclean or poorly maintained. Can I report it?,FAQ_054,FAQ_054|FAQ_051|FAQ_132|FAQ_106|FAQ_014,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0055_1,answerable,Someone is cutting trees without permission in our neighborhood. What should I do?,FAQ_055,FAQ_055|FAQ_073|FAQ_056|FAQ_050|FAQ_137,1,1,1,1.0,Parks & Playfields,original
+RET_0055_2,answerable,Could you explain someone is cutting trees without permission in our neighborhood. What should I do?,FAQ_055,FAQ_055|FAQ_073|FAQ_050|FAQ_056|FAQ_094,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0055_3,answerable,Someone is cutting trees without permission in our neighborhood. What I should do?,FAQ_055,FAQ_055|FAQ_073|FAQ_056|FAQ_050|FAQ_137,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0055_4,answerable,Someone is cutting trees without permission neighborhood. What should I do?,FAQ_055,FAQ_055|FAQ_073|FAQ_050|FAQ_056|FAQ_141,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0056_1,answerable,Trees are blocking pathways or encroaching into roads. Can this be cleared?,FAQ_056,FAQ_056|FAQ_106|FAQ_157|FAQ_076|FAQ_107,1,1,1,1.0,Parks & Playfields,original
+RET_0056_2,answerable,Could you explain trees are blocking pathways or encroaching into roads. Can this be cleared?,FAQ_056,FAQ_056|FAQ_106|FAQ_157|FAQ_076|FAQ_107,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0056_3,answerable,Please tell me trees are blocking pathways or encroaching into roads. Can this be cleared?,FAQ_056,FAQ_056|FAQ_106|FAQ_050|FAQ_157|FAQ_076,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0056_4,answerable,Trees are blocking pathways or encroaching into roads. Can this be cleared?,FAQ_056,FAQ_056|FAQ_106|FAQ_157|FAQ_076|FAQ_107,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0057_1,answerable,The park is not clean and littered. How can this be resolved?,FAQ_057,FAQ_057|FAQ_051|FAQ_060|FAQ_052|FAQ_062,1,1,1,1.0,Parks & Playfields,original
+RET_0057_2,answerable,Our park is not clean and littered. How can this be resolved?,FAQ_057,FAQ_057|FAQ_051|FAQ_060|FAQ_052|FAQ_062,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0057_3,answerable,Please tell me the park is not clean and littered. How can this be resolved?,FAQ_057,FAQ_057|FAQ_051|FAQ_060|FAQ_052|FAQ_062,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0057_4,answerable,Park is not clean and littered. How can this be resolved?,FAQ_057,FAQ_057|FAQ_051|FAQ_060|FAQ_054|FAQ_062,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0058_1,answerable,Our park lacks proper greenery. Can new plants be added?,FAQ_058,FAQ_058|FAQ_051|FAQ_103|FAQ_056|FAQ_045,1,1,1,1.0,Parks & Playfields,original
+RET_0058_2,answerable,Could you explain our park lacks proper greenery. Can new plants be added?,FAQ_058,FAQ_058|FAQ_051|FAQ_103|FAQ_056|FAQ_045,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0058_3,answerable,Please tell me our park lacks proper greenery. Can new plants be added?,FAQ_058,FAQ_058|FAQ_051|FAQ_057|FAQ_103|FAQ_045,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0058_4,answerable,Park lacks proper greenery. Can new plants be added?,FAQ_058,FAQ_058|FAQ_051|FAQ_103|FAQ_056|FAQ_045,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0059_1,answerable,The play equipment in the park is broken or missing. How do I report?,FAQ_059,FAQ_059|FAQ_051|FAQ_057|FAQ_094|FAQ_052,1,1,1,1.0,Parks & Playfields,original
+RET_0059_2,answerable,Our play equipment in the park is broken or missing. How do I report?,FAQ_059,FAQ_059|FAQ_051|FAQ_057|FAQ_094|FAQ_052,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0059_3,answerable,Please tell me the play equipment in the park is broken or missing. How do I report?,FAQ_059,FAQ_059|FAQ_051|FAQ_057|FAQ_094|FAQ_052,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0059_4,answerable,Play equipment park is broken or missing. How do I report?,FAQ_059,FAQ_059|FAQ_051|FAQ_057|FAQ_094|FAQ_052,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0060_1,answerable,The park is not opened/closed on time. What can I do?,FAQ_060,FAQ_060|FAQ_051|FAQ_062|FAQ_057|FAQ_014,1,1,1,1.0,Parks & Playfields,original
+RET_0060_2,answerable,Our park is not opened/closed on time. What can I do?,FAQ_060,FAQ_060|FAQ_051|FAQ_059|FAQ_062|FAQ_057,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0060_3,answerable,The park is not opened/closed on time. What Can we do?,FAQ_060,FAQ_060|FAQ_051|FAQ_057|FAQ_062|FAQ_094,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0060_4,answerable,Park is not opened/closed on time. What can I do?,FAQ_060,FAQ_060|FAQ_051|FAQ_059|FAQ_062|FAQ_057,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0061_1,answerable,There are no toilets in the park or the toilets are unusable. Whom should I approach?,FAQ_061,FAQ_061|FAQ_062|FAQ_068|FAQ_155|FAQ_057,1,1,1,1.0,Parks & Playfields,original
+RET_0061_2,answerable,Could you explain there are no toilets in the park or the toilets are unusable. Whom should I approach?,FAQ_061,FAQ_061|FAQ_062|FAQ_068|FAQ_155|FAQ_057,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0061_3,answerable,Please tell me there are no toilets in the park or the toilets are unusable. Whom should I approach?,FAQ_061,FAQ_061|FAQ_062|FAQ_068|FAQ_155|FAQ_057,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0061_4,answerable,There are no toilets park or toilets are unusable. Whom should I approach?,FAQ_061,FAQ_061|FAQ_062|FAQ_018|FAQ_155|FAQ_019,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0062_1,answerable,There are no lights or the lights are not working inside the park. How can I raise this?,FAQ_062,FAQ_062|FAQ_042|FAQ_063|FAQ_009|FAQ_049,1,1,1,1.0,Parks & Playfields,original
+RET_0062_2,answerable,Could you explain there are no lights or the lights are not working inside the park. How can I raise this?,FAQ_062,FAQ_062|FAQ_042|FAQ_063|FAQ_009|FAQ_058,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0062_3,answerable,There are no lights or the lights are not working inside the park. How I can raise this?,FAQ_062,FAQ_062|FAQ_042|FAQ_063|FAQ_009|FAQ_059,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0062_4,answerable,There are no lights or lights are not working inside park. How can I raise this?,FAQ_062,FAQ_062|FAQ_042|FAQ_049|FAQ_009|FAQ_063,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0063_1,answerable,The park or playground feels unsafe at night. Can this be addressed?,FAQ_063,FAQ_063|FAQ_064|FAQ_051|FAQ_164|FAQ_062,1,1,1,1.0,Parks & Playfields,original
+RET_0063_2,answerable,Our park or playground feels unsafe at night. Can this be addressed?,FAQ_063,FAQ_063|FAQ_064|FAQ_051|FAQ_164|FAQ_156,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0063_3,answerable,Please tell me the park or playground feels unsafe at night. Can this be addressed?,FAQ_063,FAQ_063|FAQ_064|FAQ_051|FAQ_164|FAQ_062,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0063_4,answerable,Park or playground feels unsafe at night. Can this be addressed?,FAQ_063,FAQ_063|FAQ_064|FAQ_051|FAQ_164|FAQ_062,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0064_1,answerable,Women feel unsafe using the park in the evenings. Can security be improved?,FAQ_064,FAQ_064|FAQ_063|FAQ_164|FAQ_109|FAQ_057,1,1,1,1.0,Parks & Playfields,original
+RET_0064_2,answerable,Could you explain women feel unsafe using the park in the evenings. Can security be improved?,FAQ_064,FAQ_064|FAQ_063|FAQ_164|FAQ_109|FAQ_057,1,1,1,1.0,Parks & Playfields,paraphrase
+RET_0064_3,answerable,Please tell me women feel unsafe using the park in the evenings. Can security be improved?,FAQ_064,FAQ_064|FAQ_063|FAQ_164|FAQ_109|FAQ_057,1,1,1,1.0,Parks & Playfields,grammar_or_conversational
+RET_0064_4,answerable,Women feel unsafe using park evenings. Can security be improved?,FAQ_064,FAQ_064|FAQ_063|FAQ_164|FAQ_109|FAQ_051,1,1,1,1.0,Parks & Playfields,short_or_keyword
+RET_0065_1,answerable,Why is the public toilet in my area always closed or locked?,FAQ_065,FAQ_065|FAQ_019|FAQ_144|FAQ_145|FAQ_020,1,1,1,1.0,Public Toilets,original
+RET_0065_2,answerable,What is causing the public toilet in my area always closed or locked?,FAQ_065,FAQ_065|FAQ_019|FAQ_021|FAQ_145|FAQ_144,1,1,1,1.0,Public Toilets,paraphrase
+RET_0065_3,answerable,Please tell me why is the public toilet in my area always closed or locked?,FAQ_065,FAQ_065|FAQ_019|FAQ_144|FAQ_145|FAQ_020,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0065_4,answerable,Public toilet area always closed or locked?,FAQ_065,FAQ_065|FAQ_019|FAQ_144|FAQ_145|FAQ_021,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0066_1,answerable,The toilet near the market is very dirty and smells bad. What can be done?,FAQ_066,FAQ_066|FAQ_021|FAQ_107|FAQ_146|FAQ_135,1,1,1,1.0,Public Toilets,original
+RET_0066_2,answerable,Our toilet near the market is very dirty and smells bad. What can be done?,FAQ_066,FAQ_066|FAQ_021|FAQ_107|FAQ_146|FAQ_135,1,1,1,1.0,Public Toilets,paraphrase
+RET_0066_3,answerable,Please tell me the toilet near the market is very dirty and smells bad. What can be done?,FAQ_066,FAQ_066|FAQ_021|FAQ_107|FAQ_146|FAQ_135,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0066_4,answerable,Toilet market is very dirty and smells bad. What can be done?,FAQ_066,FAQ_066|FAQ_021|FAQ_107|FAQ_146|FAQ_135,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0067_1,answerable,Why are we charged for using certain public toilets even when they are unhygienic?,FAQ_067,FAQ_067|FAQ_065|FAQ_021|FAQ_071|FAQ_142,1,1,1,1.0,Public Toilets,original
+RET_0067_2,answerable,Could you explain why are we charged for using certain public toilets even when they are unhygienic?,FAQ_067,FAQ_067|FAQ_065|FAQ_021|FAQ_071|FAQ_142,1,1,1,1.0,Public Toilets,paraphrase
+RET_0067_3,answerable,Please tell me why are we charged for using certain public toilets even when they are unhygienic?,FAQ_067,FAQ_067|FAQ_065|FAQ_071|FAQ_021|FAQ_142,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0067_4,answerable,Why are we charged for using certain public toilets even when they are unhygienic?,FAQ_067,FAQ_067|FAQ_065|FAQ_021|FAQ_071|FAQ_142,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0068_1,answerable,The toilet at the bus stand has no water supply. How can this be fixed?,FAQ_068,FAQ_068|FAQ_020|FAQ_021|FAQ_143|FAQ_144,1,1,1,1.0,Public Toilets,original
+RET_0068_2,answerable,Our toilet at the bus stand has no water supply. How can this be fixed?,FAQ_068,FAQ_068|FAQ_020|FAQ_021|FAQ_144|FAQ_143,1,1,1,1.0,Public Toilets,paraphrase
+RET_0068_3,answerable,Please tell me the toilet at the bus stand has no water supply. How can this be fixed?,FAQ_068,FAQ_068|FAQ_020|FAQ_021|FAQ_144|FAQ_143,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0068_4,answerable,Toilet at bus stand has no water supply. How can this be fixed?,FAQ_068,FAQ_068|FAQ_021|FAQ_020|FAQ_144|FAQ_143,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0069_1,answerable,Illegal activities are happening around the public toilet. How can this be addressed?,FAQ_069,FAQ_069|FAQ_145|FAQ_092|FAQ_021|FAQ_143,1,1,1,1.0,Public Toilets,original
+RET_0069_2,answerable,Could you explain illegal activities are happening around the public toilet. How can this be addressed?,FAQ_069,FAQ_069|FAQ_145|FAQ_092|FAQ_021|FAQ_067,1,1,1,1.0,Public Toilets,paraphrase
+RET_0069_3,answerable,Please tell me illegal activities are happening around the public toilet. How can this be addressed?,FAQ_069,FAQ_069|FAQ_145|FAQ_066|FAQ_092|FAQ_021,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0069_4,answerable,Illegal activities are happening around public toilet. How can this be addressed?,FAQ_069,FAQ_069|FAQ_145|FAQ_067|FAQ_092|FAQ_021,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0070_1,answerable,Can GCC construct a new public toilet near our neighborhood?,FAQ_070,FAQ_070|FAQ_021|FAQ_022|FAQ_143|FAQ_019,1,1,1,1.0,Public Toilets,original
+RET_0070_2,answerable,Could you explain can GCC construct a new public toilet near our neighborhood?,FAQ_070,FAQ_070|FAQ_022|FAQ_021|FAQ_066|FAQ_019,1,1,1,1.0,Public Toilets,paraphrase
+RET_0070_3,answerable,Please tell me can GCC construct a new public toilet near our neighborhood?,FAQ_070,FAQ_070|FAQ_066|FAQ_022|FAQ_021|FAQ_019,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0070_4,answerable,Can GCC construct new public toilet neighborhood?,FAQ_070,FAQ_070|FAQ_022|FAQ_146|FAQ_143|FAQ_019,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0071_1,answerable,Are there measures for women’s safety in public toilets?,FAQ_071,FAQ_071|FAQ_064|FAQ_109|FAQ_069|FAQ_156,1,1,1,1.0,Public Toilets,original
+RET_0071_2,answerable,Does GCC provide measures for women’s safety in public toilets?,FAQ_071,FAQ_071|FAQ_164|FAQ_064|FAQ_070|FAQ_109,1,1,1,1.0,Public Toilets,paraphrase
+RET_0071_3,answerable,Please tell me are there measures for women’s safety in public toilets?,FAQ_071,FAQ_071|FAQ_064|FAQ_156|FAQ_069|FAQ_109,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0071_4,answerable,Are there measures for women’s safety public toilets?,FAQ_071,FAQ_071|FAQ_109|FAQ_064|FAQ_069|FAQ_164,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0072_1,answerable,How can I apply for building plan sanction from GCC?,FAQ_072,FAQ_072|FAQ_077|FAQ_075|FAQ_157|FAQ_076,1,1,1,1.0,Building Plan Permission,original
+RET_0072_2,answerable,What is the way to apply for building plan sanction from GCC?,FAQ_072,FAQ_072|FAQ_077|FAQ_075|FAQ_076|FAQ_078,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0072_3,answerable,How I can apply for building plan sanction from GCC?,FAQ_072,FAQ_072|FAQ_077|FAQ_075|FAQ_157|FAQ_076,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0072_4,answerable,Apply for building plan sanction from GCC?,FAQ_072,FAQ_072|FAQ_077|FAQ_075|FAQ_157|FAQ_076,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0073_1,answerable,My neighbor is constructing a building without proper permission. What should I do?,FAQ_073,FAQ_073|FAQ_076|FAQ_157|FAQ_055|FAQ_075,1,1,1,1.0,Building Plan Permission,original
+RET_0073_2,answerable,I have a neighbor is constructing a building without proper permission. What should I do?,FAQ_073,FAQ_073|FAQ_076|FAQ_157|FAQ_075|FAQ_055,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0073_3,answerable,My neighbor is constructing a building without proper permission. What I should do?,FAQ_073,FAQ_073|FAQ_076|FAQ_157|FAQ_055|FAQ_075,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0073_4,answerable,Neighbor is constructing building without proper permission. What should I do?,FAQ_073,FAQ_073|FAQ_076|FAQ_055|FAQ_157|FAQ_079,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0074_1,answerable,There is a violation of building bylaws near my area. How can I report it?,FAQ_074,FAQ_074|FAQ_157|FAQ_076|FAQ_073|FAQ_075,1,1,1,1.0,Building Plan Permission,original
+RET_0074_2,answerable,We have a violation of building bylaws near my area. How can I report it?,FAQ_074,FAQ_074|FAQ_157|FAQ_076|FAQ_075|FAQ_073,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0074_3,answerable,There is a violation of building bylaws near my area. How I can report it?,FAQ_074,FAQ_074|FAQ_157|FAQ_076|FAQ_073|FAQ_075,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0074_4,answerable,Violation of building bylaws area. How can I report it?,FAQ_074,FAQ_074|FAQ_157|FAQ_076|FAQ_077|FAQ_072,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0075_1,answerable,Why is my building plan application delayed?,FAQ_075,FAQ_075|FAQ_076|FAQ_157|FAQ_072|FAQ_079,1,1,1,1.0,Building Plan Permission,original
+RET_0075_2,answerable,What is causing my building plan application delayed?,FAQ_075,FAQ_075|FAQ_076|FAQ_157|FAQ_073|FAQ_078,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0075_3,answerable,Please tell me why is my building plan application delayed?,FAQ_075,FAQ_075|FAQ_076|FAQ_157|FAQ_079|FAQ_072,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0075_4,answerable,Building plan application delayed?,FAQ_075,FAQ_075|FAQ_072|FAQ_076|FAQ_079|FAQ_077,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0076_1,answerable,Can I construct additional floors after getting building plan approval?,FAQ_076,FAQ_076|FAQ_075|FAQ_079|FAQ_072|FAQ_086,1,1,1,1.0,Building Plan Permission,original
+RET_0076_2,answerable,Is it possible to construct additional floors after getting building plan approval?,FAQ_076,FAQ_076|FAQ_075|FAQ_072|FAQ_079|FAQ_157,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0076_3,answerable,Can we construct additional floors after getting building plan approval?,FAQ_076,FAQ_076|FAQ_075|FAQ_079|FAQ_072|FAQ_086,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0076_4,answerable,Construct additional floors after getting building plan approval?,FAQ_076,FAQ_076|FAQ_075|FAQ_079|FAQ_072|FAQ_086,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0077_1,answerable,What action does GCC take against illegal constructions?,FAQ_077,FAQ_077|FAQ_161|FAQ_072|FAQ_073|FAQ_033,1,1,1,1.0,Building Plan Permission,original
+RET_0077_2,answerable,Could you explain what action does GCC take against illegal constructions?,FAQ_077,FAQ_077|FAQ_161|FAQ_072|FAQ_073|FAQ_090,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0077_3,answerable,Please tell me what action does GCC take against illegal constructions?,FAQ_077,FAQ_077|FAQ_161|FAQ_072|FAQ_073|FAQ_090,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0077_4,answerable,What action does GCC take against illegal constructions?,FAQ_077,FAQ_077|FAQ_161|FAQ_072|FAQ_073|FAQ_033,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0078_1,answerable,Can I regularize my unauthorized building?,FAQ_078,FAQ_078|FAQ_076|FAQ_157|FAQ_079|FAQ_072,1,1,1,1.0,Building Plan Permission,original
+RET_0078_2,answerable,Is it possible to regularize my unauthorized building?,FAQ_078,FAQ_078|FAQ_076|FAQ_073|FAQ_157|FAQ_079,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0078_3,answerable,Can we regularize my unauthorized building?,FAQ_078,FAQ_078|FAQ_076|FAQ_075|FAQ_079|FAQ_157,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0078_4,answerable,Regularize unauthorized building?,FAQ_078,FAQ_078|FAQ_157|FAQ_073|FAQ_072|FAQ_074,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0079_1,answerable,How do I know if a building has been sanctioned properly?,FAQ_079,FAQ_079|FAQ_076|FAQ_078|FAQ_090|FAQ_074,1,1,1,1.0,Building Plan Permission,original
+RET_0079_2,answerable,What is the process to know if a building has been sanctioned properly?,FAQ_079,FAQ_079|FAQ_076|FAQ_075|FAQ_078|FAQ_090,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0079_3,answerable,Please tell me how do I know if a building has been sanctioned properly?,FAQ_079,FAQ_079|FAQ_076|FAQ_078|FAQ_090|FAQ_074,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0079_4,answerable,Know if building has been sanctioned properly?,FAQ_079,FAQ_079|FAQ_076|FAQ_075|FAQ_078|FAQ_090,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0080_1,answerable,I am unable to pay my Property Tax online. What should I do?,FAQ_080,FAQ_080|FAQ_084|FAQ_087|FAQ_158|FAQ_081,1,1,1,1.0,Tax & license,original
+RET_0080_2,answerable,Could you explain i am unable to pay my Property Tax online. What should I do?,FAQ_080,FAQ_080|FAQ_084|FAQ_087|FAQ_158|FAQ_085,1,1,1,1.0,Tax & license,paraphrase
+RET_0080_3,answerable,I am unable to pay my Property Tax online. What I should do?,FAQ_080,FAQ_080|FAQ_084|FAQ_087|FAQ_158|FAQ_081,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0080_4,answerable,I am unable to pay Property Tax online. What should I do?,FAQ_080,FAQ_080|FAQ_084|FAQ_087|FAQ_158|FAQ_085,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0081_1,answerable,My property tax amount seems incorrect after the General Revision. How can I raise an objection?,FAQ_081,FAQ_081|FAQ_085|FAQ_083|FAQ_158|FAQ_035,1,1,1,1.0,Tax & license,original
+RET_0081_2,answerable,I have a property tax amount seems incorrect after the General Revision. How can I raise an objection?,FAQ_081,FAQ_081|FAQ_085|FAQ_083|FAQ_158|FAQ_035,1,1,1,1.0,Tax & license,paraphrase
+RET_0081_3,answerable,My property tax amount seems incorrect after the General Revision. How I can raise an objection?,FAQ_081,FAQ_081|FAQ_085|FAQ_083|FAQ_158|FAQ_035,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0081_4,answerable,Property tax amount seems incorrect after General Revision. How can I raise objection?,FAQ_081,FAQ_081|FAQ_085|FAQ_083|FAQ_158|FAQ_035,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0082_1,answerable,How do I apply or renew my Trade License?,FAQ_082,FAQ_082|FAQ_083|FAQ_035|FAQ_086|FAQ_080,1,1,1,1.0,Tax & license,original
+RET_0082_2,answerable,What is the process to apply or renew my Trade License?,FAQ_082,FAQ_082|FAQ_086|FAQ_083|FAQ_035|FAQ_080,1,1,1,1.0,Tax & license,paraphrase
+RET_0082_3,answerable,Please tell me how do I apply or renew my Trade License?,FAQ_082,FAQ_082|FAQ_083|FAQ_035|FAQ_086|FAQ_080,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0082_4,answerable,Apply or renew Trade License?,FAQ_082,FAQ_082|FAQ_086|FAQ_035|FAQ_083|FAQ_158,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0083_1,answerable,There is an error in my Trade License details. How can I correct it?,FAQ_083,FAQ_083|FAQ_082|FAQ_035|FAQ_085|FAQ_080,1,1,1,1.0,Tax & license,original
+RET_0083_2,answerable,We have an error in my Trade License details. How can I correct it?,FAQ_083,FAQ_083|FAQ_082|FAQ_035|FAQ_085|FAQ_080,1,1,1,1.0,Tax & license,paraphrase
+RET_0083_3,answerable,There is an error in my Trade License details. How I can correct it?,FAQ_083,FAQ_083|FAQ_082|FAQ_035|FAQ_085|FAQ_080,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0083_4,answerable,Error Trade License details. How can I correct it?,FAQ_083,FAQ_083|FAQ_082|FAQ_035|FAQ_158|FAQ_085,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0084_1,answerable,I’m being charged for Professional Tax but I don’t own a business. What should I do?,FAQ_084,FAQ_084|FAQ_158|FAQ_082|FAQ_080|FAQ_035,1,1,1,1.0,Tax & license,original
+RET_0084_2,answerable,Could you explain i’m being charged for Professional Tax but I don’t own a business. What should I do?,FAQ_084,FAQ_084|FAQ_158|FAQ_082|FAQ_080|FAQ_035,1,1,1,1.0,Tax & license,paraphrase
+RET_0084_3,answerable,I’m being charged for Professional Tax but I don’t own a business. What I should do?,FAQ_084,FAQ_084|FAQ_158|FAQ_082|FAQ_080|FAQ_035,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0084_4,answerable,I’m being charged for Professional Tax but I don’t own business. What should I do?,FAQ_084,FAQ_084|FAQ_158|FAQ_082|FAQ_080|FAQ_035,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0085_1,answerable,How can I raise a complaint about the Property Tax calculation?,FAQ_085,FAQ_085|FAQ_081|FAQ_087|FAQ_083|FAQ_080,1,1,1,1.0,Tax & license,original
+RET_0085_2,answerable,What is the way to raise a complaint about the Property Tax calculation?,FAQ_085,FAQ_085|FAQ_080|FAQ_083|FAQ_081|FAQ_086,1,1,1,1.0,Tax & license,paraphrase
+RET_0085_3,answerable,How I can raise a complaint about the Property Tax calculation?,FAQ_085,FAQ_085|FAQ_081|FAQ_087|FAQ_083|FAQ_080,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0085_4,answerable,Raise complaint about Property Tax calculation?,FAQ_085,FAQ_085|FAQ_087|FAQ_081|FAQ_035|FAQ_158,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0086_1,answerable,What documents are required to apply for a new Property Tax ID?,FAQ_086,FAQ_086|FAQ_087|FAQ_085|FAQ_158|FAQ_082,1,1,1,1.0,Tax & license,original
+RET_0086_2,answerable,Could you explain what documents are required to apply for a new Property Tax ID?,FAQ_086,FAQ_086|FAQ_087|FAQ_085|FAQ_158|FAQ_082,1,1,1,1.0,Tax & license,paraphrase
+RET_0086_3,answerable,Please tell me what documents are required to apply for a new Property Tax ID?,FAQ_086,FAQ_086|FAQ_085|FAQ_087|FAQ_158|FAQ_082,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0086_4,answerable,What documents are required to apply for new Property Tax ID?,FAQ_086,FAQ_086|FAQ_085|FAQ_087|FAQ_158|FAQ_082,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0087_1,answerable,Can I pay tax for multiple properties in a single transaction?,FAQ_087,FAQ_087|FAQ_080|FAQ_085|FAQ_086|FAQ_118,1,1,1,1.0,Tax & license,original
+RET_0087_2,answerable,Is it possible to pay tax for multiple properties in a single transaction?,FAQ_087,FAQ_087|FAQ_080|FAQ_085|FAQ_084|FAQ_118,1,1,1,1.0,Tax & license,paraphrase
+RET_0087_3,answerable,Can we pay tax for multiple properties in a single transaction?,FAQ_087,FAQ_087|FAQ_080|FAQ_085|FAQ_086|FAQ_118,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0087_4,answerable,Pay tax for multiple properties single transaction?,FAQ_087,FAQ_087|FAQ_080|FAQ_086|FAQ_158|FAQ_084,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0088_1,answerable,Garbage has not been removed from my street. How can I report this?,FAQ_088,FAQ_088|FAQ_091|FAQ_023|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,original
+RET_0088_2,answerable,Could you explain garbage has not been removed from my street. How can I report this?,FAQ_088,FAQ_088|FAQ_023|FAQ_091|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,paraphrase
+RET_0088_3,answerable,Garbage has not been removed from my street. How I can report this?,FAQ_088,FAQ_088|FAQ_091|FAQ_023|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0088_4,answerable,Garbage has not been removed from street. How can I report this?,FAQ_088,FAQ_088|FAQ_091|FAQ_023|FAQ_092|FAQ_159,1,1,1,1.0,Garbage,short_or_keyword
+RET_0089_1,answerable,The garbage bin in our area is overflowing. What should be done?,FAQ_089,FAQ_089|FAQ_094|FAQ_093|FAQ_025|FAQ_155,1,1,1,1.0,Garbage,original
+RET_0089_2,answerable,Our garbage bin in our area is overflowing. What should be done?,FAQ_089,FAQ_089|FAQ_094|FAQ_093|FAQ_025|FAQ_155,1,1,1,1.0,Garbage,paraphrase
+RET_0089_3,answerable,The garbage bin in in our area is overflowing. What should be done?,FAQ_089,FAQ_089|FAQ_094|FAQ_093|FAQ_025|FAQ_155,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0089_4,answerable,Garbage bin area is overflowing. What should be done?,FAQ_089,FAQ_089|FAQ_094|FAQ_093|FAQ_025|FAQ_155,1,1,1,1.0,Garbage,short_or_keyword
+RET_0090_1,answerable,Construction debris has been dumped near my house. Will GCC remove it?,FAQ_090,FAQ_090|FAQ_128|FAQ_129|FAQ_079|FAQ_099,1,1,1,1.0,Garbage,original
+RET_0090_2,answerable,Could you explain construction debris has been dumped near my house. Will GCC remove it?,FAQ_090,FAQ_090|FAQ_128|FAQ_129|FAQ_079|FAQ_099,1,1,1,1.0,Garbage,paraphrase
+RET_0090_3,answerable,Please tell me construction debris has been dumped near my house. Will GCC remove it?,FAQ_090,FAQ_090|FAQ_128|FAQ_129|FAQ_158|FAQ_099,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0090_4,answerable,Construction debris has been dumped house. Will GCC remove it?,FAQ_090,FAQ_090|FAQ_079|FAQ_099|FAQ_033|FAQ_139,1,1,1,1.0,Garbage,short_or_keyword
+RET_0091_1,answerable,The street sweeper has not been coming regularly. How do I report absenteeism?,FAQ_091,FAQ_091|FAQ_088|FAQ_092|FAQ_079|FAQ_023,1,1,1,1.0,Garbage,original
+RET_0091_2,answerable,Our street sweeper has not been coming regularly. How do I report absenteeism?,FAQ_091,FAQ_091|FAQ_088|FAQ_023|FAQ_079|FAQ_092,1,1,1,1.0,Garbage,paraphrase
+RET_0091_3,answerable,Please tell me the street sweeper has not been coming regularly. How do I report absenteeism?,FAQ_091,FAQ_091|FAQ_088|FAQ_159|FAQ_092|FAQ_079,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0091_4,answerable,Street sweeper has not been coming regularly. How do I report absenteeism?,FAQ_091,FAQ_091|FAQ_088|FAQ_092|FAQ_079|FAQ_023,1,1,1,1.0,Garbage,short_or_keyword
+RET_0092_1,answerable,Our street is not being swept properly. How can this be addressed?,FAQ_092,FAQ_092|FAQ_023|FAQ_051|FAQ_091|FAQ_100,1,1,1,1.0,Garbage,original
+RET_0092_2,answerable,Could you explain our street is not being swept properly. How can this be addressed?,FAQ_092,FAQ_092|FAQ_051|FAQ_091|FAQ_100|FAQ_047,1,1,1,1.0,Garbage,paraphrase
+RET_0092_3,answerable,Please tell me our street is not being swept properly. How can this be addressed?,FAQ_092,FAQ_092|FAQ_023|FAQ_051|FAQ_091|FAQ_100,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0092_4,answerable,Street is not being swept properly. How can this be addressed?,FAQ_092,FAQ_092|FAQ_051|FAQ_091|FAQ_100|FAQ_047,1,1,1,1.0,Garbage,short_or_keyword
+RET_0093_1,answerable,We need a garbage bin in our area. How can we request one?,FAQ_093,FAQ_093|FAQ_095|FAQ_094|FAQ_026|FAQ_089,1,1,1,1.0,Garbage,original
+RET_0093_2,answerable,Could you explain we need a garbage bin in our area. How can we request one?,FAQ_093,FAQ_093|FAQ_095|FAQ_094|FAQ_089|FAQ_026,1,1,1,1.0,Garbage,paraphrase
+RET_0093_3,answerable,We need a garbage bin in in our area. How can we request one?,FAQ_093,FAQ_093|FAQ_095|FAQ_094|FAQ_026|FAQ_089,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0093_4,answerable,Need garbage bin area. How can we request one?,FAQ_093,FAQ_093|FAQ_095|FAQ_094|FAQ_089|FAQ_026,1,1,1,1.0,Garbage,short_or_keyword
+RET_0094_1,answerable,The garbage bin in our locality is damaged. What should we do?,FAQ_094,FAQ_094|FAQ_089|FAQ_095|FAQ_093|FAQ_155,1,1,1,1.0,Garbage,original
+RET_0094_2,answerable,Our garbage bin in our locality is damaged. What should we do?,FAQ_094,FAQ_094|FAQ_089|FAQ_095|FAQ_093|FAQ_155,1,1,1,1.0,Garbage,paraphrase
+RET_0094_3,answerable,Please tell me the garbage bin in our locality is damaged. What should we do?,FAQ_094,FAQ_094|FAQ_089|FAQ_095|FAQ_093|FAQ_155,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0094_4,answerable,Garbage bin locality is damaged. What should we do?,FAQ_094,FAQ_094|FAQ_089|FAQ_095|FAQ_093|FAQ_155,1,1,1,1.0,Garbage,short_or_keyword
+RET_0095_1,answerable,Can we shift the location of the garbage bin placed in front of our home?,FAQ_095,FAQ_095|FAQ_093|FAQ_094|FAQ_089|FAQ_155,1,1,1,1.0,Garbage,original
+RET_0095_2,answerable,Could you explain can we shift the location of the garbage bin placed in front of our home?,FAQ_095,FAQ_095|FAQ_093|FAQ_094|FAQ_089|FAQ_155,1,1,1,1.0,Garbage,paraphrase
+RET_0095_3,answerable,Please tell me can we shift the location of the garbage bin placed in front of our home?,FAQ_095,FAQ_095|FAQ_093|FAQ_094|FAQ_089|FAQ_155,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0095_4,answerable,Can we shift location of garbage bin placed front of home?,FAQ_095,FAQ_095|FAQ_093|FAQ_094|FAQ_089|FAQ_155,1,1,1,1.0,Garbage,short_or_keyword
+RET_0096_1,answerable,What is water table cleaning and how do I request it?,FAQ_096,FAQ_096|FAQ_146|FAQ_028|FAQ_145|FAQ_006,1,1,1,1.0,Garbage,original
+RET_0096_2,answerable,Could you explain what is water table cleaning and how do I request it?,FAQ_096,FAQ_096|FAQ_146|FAQ_028|FAQ_145|FAQ_006,1,1,1,1.0,Garbage,paraphrase
+RET_0096_3,answerable,Please tell me what is water table cleaning and how do I request it?,FAQ_096,FAQ_096|FAQ_146|FAQ_028|FAQ_145|FAQ_006,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0096_4,answerable,What is water table cleaning and how do I request it?,FAQ_096,FAQ_096|FAQ_146|FAQ_028|FAQ_145|FAQ_006,1,1,1,1.0,Garbage,short_or_keyword
+RET_0097_1,answerable,Garbage trucks make a lot of noise and smell. Can I complain?,FAQ_097,FAQ_097|FAQ_025|FAQ_128|FAQ_023|FAQ_095,1,1,1,1.0,Garbage,original
+RET_0097_2,answerable,Could you explain garbage trucks make a lot of noise and smell. Can I complain?,FAQ_097,FAQ_097|FAQ_025|FAQ_089|FAQ_128|FAQ_095,1,1,1,1.0,Garbage,paraphrase
+RET_0097_3,answerable,Garbage trucks make a lot of noise and smell. Can we complain?,FAQ_097,FAQ_097|FAQ_025|FAQ_089|FAQ_093|FAQ_023,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0097_4,answerable,Garbage trucks make lot of noise and smell. Can I complain?,FAQ_097,FAQ_097|FAQ_025|FAQ_128|FAQ_023|FAQ_089,1,1,1,1.0,Garbage,short_or_keyword
+RET_0098_1,answerable,People are burning garbage in our area. Is that allowed?,FAQ_098,FAQ_098|FAQ_100|FAQ_138|FAQ_024|FAQ_023,1,1,1,1.0,Garbage,original
+RET_0098_2,answerable,Could you explain people are burning garbage in our area. Is that allowed?,FAQ_098,FAQ_098|FAQ_100|FAQ_138|FAQ_024|FAQ_023,1,1,1,1.0,Garbage,paraphrase
+RET_0098_3,answerable,People are burning garbage in in our area. Is that allowed?,FAQ_098,FAQ_098|FAQ_138|FAQ_100|FAQ_023|FAQ_024,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0098_4,answerable,People are burning garbage area. Is that allowed?,FAQ_098,FAQ_098|FAQ_100|FAQ_138|FAQ_024|FAQ_023,1,1,1,1.0,Garbage,short_or_keyword
+RET_0099_1,answerable,Garbage spilled on the road from the lorry. Will GCC clean it?,FAQ_099,FAQ_099|FAQ_097|FAQ_090|FAQ_057|FAQ_027,1,1,1,1.0,Garbage,original
+RET_0099_2,answerable,Could you explain garbage spilled on the road from the lorry. Will GCC clean it?,FAQ_099,FAQ_099|FAQ_097|FAQ_090|FAQ_057|FAQ_160,1,1,1,1.0,Garbage,paraphrase
+RET_0099_3,answerable,Please tell me garbage spilled on the road from the lorry. Will GCC clean it?,FAQ_099,FAQ_099|FAQ_097|FAQ_090|FAQ_057|FAQ_163,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0099_4,answerable,Garbage spilled on road from lorry. Will GCC clean it?,FAQ_099,FAQ_099|FAQ_097|FAQ_090|FAQ_057|FAQ_027,1,1,1,1.0,Garbage,short_or_keyword
+RET_0100_1,answerable,Garbage is being burnt at the dumping ground near my area. Can I report this?,FAQ_100,FAQ_100|FAQ_024|FAQ_015|FAQ_098|FAQ_129,1,1,1,1.0,Garbage,original
+RET_0100_2,answerable,Could you explain garbage is being burnt at the dumping ground near my area. Can I report this?,FAQ_100,FAQ_100|FAQ_024|FAQ_015|FAQ_023|FAQ_098,1,1,1,1.0,Garbage,paraphrase
+RET_0100_3,answerable,Garbage is being burnt at the dumping ground near my area. Can we report this?,FAQ_100,FAQ_100|FAQ_024|FAQ_015|FAQ_023|FAQ_098,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0100_4,answerable,Garbage is being burnt at dumping ground area. Can I report this?,FAQ_100,FAQ_100|FAQ_024|FAQ_098|FAQ_015|FAQ_129,1,1,1,1.0,Garbage,short_or_keyword
+RET_0101_1,answerable,There are dangerous potholes on our street causing accidents. Can they be repaired?,FAQ_101,FAQ_101|FAQ_106|FAQ_037|FAQ_124|FAQ_104,1,1,1,1.0,Road & Footpath,original
+RET_0101_2,answerable,Could you explain there are dangerous potholes on our street causing accidents. Can they be repaired?,FAQ_101,FAQ_101|FAQ_106|FAQ_037|FAQ_124|FAQ_104,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0101_3,answerable,Please tell me there are dangerous potholes on our street causing accidents. Can they be repaired?,FAQ_101,FAQ_101|FAQ_106|FAQ_037|FAQ_108|FAQ_104,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0101_4,answerable,There are dangerous potholes on street causing accidents. Can they be repaired?,FAQ_101,FAQ_101|FAQ_106|FAQ_037|FAQ_124|FAQ_104,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0102_1,answerable,The road in our area is badly worn out. When will it be re-laid?,FAQ_102,FAQ_102|FAQ_162|FAQ_037|FAQ_106|FAQ_103,1,1,1,1.0,Road & Footpath,original
+RET_0102_2,answerable,Our road in our area is badly worn out. When will it be re-laid?,FAQ_102,FAQ_102|FAQ_162|FAQ_037|FAQ_106|FAQ_103,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0102_3,answerable,The road in in our area is badly worn out. When will it be re-laid?,FAQ_102,FAQ_102|FAQ_162|FAQ_037|FAQ_106|FAQ_103,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0102_4,answerable,Road area is badly worn out. When will it be re-laid?,FAQ_102,FAQ_102|FAQ_162|FAQ_037|FAQ_106|FAQ_103,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0103_1,answerable,We don’t have a proper road in our locality. Can a new road be constructed?,FAQ_103,FAQ_103|FAQ_058|FAQ_105|FAQ_045|FAQ_037,1,1,1,1.0,Road & Footpath,original
+RET_0103_2,answerable,Could you explain we don’t have a proper road in our locality. Can a new road be constructed?,FAQ_103,FAQ_103|FAQ_058|FAQ_105|FAQ_045|FAQ_102,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0103_3,answerable,Please tell me we don’t have a proper road in our locality. Can a new road be constructed?,FAQ_103,FAQ_103|FAQ_045|FAQ_105|FAQ_058|FAQ_037,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0103_4,answerable,Don’t have proper road locality. Can new road be constructed?,FAQ_103,FAQ_103|FAQ_123|FAQ_037|FAQ_058|FAQ_105,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0104_1,answerable,The footpath is broken and risky for pedestrians. Can this be fixed?,FAQ_104,FAQ_104|FAQ_107|FAQ_068|FAQ_163|FAQ_032,1,1,1,1.0,Road & Footpath,original
+RET_0104_2,answerable,Our footpath is broken and risky for pedestrians. Can this be fixed?,FAQ_104,FAQ_104|FAQ_107|FAQ_109|FAQ_068|FAQ_105,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0104_3,answerable,Please tell me the footpath is broken and risky for pedestrians. Can this be fixed?,FAQ_104,FAQ_104|FAQ_107|FAQ_109|FAQ_068|FAQ_163,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0104_4,answerable,Footpath is broken and risky for pedestrians. Can this be fixed?,FAQ_104,FAQ_104|FAQ_109|FAQ_107|FAQ_032|FAQ_163,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0105_1,answerable,Our street lacks footpaths. Can GCC construct one for public safety?,FAQ_105,FAQ_105|FAQ_058|FAQ_103|FAQ_109|FAQ_164,1,1,1,1.0,Road & Footpath,original
+RET_0105_2,answerable,Could you explain our street lacks footpaths. Can GCC construct one for public safety?,FAQ_105,FAQ_105|FAQ_058|FAQ_103|FAQ_109|FAQ_164,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0105_3,answerable,Please tell me our street lacks footpaths. Can GCC construct one for public safety?,FAQ_105,FAQ_105|FAQ_058|FAQ_103|FAQ_109|FAQ_164,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0105_4,answerable,Street lacks footpaths. Can GCC construct one for public safety?,FAQ_105,FAQ_105|FAQ_058|FAQ_103|FAQ_109|FAQ_164,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0106_1,answerable,Footpaths are blocked by vendors and shops. Can they be removed?,FAQ_106,FAQ_106|FAQ_142|FAQ_033|FAQ_145|FAQ_056,1,1,1,1.0,Road & Footpath,original
+RET_0106_2,answerable,Could you explain footpaths are blocked by vendors and shops. Can they be removed?,FAQ_106,FAQ_106|FAQ_142|FAQ_033|FAQ_145|FAQ_056,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0106_3,answerable,Please tell me footpaths are blocked by vendors and shops. Can they be removed?,FAQ_106,FAQ_106|FAQ_142|FAQ_033|FAQ_145|FAQ_056,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0106_4,answerable,Footpaths are blocked by vendors and shops. Can they be removed?,FAQ_106,FAQ_106|FAQ_142|FAQ_033|FAQ_145|FAQ_056,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0107_1,answerable,The footpath in our locality is very dirty. Can it be cleaned regularly?,FAQ_107,FAQ_107|FAQ_066|FAQ_104|FAQ_146|FAQ_102,1,1,1,1.0,Road & Footpath,original
+RET_0107_2,answerable,Our footpath in our locality is very dirty. Can it be cleaned regularly?,FAQ_107,FAQ_107|FAQ_146|FAQ_104|FAQ_066|FAQ_102,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0107_3,answerable,Please tell me the footpath in our locality is very dirty. Can it be cleaned regularly?,FAQ_107,FAQ_107|FAQ_066|FAQ_104|FAQ_146|FAQ_105,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0107_4,answerable,Footpath locality is very dirty. Can it be cleaned regularly?,FAQ_107,FAQ_107|FAQ_102|FAQ_146|FAQ_104|FAQ_066,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0108_1,answerable,There are dark and unsafe corners on our street. Can additional lighting be provided?,FAQ_108,FAQ_108|FAQ_049|FAQ_045|FAQ_063|FAQ_109,1,1,1,1.0,Road & Footpath,original
+RET_0108_2,answerable,Could you explain there are dark and unsafe corners on our street. Can additional lighting be provided?,FAQ_108,FAQ_108|FAQ_049|FAQ_045|FAQ_109|FAQ_063,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0108_3,answerable,Please tell me there are dark and unsafe corners on our street. Can additional lighting be provided?,FAQ_108,FAQ_108|FAQ_049|FAQ_045|FAQ_063|FAQ_109,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0108_4,answerable,There are dark and unsafe corners on street. Can additional lighting be provided?,FAQ_108,FAQ_108|FAQ_049|FAQ_045|FAQ_063|FAQ_109,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0109_1,answerable,People are urinating/defecating on footpaths. What action can be taken?,FAQ_109,FAQ_109|FAQ_130|FAQ_098|FAQ_161|FAQ_125,1,1,1,1.0,Road & Footpath,original
+RET_0109_2,answerable,Could you explain people are urinating/defecating on footpaths. What action can be taken?,FAQ_109,FAQ_109|FAQ_130|FAQ_098|FAQ_161|FAQ_125,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0109_3,answerable,Please tell me people are urinating/defecating on footpaths. What action can be taken?,FAQ_109,FAQ_109|FAQ_130|FAQ_098|FAQ_104|FAQ_125,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0109_4,answerable,People are urinating/defecating on footpaths. What action can be taken?,FAQ_109,FAQ_109|FAQ_130|FAQ_098|FAQ_161|FAQ_125,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0110_1,answerable,My name is wrongly spelled in the voter ID. How can I correct it?,FAQ_110,FAQ_110|FAQ_113|FAQ_118|FAQ_165|FAQ_123,1,1,1,1.0,Voter ID:,original
+RET_0110_2,answerable,I have a name is wrongly spelled in the voter ID. How can I correct it?,FAQ_110,FAQ_110|FAQ_113|FAQ_118|FAQ_165|FAQ_123,1,1,1,1.0,Voter ID:,paraphrase
+RET_0110_3,answerable,My name is wrongly spelled in the voter ID. How I can correct it?,FAQ_110,FAQ_110|FAQ_113|FAQ_118|FAQ_165|FAQ_123,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0110_4,answerable,Name is wrongly spelled voter ID. How can I correct it?,FAQ_110,FAQ_110|FAQ_113|FAQ_118|FAQ_165|FAQ_123,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0111_1,answerable,I’ve recently moved. How do I update my address in the voter list?,FAQ_111,FAQ_111|FAQ_113|FAQ_119|FAQ_122|FAQ_112,1,1,1,1.0,Voter ID:,original
+RET_0111_2,answerable,Could you explain i’ve recently moved. How do I update my address in the voter list?,FAQ_111,FAQ_111|FAQ_113|FAQ_119|FAQ_122|FAQ_112,1,1,1,1.0,Voter ID:,paraphrase
+RET_0111_3,answerable,Please tell me i’ve recently moved. How do I update my address in the voter list?,FAQ_111,FAQ_111|FAQ_113|FAQ_119|FAQ_122|FAQ_112,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0111_4,answerable,I’ve recently moved. How do I update address voter list?,FAQ_111,FAQ_111|FAQ_113|FAQ_119|FAQ_122|FAQ_112,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0112_1,answerable,I haven’t received my voter ID after registration. What should I do?,FAQ_112,FAQ_112|FAQ_117|FAQ_116|FAQ_123|FAQ_153,1,1,1,1.0,Voter ID:,original
+RET_0112_2,answerable,Could you explain i haven’t received my voter ID after registration. What should I do?,FAQ_112,FAQ_112|FAQ_117|FAQ_116|FAQ_123|FAQ_110,1,1,1,1.0,Voter ID:,paraphrase
+RET_0112_3,answerable,I haven’t received my voter ID after registration. What I should do?,FAQ_112,FAQ_112|FAQ_117|FAQ_116|FAQ_123|FAQ_153,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0112_4,answerable,I haven’t received voter ID after registration. What should I do?,FAQ_112,FAQ_112|FAQ_117|FAQ_116|FAQ_153|FAQ_123,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0113_1,answerable,How can I add or remove a name from the electoral list or make corrections?,FAQ_113,FAQ_113|FAQ_118|FAQ_110|FAQ_165|FAQ_114,1,1,1,1.0,Voter ID:,original
+RET_0113_2,answerable,What is the way to add or remove a name from the electoral list or make corrections?,FAQ_113,FAQ_113|FAQ_165|FAQ_110|FAQ_114|FAQ_118,1,1,1,1.0,Voter ID:,paraphrase
+RET_0113_3,answerable,How I can add or remove a name from the electoral list or make corrections?,FAQ_113,FAQ_113|FAQ_118|FAQ_110|FAQ_165|FAQ_114,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0113_4,answerable,Add or remove name from electoral list or make corrections?,FAQ_113,FAQ_113|FAQ_114|FAQ_165|FAQ_110|FAQ_118,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0114_1,answerable,There are errors in our locality’s voter list. Whom should I contact?,FAQ_114,FAQ_114|FAQ_165|FAQ_113|FAQ_121|FAQ_110,1,1,1,1.0,Voter ID:,original
+RET_0114_2,answerable,Could you explain there are errors in our locality’s voter list. Whom should I contact?,FAQ_114,FAQ_114|FAQ_165|FAQ_111|FAQ_121|FAQ_110,1,1,1,1.0,Voter ID:,paraphrase
+RET_0114_3,answerable,Please tell me there are errors in our locality’s voter list. Whom should I contact?,FAQ_114,FAQ_114|FAQ_165|FAQ_111|FAQ_121|FAQ_110,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0114_4,answerable,There are errors locality’s voter list. Whom should I contact?,FAQ_114,FAQ_114|FAQ_121|FAQ_165|FAQ_110|FAQ_115,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0115_1,answerable,How can I track the status of my voter ID application?,FAQ_115,FAQ_115|FAQ_112|FAQ_119|FAQ_117|FAQ_110,1,1,1,1.0,Voter ID:,original
+RET_0115_2,answerable,What is the way to track the status of my voter ID application?,FAQ_115,FAQ_115|FAQ_112|FAQ_119|FAQ_034|FAQ_117,1,1,1,1.0,Voter ID:,paraphrase
+RET_0115_3,answerable,How I can track the status of my voter ID application?,FAQ_115,FAQ_115|FAQ_112|FAQ_119|FAQ_117|FAQ_110,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0115_4,answerable,Track status of voter ID application?,FAQ_115,FAQ_115|FAQ_112|FAQ_119|FAQ_117|FAQ_035,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0116_1,answerable,I lost my voter ID card. Can I get a duplicate?,FAQ_116,FAQ_116|FAQ_112|FAQ_123|FAQ_118|FAQ_117,1,1,1,1.0,Voter ID:,original
+RET_0116_2,answerable,Could you explain i lost my voter ID card. Can I get a duplicate?,FAQ_116,FAQ_116|FAQ_112|FAQ_123|FAQ_118|FAQ_117,1,1,1,1.0,Voter ID:,paraphrase
+RET_0116_3,answerable,I lost my voter ID card. Can we get a duplicate?,FAQ_116,FAQ_116|FAQ_123|FAQ_112|FAQ_118|FAQ_117,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0116_4,answerable,I lost voter ID card. Can I get duplicate?,FAQ_116,FAQ_116|FAQ_123|FAQ_112|FAQ_118|FAQ_117,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0117_1,answerable,I didn’t receive my voter slip before the elections. What should I do?,FAQ_117,FAQ_117|FAQ_112|FAQ_152|FAQ_114|FAQ_150,1,1,1,1.0,Voter ID:,original
+RET_0117_2,answerable,Could you explain i didn’t receive my voter slip before the elections. What should I do?,FAQ_117,FAQ_117|FAQ_112|FAQ_152|FAQ_114|FAQ_150,1,1,1,1.0,Voter ID:,paraphrase
+RET_0117_3,answerable,I didn’t receive my voter slip before the elections. What I should do?,FAQ_117,FAQ_117|FAQ_112|FAQ_152|FAQ_114|FAQ_150,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0117_4,answerable,I didn’t receive voter slip before elections. What should I do?,FAQ_117,FAQ_117|FAQ_112|FAQ_152|FAQ_150|FAQ_114,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0118_1,answerable,My name appears in two places in the voter list. How can I remove the duplicate?,FAQ_118,FAQ_118|FAQ_113|FAQ_110|FAQ_165|FAQ_114,1,1,1,1.0,Voter ID:,original
+RET_0118_2,answerable,I have a name appears in two places in the voter list. How can I remove the duplicate?,FAQ_118,FAQ_118|FAQ_113|FAQ_110|FAQ_165|FAQ_123,1,1,1,1.0,Voter ID:,paraphrase
+RET_0118_3,answerable,My name appears in two places in the voter list. How I can remove the duplicate?,FAQ_118,FAQ_118|FAQ_113|FAQ_110|FAQ_165|FAQ_114,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0118_4,answerable,Name appears two places voter list. How can I remove duplicate?,FAQ_118,FAQ_118|FAQ_113|FAQ_110|FAQ_111|FAQ_165,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0119_1,answerable,I turned 18 recently. How do I apply for a voter ID?,FAQ_119,FAQ_119|FAQ_120|FAQ_123|FAQ_111|FAQ_115,1,1,1,1.0,Voter ID:,original
+RET_0119_2,answerable,Could you explain i turned 18 recently. How do I apply for a voter ID?,FAQ_119,FAQ_119|FAQ_120|FAQ_111|FAQ_123|FAQ_116,1,1,1,1.0,Voter ID:,paraphrase
+RET_0119_3,answerable,Please tell me i turned 18 recently. How do I apply for a voter ID?,FAQ_119,FAQ_119|FAQ_120|FAQ_111|FAQ_123|FAQ_116,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0119_4,answerable,I turned 18 recently. How do I apply for voter ID?,FAQ_119,FAQ_119|FAQ_120|FAQ_111|FAQ_123|FAQ_115,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0120_1,answerable,I’m an NRI. Can I vote or apply for a voter ID?,FAQ_120,FAQ_120|FAQ_123|FAQ_119|FAQ_116|FAQ_112,1,1,1,1.0,Voter ID:,original
+RET_0120_2,answerable,Could you explain i’m an NRI. Can I vote or apply for a voter ID?,FAQ_120,FAQ_120|FAQ_123|FAQ_119|FAQ_116|FAQ_112,1,1,1,1.0,Voter ID:,paraphrase
+RET_0120_3,answerable,I’m an NRI. Can we vote or apply for a voter ID?,FAQ_120,FAQ_120|FAQ_123|FAQ_119|FAQ_116|FAQ_112,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0120_4,answerable,I’m NRI. Can I vote or apply for voter ID?,FAQ_120,FAQ_120|FAQ_123|FAQ_119|FAQ_110|FAQ_112,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0121_1,answerable,How can I contact the Booth Level Officer (BLO) in my area?,FAQ_121,FAQ_121|FAQ_002|FAQ_122|FAQ_083|FAQ_137,1,1,1,1.0,Voter ID:,original
+RET_0121_2,answerable,What is the way to contact the Booth Level Officer (BLO) in my area?,FAQ_121,FAQ_121|FAQ_002|FAQ_034|FAQ_122|FAQ_083,1,1,1,1.0,Voter ID:,paraphrase
+RET_0121_3,answerable,How I can contact the Booth Level Officer (BLO) in my area?,FAQ_121,FAQ_121|FAQ_002|FAQ_122|FAQ_083|FAQ_137,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0121_4,answerable,Contact Booth Level Officer (BLO) area?,FAQ_121,FAQ_121|FAQ_002|FAQ_122|FAQ_034|FAQ_054,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0122_1,answerable,Can I change my polling booth to a more convenient location?,FAQ_122,FAQ_122|FAQ_121|FAQ_005|FAQ_111|FAQ_123,1,1,1,1.0,Voter ID:,original
+RET_0122_2,answerable,Is it possible to change my polling booth to a more convenient location?,FAQ_122,FAQ_122|FAQ_121|FAQ_123|FAQ_111|FAQ_117,1,1,1,1.0,Voter ID:,paraphrase
+RET_0122_3,answerable,Can we change my polling booth to a more convenient location?,FAQ_122,FAQ_122|FAQ_121|FAQ_111|FAQ_123|FAQ_117,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0122_4,answerable,Change polling booth to more convenient location?,FAQ_122,FAQ_122|FAQ_121|FAQ_117|FAQ_111|FAQ_123,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0123_1,answerable,Can I vote if I don’t have my voter ID card?,FAQ_123,FAQ_123|FAQ_112|FAQ_120|FAQ_117|FAQ_116,1,1,1,1.0,Voter ID:,original
+RET_0123_2,answerable,Is it possible to vote if I don’t have my voter ID card?,FAQ_123,FAQ_123|FAQ_112|FAQ_120|FAQ_116|FAQ_117,1,1,1,1.0,Voter ID:,paraphrase
+RET_0123_3,answerable,Can we vote if I don’t have my voter ID card?,FAQ_123,FAQ_123|FAQ_112|FAQ_120|FAQ_117|FAQ_116,1,1,1,1.0,Voter ID:,grammar_or_conversational
+RET_0123_4,answerable,Vote if I don’t have voter ID card?,FAQ_123,FAQ_123|FAQ_112|FAQ_120|FAQ_117|FAQ_116,1,1,1,1.0,Voter ID:,short_or_keyword
+RET_0124_1,answerable,A pack of street dogs is causing trouble. Can GCC help?,FAQ_124,FAQ_124|FAQ_016|FAQ_167|FAQ_027|FAQ_125,1,1,1,1.0,Public Health,original
+RET_0124_2,answerable,Could you explain a pack of street dogs is causing trouble. Can GCC help?,FAQ_124,FAQ_124|FAQ_016|FAQ_167|FAQ_027|FAQ_125,1,1,1,1.0,Public Health,paraphrase
+RET_0124_3,answerable,Please tell me a pack of street dogs is causing trouble. Can GCC help?,FAQ_124,FAQ_124|FAQ_016|FAQ_167|FAQ_027|FAQ_125,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0124_4,answerable,Pack of street dogs is causing trouble. Can GCC help?,FAQ_124,FAQ_124|FAQ_016|FAQ_167|FAQ_027|FAQ_125,1,1,1,1.0,Public Health,short_or_keyword
+RET_0125_1,answerable,Stray pigs are creating a nuisance. What action will be taken?,FAQ_125,FAQ_125|FAQ_124|FAQ_016|FAQ_167|FAQ_139,1,1,1,1.0,Public Health,original
+RET_0125_2,answerable,Could you explain stray pigs are creating a nuisance. What action will be taken?,FAQ_125,FAQ_125|FAQ_124|FAQ_016|FAQ_167|FAQ_139,1,1,1,1.0,Public Health,paraphrase
+RET_0125_3,answerable,Please tell me stray pigs are creating a nuisance. What action will be taken?,FAQ_125,FAQ_125|FAQ_124|FAQ_016|FAQ_139|FAQ_167,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0125_4,answerable,Stray pigs are creating nuisance. What action will be taken?,FAQ_125,FAQ_125|FAQ_124|FAQ_167|FAQ_016|FAQ_139,1,1,1,1.0,Public Health,short_or_keyword
+RET_0126_1,answerable,A dead animal is lying in our street. How to report it?,FAQ_126,FAQ_126|FAQ_013|FAQ_016|FAQ_124|FAQ_015,1,1,1,1.0,Public Health,original
+RET_0126_2,answerable,Could you explain a dead animal is lying in our street. How to report it?,FAQ_126,FAQ_126|FAQ_013|FAQ_016|FAQ_124|FAQ_042,1,1,1,1.0,Public Health,paraphrase
+RET_0126_3,answerable,Please tell me a dead animal is lying in our street. How to report it?,FAQ_126,FAQ_126|FAQ_013|FAQ_016|FAQ_124|FAQ_015,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0126_4,answerable,Dead animal is lying street. How to report it?,FAQ_126,FAQ_126|FAQ_013|FAQ_124|FAQ_016|FAQ_042,1,1,1,1.0,Public Health,short_or_keyword
+RET_0127_1,answerable,We have dengue cases nearby. Will GCC intervene?,FAQ_127,FAQ_127|FAQ_017|FAQ_038|FAQ_166|FAQ_103,1,1,1,1.0,Public Health,original
+RET_0127_2,answerable,Could you explain we have dengue cases nearby. Will GCC intervene?,FAQ_127,FAQ_127|FAQ_017|FAQ_038|FAQ_166|FAQ_103,1,1,1,1.0,Public Health,paraphrase
+RET_0127_3,answerable,Please tell me we have dengue cases nearby. Will GCC intervene?,FAQ_127,FAQ_127|FAQ_017|FAQ_038|FAQ_166|FAQ_103,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0127_4,answerable,Have dengue cases nearby. Will GCC intervene?,FAQ_127,FAQ_127|FAQ_129|FAQ_038|FAQ_166|FAQ_140,1,1,1,1.0,Public Health,short_or_keyword
+RET_0128_1,answerable,The transfer station near my house emits foul smell. What can I do?,FAQ_128,FAQ_128|FAQ_025|FAQ_135|FAQ_015|FAQ_089,1,1,1,1.0,Public Health,original
+RET_0128_2,answerable,Our transfer station near my house emits foul smell. What can I do?,FAQ_128,FAQ_128|FAQ_025|FAQ_135|FAQ_015|FAQ_089,1,1,1,1.0,Public Health,paraphrase
+RET_0128_3,answerable,The transfer station near my house emits foul smell. What Can we do?,FAQ_128,FAQ_128|FAQ_025|FAQ_135|FAQ_089|FAQ_015,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0128_4,answerable,Transfer station house emits foul smell. What can I do?,FAQ_128,FAQ_128|FAQ_025|FAQ_135|FAQ_015|FAQ_089,1,1,1,1.0,Public Health,short_or_keyword
+RET_0129_1,answerable,Flies from a nearby dumping ground are a problem. Any solution?,FAQ_129,FAQ_129|FAQ_024|FAQ_100|FAQ_015|FAQ_053,1,1,1,1.0,Public Health,original
+RET_0129_2,answerable,Could you explain flies from a nearby dumping ground are a problem. Any solution?,FAQ_129,FAQ_129|FAQ_024|FAQ_100|FAQ_015|FAQ_054,1,1,1,1.0,Public Health,paraphrase
+RET_0129_3,answerable,Please tell me flies from a nearby dumping ground are a problem. Any solution?,FAQ_129,FAQ_129|FAQ_024|FAQ_100|FAQ_015|FAQ_054,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0129_4,answerable,Flies from nearby dumping ground are problem. Any solution?,FAQ_129,FAQ_129|FAQ_024|FAQ_100|FAQ_015|FAQ_127,1,1,1,1.0,Public Health,short_or_keyword
+RET_0130_1,answerable,People are defecating in the open near my residence. How can I complain?,FAQ_130,FAQ_130|FAQ_015|FAQ_109|FAQ_135|FAQ_143,1,1,1,1.0,Public Health,original
+RET_0130_2,answerable,Could you explain people are defecating in the open near my residence. How can I complain?,FAQ_130,FAQ_130|FAQ_015|FAQ_109|FAQ_145|FAQ_143,1,1,1,1.0,Public Health,paraphrase
+RET_0130_3,answerable,People are defecating in the open near my residence. How I can complain?,FAQ_130,FAQ_130|FAQ_015|FAQ_109|FAQ_135|FAQ_143,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0130_4,answerable,People are defecating open residence. How can I complain?,FAQ_130,FAQ_130|FAQ_109|FAQ_145|FAQ_097|FAQ_014,1,1,1,1.0,Public Health,short_or_keyword
+RET_0131_1,answerable,My neighbor is discharging sewage into an open drain. Whom to inform?,FAQ_131,FAQ_131|FAQ_017|FAQ_031|FAQ_028|FAQ_142,1,1,1,1.0,Public Health,original
+RET_0131_2,answerable,I have a neighbor is discharging sewage into an open drain. Whom to inform?,FAQ_131,FAQ_131|FAQ_017|FAQ_031|FAQ_030|FAQ_028,1,1,1,1.0,Public Health,paraphrase
+RET_0131_3,answerable,Please tell me my neighbor is discharging sewage into an open drain. Whom to inform?,FAQ_131,FAQ_131|FAQ_017|FAQ_031|FAQ_028|FAQ_073,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0131_4,answerable,Neighbor is discharging sewage into open drain. Whom to inform?,FAQ_131,FAQ_131|FAQ_017|FAQ_031|FAQ_028|FAQ_030,1,1,1,1.0,Public Health,short_or_keyword
+RET_0132_1,answerable,A nearby restaurant is unhygienic. Can I raise a complaint?,FAQ_132,FAQ_132|FAQ_021|FAQ_017|FAQ_014|FAQ_133,1,1,1,1.0,Public Health,original
+RET_0132_2,answerable,Could you explain a nearby restaurant is unhygienic. Can I raise a complaint?,FAQ_132,FAQ_132|FAQ_021|FAQ_017|FAQ_014|FAQ_133,1,1,1,1.0,Public Health,paraphrase
+RET_0132_3,answerable,A nearby restaurant is unhygienic. Can we raise a complaint?,FAQ_132,FAQ_132|FAQ_017|FAQ_014|FAQ_071|FAQ_133,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0132_4,answerable,Nearby restaurant is unhygienic. Can I raise complaint?,FAQ_132,FAQ_132|FAQ_021|FAQ_017|FAQ_014|FAQ_133,1,1,1,1.0,Public Health,short_or_keyword
+RET_0133_1,answerable,Food served in a hotel seems spoiled. Where can I report?,FAQ_133,FAQ_133|FAQ_132|FAQ_040|FAQ_014|FAQ_138,1,1,1,1.0,Public Health,original
+RET_0133_2,answerable,Could you explain food served in a hotel seems spoiled. Where can I report?,FAQ_133,FAQ_133|FAQ_132|FAQ_040|FAQ_014|FAQ_022,1,1,1,1.0,Public Health,paraphrase
+RET_0133_3,answerable,Food served in a hotel seems spoiled. Where Can we report?,FAQ_133,FAQ_133|FAQ_132|FAQ_040|FAQ_014|FAQ_022,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0133_4,answerable,Food served hotel seems spoiled. Where can I report?,FAQ_133,FAQ_133|FAQ_132|FAQ_040|FAQ_014|FAQ_041,1,1,1,1.0,Public Health,short_or_keyword
+RET_0134_1,answerable,Are roadside eateries monitored for hygiene?,FAQ_134,FAQ_134|FAQ_014|FAQ_133|FAQ_132|FAQ_040,1,1,1,1.0,Public Health,original
+RET_0134_2,answerable,Could you explain are roadside eateries monitored for hygiene?,FAQ_134,FAQ_134|FAQ_132|FAQ_014|FAQ_133|FAQ_040,1,1,1,1.0,Public Health,paraphrase
+RET_0134_3,answerable,Please tell me are roadside eateries monitored for hygiene?,FAQ_134,FAQ_134|FAQ_014|FAQ_133|FAQ_132|FAQ_040,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0134_4,answerable,Are roadside eateries monitored for hygiene?,FAQ_134,FAQ_134|FAQ_014|FAQ_133|FAQ_132|FAQ_040,1,1,1,1.0,Public Health,short_or_keyword
+RET_0135_1,answerable,There is bad odour and pollution near a slaughterhouse. What should I do?,FAQ_135,FAQ_135|FAQ_053|FAQ_128|FAQ_066|FAQ_013,1,1,1,1.0,Public Health,original
+RET_0135_2,answerable,We have bad odour and pollution near a slaughterhouse. What should I do?,FAQ_135,FAQ_135|FAQ_128|FAQ_053|FAQ_066|FAQ_015,1,1,1,1.0,Public Health,paraphrase
+RET_0135_3,answerable,There is bad odour and pollution near a slaughterhouse. What I should do?,FAQ_135,FAQ_135|FAQ_053|FAQ_128|FAQ_066|FAQ_013,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0135_4,answerable,Bad odour and pollution slaughterhouse. What should I do?,FAQ_135,FAQ_135|FAQ_015|FAQ_066|FAQ_128|FAQ_025,1,1,1,1.0,Public Health,short_or_keyword
+RET_0136_1,answerable,Is it legal to sell meat without a license?,FAQ_136,FAQ_136|FAQ_138|FAQ_084|FAQ_073|FAQ_137,1,1,1,1.0,Public Health,original
+RET_0136_2,answerable,Could you explain is it legal to sell meat without a license?,FAQ_136,FAQ_136|FAQ_138|FAQ_084|FAQ_073|FAQ_137,1,1,1,1.0,Public Health,paraphrase
+RET_0136_3,answerable,Please tell me is it legal to sell meat without a license?,FAQ_136,FAQ_136|FAQ_138|FAQ_084|FAQ_073|FAQ_137,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0136_4,answerable,Is it legal to sell meat without license?,FAQ_136,FAQ_136|FAQ_138|FAQ_073|FAQ_137|FAQ_083,1,1,1,1.0,Public Health,short_or_keyword
+RET_0137_1,answerable,I suspect illegal slaughtering in my area. How to alert authorities?,FAQ_137,FAQ_137|FAQ_074|FAQ_013|FAQ_121|FAQ_126,1,1,1,1.0,Public Health,original
+RET_0137_2,answerable,Could you explain i suspect illegal slaughtering in my area. How to alert authorities?,FAQ_137,FAQ_137|FAQ_121|FAQ_135|FAQ_074|FAQ_013,1,1,1,1.0,Public Health,paraphrase
+RET_0137_3,answerable,Please tell me i suspect illegal slaughtering in my area. How to alert authorities?,FAQ_137,FAQ_137|FAQ_074|FAQ_013|FAQ_121|FAQ_135,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0137_4,answerable,I suspect illegal slaughtering area. How to alert authorities?,FAQ_137,FAQ_137|FAQ_024|FAQ_013|FAQ_051|FAQ_135,1,1,1,1.0,Public Health,short_or_keyword
+RET_0138_1,answerable,Meat is being transported in an unhygienic manner. Is that allowed?,FAQ_138,FAQ_138|FAQ_136|FAQ_014|FAQ_098|FAQ_132,1,1,1,1.0,Public Health,original
+RET_0138_2,answerable,Could you explain meat is being transported in an unhygienic manner. Is that allowed?,FAQ_138,FAQ_138|FAQ_136|FAQ_014|FAQ_098|FAQ_023,1,1,1,1.0,Public Health,paraphrase
+RET_0138_3,answerable,Please tell me meat is being transported in an unhygienic manner. Is that allowed?,FAQ_138,FAQ_138|FAQ_136|FAQ_098|FAQ_014|FAQ_132,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0138_4,answerable,Meat is being transported unhygienic manner. Is that allowed?,FAQ_138,FAQ_138|FAQ_136|FAQ_014|FAQ_098|FAQ_021,1,1,1,1.0,Public Health,short_or_keyword
+RET_0139_1,answerable,Biomedical waste is dumped in open grounds. What action will be taken?,FAQ_139,FAQ_139|FAQ_024|FAQ_098|FAQ_129|FAQ_131,1,1,1,1.0,Public Health,original
+RET_0139_2,answerable,Could you explain biomedical waste is dumped in open grounds. What action will be taken?,FAQ_139,FAQ_139|FAQ_024|FAQ_131|FAQ_098|FAQ_129,1,1,1,1.0,Public Health,paraphrase
+RET_0139_3,answerable,Please tell me biomedical waste is dumped in open grounds. What action will be taken?,FAQ_139,FAQ_139|FAQ_024|FAQ_098|FAQ_015|FAQ_131,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0139_4,answerable,Biomedical waste is dumped open grounds. What action will be taken?,FAQ_139,FAQ_139|FAQ_024|FAQ_131|FAQ_129|FAQ_098,1,1,1,1.0,Public Health,short_or_keyword
+RET_0140_1,answerable,The facilities in my nearby GCC hospital are poor. How to raise this?,FAQ_140,FAQ_140|FAQ_148|FAQ_147|FAQ_130|FAQ_153,1,1,1,1.0,Public Health,original
+RET_0140_2,answerable,Our facilities in my nearby GCC hospital are poor. How to raise this?,FAQ_140,FAQ_140|FAQ_147|FAQ_148|FAQ_130|FAQ_051,1,1,1,1.0,Public Health,paraphrase
+RET_0140_3,answerable,Please tell me the facilities in my nearby GCC hospital are poor. How to raise this?,FAQ_140,FAQ_140|FAQ_148|FAQ_147|FAQ_130|FAQ_051,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0140_4,answerable,Facilities nearby GCC hospital are poor. How to raise this?,FAQ_140,FAQ_140|FAQ_148|FAQ_147|FAQ_130|FAQ_144,1,1,1,1.0,Public Health,short_or_keyword
+RET_0141_1,answerable,CDH staff is unresponsive. What should I do?,FAQ_141,FAQ_141|FAQ_008|FAQ_147|FAQ_135|FAQ_148,1,1,1,1.0,Public Health,original
+RET_0141_2,answerable,Could you explain cDH staff is unresponsive. What should I do?,FAQ_141,FAQ_141|FAQ_008|FAQ_147|FAQ_135|FAQ_148,1,1,1,1.0,Public Health,paraphrase
+RET_0141_3,answerable,CDH staff is unresponsive. What I should do?,FAQ_141,FAQ_141|FAQ_008|FAQ_147|FAQ_135|FAQ_148,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0141_4,answerable,CDH staff is unresponsive. What should I do?,FAQ_141,FAQ_141|FAQ_008|FAQ_147|FAQ_135|FAQ_148,1,1,1,1.0,Public Health,short_or_keyword
+RET_0142_1,answerable,Shops in my area are using banned plastic bags. Whom to inform?,FAQ_142,FAQ_142|FAQ_137|FAQ_014|FAQ_009|FAQ_024,1,1,1,1.0,Public Health,original
+RET_0142_2,answerable,Could you explain shops in my area are using banned plastic bags. Whom to inform?,FAQ_142,FAQ_142|FAQ_137|FAQ_014|FAQ_009|FAQ_024,1,1,1,1.0,Public Health,paraphrase
+RET_0142_3,answerable,Please tell me shops in my area are using banned plastic bags. Whom to inform?,FAQ_142,FAQ_142|FAQ_137|FAQ_014|FAQ_009|FAQ_024,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0142_4,answerable,Shops area are using banned plastic bags. Whom to inform?,FAQ_142,FAQ_142|FAQ_009|FAQ_014|FAQ_137|FAQ_024,1,1,1,1.0,Public Health,short_or_keyword
+RET_0143_1,answerable,Public toilet near my home has no lights. How can I get it fixed?,FAQ_143,FAQ_143|FAQ_156|FAQ_069|FAQ_068|FAQ_020,1,1,1,1.0,Public Health,original
+RET_0143_2,answerable,Could you explain public toilet near my home has no lights. How can I get it fixed?,FAQ_143,FAQ_143|FAQ_156|FAQ_068|FAQ_069|FAQ_020,1,1,1,1.0,Public Health,paraphrase
+RET_0143_3,answerable,Public toilet near my home has no lights. How I can get it fixed?,FAQ_143,FAQ_143|FAQ_156|FAQ_069|FAQ_068|FAQ_020,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0143_4,answerable,Public toilet home has no lights. How can I get it fixed?,FAQ_143,FAQ_143|FAQ_156|FAQ_069|FAQ_020|FAQ_062,1,1,1,1.0,Public Health,short_or_keyword
+RET_0144_1,answerable,There's no water in our area’s public toilet. How to raise it?,FAQ_144,FAQ_144|FAQ_020|FAQ_143|FAQ_071|FAQ_068,1,1,1,1.0,Public Health,original
+RET_0144_2,answerable,Could you explain there's no water in our area’s public toilet. How to raise it?,FAQ_144,FAQ_144|FAQ_020|FAQ_143|FAQ_071|FAQ_068,1,1,1,1.0,Public Health,paraphrase
+RET_0144_3,answerable,There's no water in in our area’s public toilet. How to raise it?,FAQ_144,FAQ_144|FAQ_020|FAQ_143|FAQ_071|FAQ_068,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0144_4,answerable,There's no water area’s public toilet. How to raise it?,FAQ_144,FAQ_144|FAQ_020|FAQ_143|FAQ_071|FAQ_068,1,1,1,1.0,Public Health,short_or_keyword
+RET_0145_1,answerable,Public toilet is blocked and overflowing. What should I do?,FAQ_145,FAQ_145|FAQ_021|FAQ_065|FAQ_089|FAQ_066,1,1,1,1.0,Public Health,original
+RET_0145_2,answerable,Could you explain public toilet is blocked and overflowing. What should I do?,FAQ_145,FAQ_145|FAQ_065|FAQ_021|FAQ_089|FAQ_066,1,1,1,1.0,Public Health,paraphrase
+RET_0145_3,answerable,Public toilet is blocked and overflowing. What I should do?,FAQ_145,FAQ_145|FAQ_021|FAQ_065|FAQ_089|FAQ_066,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0145_4,answerable,Public toilet is blocked and overflowing. What should I do?,FAQ_145,FAQ_145|FAQ_021|FAQ_065|FAQ_089|FAQ_066,1,1,1,1.0,Public Health,short_or_keyword
+RET_0146_1,answerable,Our public toilet is not cleaned regularly. How can I request cleaning?,FAQ_146,FAQ_146|FAQ_018|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Health,original
+RET_0146_2,answerable,Could you explain our public toilet is not cleaned regularly. How can I request cleaning?,FAQ_146,FAQ_146|FAQ_018|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Health,paraphrase
+RET_0146_3,answerable,Our public toilet is not cleaned regularly. How I can request cleaning?,FAQ_146,FAQ_146|FAQ_018|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0146_4,answerable,Public toilet is not cleaned regularly. How can I request cleaning?,FAQ_146,FAQ_146|FAQ_018|FAQ_021|FAQ_066|FAQ_155,1,1,1,1.0,Public Health,short_or_keyword
+RET_0147_1,answerable,Doctors are unavailable in our UPHC. Whom should I approach?,FAQ_147,FAQ_147|FAQ_140|FAQ_152|FAQ_061|FAQ_148,1,1,1,1.0,Public Health,original
+RET_0147_2,answerable,Could you explain doctors are unavailable in our UPHC. Whom should I approach?,FAQ_147,FAQ_147|FAQ_140|FAQ_152|FAQ_061|FAQ_148,1,1,1,1.0,Public Health,paraphrase
+RET_0147_3,answerable,Please tell me doctors are unavailable in our UPHC. Whom should I approach?,FAQ_147,FAQ_147|FAQ_140|FAQ_152|FAQ_061|FAQ_148,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0147_4,answerable,Doctors are unavailable UPHC. Whom should I approach?,FAQ_147,FAQ_147|FAQ_152|FAQ_061|FAQ_148|FAQ_030,1,1,1,1.0,Public Health,short_or_keyword
+RET_0148_1,answerable,The government hospital doesn’t have essential medicines. What can I do?,FAQ_148,FAQ_148|FAQ_140|FAQ_147|FAQ_026|FAQ_141,1,1,1,1.0,Public Health,original
+RET_0148_2,answerable,Our government hospital doesn’t have essential medicines. What can I do?,FAQ_148,FAQ_148|FAQ_140|FAQ_147|FAQ_141|FAQ_026,1,1,1,1.0,Public Health,paraphrase
+RET_0148_3,answerable,The government hospital doesn’t have essential medicines. What Can we do?,FAQ_148,FAQ_148|FAQ_140|FAQ_147|FAQ_026|FAQ_103,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0148_4,answerable,Government hospital doesn’t have essential medicines. What can I do?,FAQ_148,FAQ_148|FAQ_140|FAQ_147|FAQ_141|FAQ_026,1,1,1,1.0,Public Health,short_or_keyword
+RET_0149_1,answerable,Lab services are not functioning. Can GCC resolve it?,FAQ_149,FAQ_149|FAQ_146|FAQ_140|FAQ_009|FAQ_127,1,1,1,1.0,Public Health,original
+RET_0149_2,answerable,Could you explain lab services are not functioning. Can GCC resolve it?,FAQ_149,FAQ_149|FAQ_009|FAQ_140|FAQ_146|FAQ_148,1,1,1,1.0,Public Health,paraphrase
+RET_0149_3,answerable,Please tell me lab services are not functioning. Can GCC resolve it?,FAQ_149,FAQ_149|FAQ_146|FAQ_140|FAQ_009|FAQ_141,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0149_4,answerable,Lab services are not functioning. Can GCC resolve it?,FAQ_149,FAQ_149|FAQ_146|FAQ_140|FAQ_009|FAQ_127,1,1,1,1.0,Public Health,short_or_keyword
+RET_0150_1,answerable,I didn’t receive the Amma Baby Kit after delivery. Whom to contact?,FAQ_150,FAQ_150|FAQ_152|FAQ_151|FAQ_117|FAQ_148,1,1,1,1.0,Public Health,original
+RET_0150_2,answerable,Could you explain i didn’t receive the Amma Baby Kit after delivery. Whom to contact?,FAQ_150,FAQ_150|FAQ_152|FAQ_151|FAQ_117|FAQ_148,1,1,1,1.0,Public Health,paraphrase
+RET_0150_3,answerable,Please tell me i didn’t receive the Amma Baby Kit after delivery. Whom to contact?,FAQ_150,FAQ_150|FAQ_152|FAQ_151|FAQ_117|FAQ_148,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0150_4,answerable,I didn’t receive Amma Baby Kit after delivery. Whom to contact?,FAQ_150,FAQ_150|FAQ_152|FAQ_151|FAQ_002|FAQ_148,1,1,1,1.0,Public Health,short_or_keyword
+RET_0151_1,answerable,How do I claim the Amma Nutrition Kit?,FAQ_151,FAQ_151|FAQ_150|FAQ_025|FAQ_152|FAQ_044,1,1,1,1.0,Public Health,original
+RET_0151_2,answerable,What is the process to claim the Amma Nutrition Kit?,FAQ_151,FAQ_151|FAQ_150|FAQ_010|FAQ_152|FAQ_016,1,1,1,1.0,Public Health,paraphrase
+RET_0151_3,answerable,Please tell me how do I claim the Amma Nutrition Kit?,FAQ_151,FAQ_151|FAQ_150|FAQ_082|FAQ_152|FAQ_091,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0151_4,answerable,Claim Amma Nutrition Kit?,FAQ_151,FAQ_151|FAQ_150|FAQ_001|FAQ_152|FAQ_002,1,1,1,1.0,Public Health,short_or_keyword
+RET_0152_1,answerable,I applied for MRMBS but didn’t receive the money. What should I do?,FAQ_152,FAQ_152|FAQ_150|FAQ_112|FAQ_117|FAQ_153,1,1,1,1.0,Public Health,original
+RET_0152_2,answerable,Could you explain i applied for MRMBS but didn’t receive the money. What should I do?,FAQ_152,FAQ_152|FAQ_150|FAQ_112|FAQ_117|FAQ_153,1,1,1,1.0,Public Health,paraphrase
+RET_0152_3,answerable,I applied for MRMBS but didn’t receive the money. What I should do?,FAQ_152,FAQ_152|FAQ_150|FAQ_112|FAQ_117|FAQ_153,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0152_4,answerable,I applied for MRMBS but didn’t receive money. What should I do?,FAQ_152,FAQ_152|FAQ_150|FAQ_112|FAQ_117|FAQ_153,1,1,1,1.0,Public Health,short_or_keyword
+RET_0153_1,answerable,I am eligible for JSY but haven’t received the benefit. Where to raise this?,FAQ_153,FAQ_153|FAQ_152|FAQ_148|FAQ_112|FAQ_140,1,1,1,1.0,Public Health,original
+RET_0153_2,answerable,Could you explain i am eligible for JSY but haven’t received the benefit. Where to raise this?,FAQ_153,FAQ_153|FAQ_152|FAQ_148|FAQ_112|FAQ_117,1,1,1,1.0,Public Health,paraphrase
+RET_0153_3,answerable,Please tell me i am eligible for JSY but haven’t received the benefit. Where to raise this?,FAQ_153,FAQ_153|FAQ_152|FAQ_148|FAQ_112|FAQ_147,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0153_4,answerable,I am eligible for JSY but haven’t received benefit. Where to raise this?,FAQ_153,FAQ_153|FAQ_152|FAQ_148|FAQ_112|FAQ_140,1,1,1,1.0,Public Health,short_or_keyword
+RET_0154_1,answerable,There are broken urinals and damaged doors in the toilet near our locality.,FAQ_154,FAQ_154|FAQ_068|FAQ_094|FAQ_021|FAQ_155,1,1,1,1.0,Public Toilets,original
+RET_0154_2,answerable,Could you explain there are broken urinals and damaged doors in the toilet near our locality?,FAQ_154,FAQ_154|FAQ_068|FAQ_094|FAQ_021|FAQ_155,1,1,1,1.0,Public Toilets,paraphrase
+RET_0154_3,answerable,Please tell me there are broken urinals and damaged doors in the toilet near our locality?,FAQ_154,FAQ_154|FAQ_068|FAQ_094|FAQ_021|FAQ_155,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0154_4,answerable,There are broken urinals and damaged doors toilet locality?,FAQ_154,FAQ_154|FAQ_068|FAQ_094|FAQ_021|FAQ_155,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0155_1,answerable,"There is no dustbin in the public toilet, leading to waste accumulation.",FAQ_155,FAQ_155|FAQ_068|FAQ_144|FAQ_066|FAQ_020,1,1,1,1.0,Public Toilets,original
+RET_0155_2,answerable,"We have no dustbin in the public toilet, leading to waste accumulation?",FAQ_155,FAQ_155|FAQ_068|FAQ_143|FAQ_067|FAQ_144,1,1,1,1.0,Public Toilets,paraphrase
+RET_0155_3,answerable,"Please tell me there is no dustbin in the public toilet, leading to waste accumulation?",FAQ_155,FAQ_155|FAQ_068|FAQ_066|FAQ_144|FAQ_020,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0155_4,answerable,"No dustbin public toilet, leading to waste accumulation?",FAQ_155,FAQ_155|FAQ_068|FAQ_144|FAQ_021|FAQ_143,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0156_1,answerable,"There are no lights in the public toilet, making it unsafe at night.",FAQ_156,FAQ_156|FAQ_069|FAQ_143|FAQ_062|FAQ_020,1,1,1,1.0,Public Toilets,original
+RET_0156_2,answerable,"Could you explain there are no lights in the public toilet, making it unsafe at night?",FAQ_156,FAQ_156|FAQ_069|FAQ_143|FAQ_062|FAQ_020,1,1,1,1.0,Public Toilets,paraphrase
+RET_0156_3,answerable,"Please tell me there are no lights in the public toilet, making it unsafe at night?",FAQ_156,FAQ_156|FAQ_069|FAQ_143|FAQ_062|FAQ_020,1,1,1,1.0,Public Toilets,grammar_or_conversational
+RET_0156_4,answerable,"There are no lights public toilet, making it unsafe at night?",FAQ_156,FAQ_156|FAQ_069|FAQ_143|FAQ_062|FAQ_020,1,1,1,1.0,Public Toilets,short_or_keyword
+RET_0157_1,answerable,There is an illegal construction blocking public access in my street.,FAQ_157,FAQ_157|FAQ_076|FAQ_073|FAQ_161|FAQ_043,1,1,1,1.0,Building Plan Permission,original
+RET_0157_2,answerable,We have an illegal construction blocking public access in my street?,FAQ_157,FAQ_157|FAQ_076|FAQ_073|FAQ_075|FAQ_161,1,1,1,1.0,Building Plan Permission,paraphrase
+RET_0157_3,answerable,Please tell me there is an illegal construction blocking public access in my street?,FAQ_157,FAQ_157|FAQ_076|FAQ_073|FAQ_161|FAQ_043,1,1,1,1.0,Building Plan Permission,grammar_or_conversational
+RET_0157_4,answerable,Illegal construction blocking public access street?,FAQ_157,FAQ_157|FAQ_076|FAQ_106|FAQ_161|FAQ_038,1,1,1,1.0,Building Plan Permission,short_or_keyword
+RET_0158_1,answerable,I’ve paid my Property Tax but it's not reflecting in the records.,FAQ_158,FAQ_158|FAQ_081|FAQ_084|FAQ_085|FAQ_083,1,1,1,1.0,Tax & license,original
+RET_0158_2,answerable,Could you explain i’ve paid my Property Tax but it's not reflecting in the records?,FAQ_158,FAQ_158|FAQ_081|FAQ_084|FAQ_085|FAQ_083,1,1,1,1.0,Tax & license,paraphrase
+RET_0158_3,answerable,Please tell me i’ve paid my Property Tax but it's not reflecting in the records?,FAQ_158,FAQ_158|FAQ_081|FAQ_084|FAQ_085|FAQ_083,1,1,1,1.0,Tax & license,grammar_or_conversational
+RET_0158_4,answerable,I’ve paid Property Tax but it's not reflecting records?,FAQ_158,FAQ_158|FAQ_081|FAQ_084|FAQ_085|FAQ_087,1,1,1,1.0,Tax & license,short_or_keyword
+RET_0159_1,answerable,The door-to-door garbage collector has not come for several days.,FAQ_159,FAQ_159|FAQ_091|FAQ_026|FAQ_088|FAQ_117,1,1,1,1.0,Garbage,original
+RET_0159_2,answerable,Our door-to-door garbage collector has not come for several days?,FAQ_159,FAQ_159|FAQ_091|FAQ_026|FAQ_088|FAQ_117,1,1,1,1.0,Garbage,paraphrase
+RET_0159_3,answerable,Please tell me the door-to-door garbage collector has not come for several days?,FAQ_159,FAQ_159|FAQ_091|FAQ_026|FAQ_088|FAQ_117,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0159_4,answerable,Door-to-door garbage collector has not come for several days?,FAQ_159,FAQ_159|FAQ_091|FAQ_026|FAQ_088|FAQ_117,1,1,1,1.0,Garbage,short_or_keyword
+RET_0160_1,answerable,Garbage lorries are operating without nets and waste is falling off.,FAQ_160,FAQ_160|FAQ_098|FAQ_099|FAQ_097|FAQ_139,1,1,1,1.0,Garbage,original
+RET_0160_2,answerable,Could you explain garbage lorries are operating without nets and waste is falling off?,FAQ_160,FAQ_160|FAQ_098|FAQ_099|FAQ_097|FAQ_100,1,1,1,1.0,Garbage,paraphrase
+RET_0160_3,answerable,Please tell me garbage lorries are operating without nets and waste is falling off?,FAQ_160,FAQ_160|FAQ_098|FAQ_097|FAQ_099|FAQ_027,1,1,1,1.0,Garbage,grammar_or_conversational
+RET_0160_4,answerable,Garbage lorries are operating without nets and waste is falling off?,FAQ_160,FAQ_160|FAQ_098|FAQ_099|FAQ_097|FAQ_139,1,1,1,1.0,Garbage,short_or_keyword
+RET_0161_1,answerable,"Vehicles are constantly parked on the footpath, blocking pedestrian access.",FAQ_161,FAQ_161|FAQ_106|FAQ_163|FAQ_056|FAQ_104,1,1,1,1.0,Road & Footpath,original
+RET_0161_2,answerable,"Could you explain vehicles are constantly parked on the footpath, blocking pedestrian access?",FAQ_161,FAQ_161|FAQ_106|FAQ_163|FAQ_056|FAQ_039,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0161_3,answerable,"Please tell me vehicles are constantly parked on the footpath, blocking pedestrian access?",FAQ_161,FAQ_161|FAQ_106|FAQ_163|FAQ_107|FAQ_104,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0161_4,answerable,"Vehicles are constantly parked on footpath, blocking pedestrian access?",FAQ_161,FAQ_161|FAQ_106|FAQ_056|FAQ_104|FAQ_157,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0162_1,answerable,"Roads are milled but not re-laid, causing inconvenience.",FAQ_162,FAQ_162|FAQ_106|FAQ_037|FAQ_102|FAQ_081,1,1,1,1.0,Road & Footpath,original
+RET_0162_2,answerable,"Could you explain roads are milled but not re-laid, causing inconvenience?",FAQ_162,FAQ_162|FAQ_037|FAQ_106|FAQ_102|FAQ_081,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0162_3,answerable,"Please tell me roads are milled but not re-laid, causing inconvenience?",FAQ_162,FAQ_162|FAQ_037|FAQ_106|FAQ_102|FAQ_081,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0162_4,answerable,"Roads are milled but not re-laid, causing inconvenience?",FAQ_162,FAQ_162|FAQ_106|FAQ_037|FAQ_102|FAQ_081,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0163_1,answerable,"There are low-hanging wires and poles on the footpath, making it unsafe.",FAQ_163,FAQ_163|FAQ_107|FAQ_047|FAQ_108|FAQ_156,1,1,1,1.0,Road & Footpath,original
+RET_0163_2,answerable,"Could you explain there are low-hanging wires and poles on the footpath, making it unsafe?",FAQ_163,FAQ_163|FAQ_107|FAQ_047|FAQ_108|FAQ_156,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0163_3,answerable,"Please tell me there are low-hanging wires and poles on the footpath, making it unsafe?",FAQ_163,FAQ_163|FAQ_107|FAQ_047|FAQ_108|FAQ_156,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0163_4,answerable,"There are low-hanging wires and poles on footpath, making it unsafe?",FAQ_163,FAQ_163|FAQ_107|FAQ_108|FAQ_047|FAQ_164,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0164_1,answerable,The footpath area feels unsafe for women during night time.,FAQ_164,FAQ_164|FAQ_109|FAQ_064|FAQ_063|FAQ_151,1,1,1,1.0,Road & Footpath,original
+RET_0164_2,answerable,Our footpath area feels unsafe for women during night time?,FAQ_164,FAQ_164|FAQ_109|FAQ_064|FAQ_063|FAQ_151,1,1,1,1.0,Road & Footpath,paraphrase
+RET_0164_3,answerable,Please tell me the footpath area feels unsafe for women during night time?,FAQ_164,FAQ_164|FAQ_109|FAQ_064|FAQ_063|FAQ_151,1,1,1,1.0,Road & Footpath,grammar_or_conversational
+RET_0164_4,answerable,Footpath area feels unsafe for women during night time?,FAQ_164,FAQ_164|FAQ_109|FAQ_064|FAQ_063|FAQ_151,1,1,1,1.0,Road & Footpath,short_or_keyword
+RET_0165_1,answerable,"My name is missing from the voter list, even though I registered.",FAQ_165,FAQ_165|FAQ_114|FAQ_113|FAQ_110|FAQ_118,1,1,1,1.0,Voter ID,original
+RET_0165_2,answerable,"I have a name is missing from the voter list, even though I registered?",FAQ_165,FAQ_165|FAQ_114|FAQ_113|FAQ_123|FAQ_110,1,1,1,1.0,Voter ID,paraphrase
+RET_0165_3,answerable,"Please tell me my name is missing from the voter list, even though I registered?",FAQ_165,FAQ_165|FAQ_114|FAQ_113|FAQ_110|FAQ_112,1,1,1,1.0,Voter ID,grammar_or_conversational
+RET_0165_4,answerable,"Name is missing from voter list, even though I registered?",FAQ_165,FAQ_165|FAQ_114|FAQ_113|FAQ_110|FAQ_118,1,1,1,1.0,Voter ID,short_or_keyword
+RET_0166_1,answerable,There is a high mosquito problem in my area. What should I do?,FAQ_166,FAQ_166|FAQ_012|FAQ_053|FAQ_015|FAQ_024,1,1,1,1.0,Public Health,original
+RET_0166_2,answerable,We have a high mosquito problem in my area. What should I do?,FAQ_166,FAQ_166|FAQ_127|FAQ_012|FAQ_053|FAQ_015,1,1,1,1.0,Public Health,paraphrase
+RET_0166_3,answerable,There is a high mosquito problem in my area. What I should do?,FAQ_166,FAQ_166|FAQ_012|FAQ_053|FAQ_015|FAQ_024,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0166_4,answerable,High mosquito problem area. What should I do?,FAQ_166,FAQ_166|FAQ_012|FAQ_015|FAQ_053|FAQ_024,1,1,1,1.0,Public Health,short_or_keyword
+RET_0167_1,answerable,Stray cattle are roaming on busy roads. Whom should I contact?,FAQ_167,FAQ_167|FAQ_124|FAQ_013|FAQ_125|FAQ_016,1,1,1,1.0,Public Health,original
+RET_0167_2,answerable,Could you explain stray cattle are roaming on busy roads. Whom should I contact?,FAQ_167,FAQ_167|FAQ_124|FAQ_013|FAQ_125|FAQ_050,1,1,1,1.0,Public Health,paraphrase
+RET_0167_3,answerable,Please tell me stray cattle are roaming on busy roads. Whom should I contact?,FAQ_167,FAQ_167|FAQ_124|FAQ_013|FAQ_125|FAQ_016,1,1,1,1.0,Public Health,grammar_or_conversational
+RET_0167_4,answerable,Stray cattle are roaming on busy roads. Whom should I contact?,FAQ_167,FAQ_167|FAQ_124|FAQ_013|FAQ_125|FAQ_016,1,1,1,1.0,Public Health,short_or_keyword
+UNK_001,unanswerable,Can GCC help me get a private company job?,,FAQ_124|FAQ_047|FAQ_140|FAQ_026|FAQ_147,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_002,unanswerable,How do I renew my passport through GCC?,,FAQ_082|FAQ_123|FAQ_081|FAQ_002|FAQ_148,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_003,unanswerable,Can I apply for a driving licence at the ward office?,,FAQ_004|FAQ_121|FAQ_082|FAQ_086|FAQ_119,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_004,unanswerable,What is the latest metro train timetable?,,FAQ_078|FAQ_039|FAQ_020|FAQ_048|FAQ_003,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_005,unanswerable,Can GCC provide a scholarship for engineering college?,,FAQ_011|FAQ_041|FAQ_079|FAQ_017|FAQ_105,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_006,unanswerable,How do I book a hospital appointment online?,,FAQ_148|FAQ_147|FAQ_140|FAQ_141|FAQ_004,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_007,unanswerable,Can I get a birth certificate issued today?,,FAQ_116|FAQ_124|FAQ_119|FAQ_112|FAQ_016,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_008,unanswerable,What is the weather forecast for Chennai tomorrow?,,FAQ_141|FAQ_028|FAQ_024|FAQ_033|FAQ_027,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_009,unanswerable,Can GCC pay my electricity bill for me?,,FAQ_007|FAQ_011|FAQ_087|FAQ_080|FAQ_140,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_010,unanswerable,How do I change my bank account address?,,FAQ_111|FAQ_122|FAQ_110|FAQ_113|FAQ_119,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_011,unanswerable,Can I get free laptops from the corporation?,,FAQ_072|FAQ_140|FAQ_099|FAQ_148|FAQ_143,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_012,unanswerable,What are the admission dates for Chennai colleges?,,FAQ_012|FAQ_072|FAQ_009|FAQ_034|FAQ_141,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_013,unanswerable,Can GCC arrange a private ambulance for my family?,,FAQ_026|FAQ_140|FAQ_047|FAQ_041|FAQ_040,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_014,unanswerable,How do I apply for a central government railway job?,,FAQ_151|FAQ_120|FAQ_119|FAQ_034|FAQ_082,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_015,unanswerable,Can I get a loan from GCC for my business?,,FAQ_082|FAQ_116|FAQ_140|FAQ_026|FAQ_072,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_016,unanswerable,What is the current gold price in Chennai?,,FAQ_024|FAQ_033|FAQ_141|FAQ_022|FAQ_027,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_017,unanswerable,Can GCC repair my personal mobile phone?,,FAQ_029|FAQ_101|FAQ_109|FAQ_092|FAQ_105,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_018,unanswerable,How do I register a vehicle at the RTO?,,FAQ_079|FAQ_121|FAQ_119|FAQ_112|FAQ_166,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_019,unanswerable,Can GCC provide internet connection at home?,,FAQ_080|FAQ_011|FAQ_143|FAQ_007|FAQ_079,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_020,unanswerable,What are today's movie show timings?,,FAQ_141|FAQ_060|FAQ_053|FAQ_036|FAQ_037,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_021,unanswerable,Can I get a passport police verification appointment?,,FAQ_116|FAQ_120|FAQ_112|FAQ_121|FAQ_026,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_022,unanswerable,How do I claim insurance for my car?,,FAQ_151|FAQ_002|FAQ_153|FAQ_082|FAQ_044,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_023,unanswerable,Can GCC provide a private home tutor?,,FAQ_047|FAQ_147|FAQ_095|FAQ_140|FAQ_011,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_024,unanswerable,What is the result of the latest university exam?,,FAQ_078|FAQ_149|FAQ_016|FAQ_152|FAQ_048,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_025,unanswerable,Can GCC help me open a savings account?,,FAQ_011|FAQ_130|FAQ_041|FAQ_140|FAQ_124,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_026,unanswerable,How do I get a railway ticket refund?,,FAQ_143|FAQ_044|FAQ_116|FAQ_152|FAQ_026,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_027,unanswerable,Can GCC provide free food delivery to my house every day?,,FAQ_041|FAQ_150|FAQ_128|FAQ_026|FAQ_133,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_028,unanswerable,What is the stock market price right now?,,FAQ_094|FAQ_126|FAQ_066|FAQ_013|FAQ_003,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_029,unanswerable,Can I apply for a visa at GCC?,,FAQ_072|FAQ_120|FAQ_116|FAQ_140|FAQ_082,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_030,unanswerable,How do I get a new SIM card?,,FAQ_116|FAQ_112|FAQ_119|FAQ_045|FAQ_111,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_031,unanswerable,Can GCC fix my laptop software?,,FAQ_019|FAQ_011|FAQ_053|FAQ_029|FAQ_020,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_032,unanswerable,What is the cricket score today?,,FAQ_003|FAQ_126|FAQ_016|FAQ_034|FAQ_060,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_033,unanswerable,Can GCC provide a personal security guard?,,FAQ_041|FAQ_064|FAQ_070|FAQ_011|FAQ_019,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_034,unanswerable,How do I get a duplicate college mark sheet?,,FAQ_116|FAQ_118|FAQ_005|FAQ_119|FAQ_165,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_035,unanswerable,Can GCC book a flight ticket for me?,,FAQ_005|FAQ_140|FAQ_070|FAQ_127|FAQ_124,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_036,unanswerable,What are the current petrol prices?,,FAQ_046|FAQ_007|FAQ_125|FAQ_102|FAQ_073,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_037,unanswerable,Can GCC arrange a private wedding hall?,,FAQ_047|FAQ_070|FAQ_026|FAQ_140|FAQ_040,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_038,unanswerable,How do I apply for a central government pension?,,FAQ_119|FAQ_151|FAQ_152|FAQ_153|FAQ_082,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_039,unanswerable,Can GCC deliver drinking water bottles to my home?,,FAQ_006|FAQ_007|FAQ_143|FAQ_017|FAQ_026,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+UNK_040,unanswerable,What is the current traffic situation on my route?,,FAQ_054|FAQ_102|FAQ_161|FAQ_163|FAQ_046,0,0,0,0.0,Unknown,out_of_scope_or_not_in_source
+AMB_001,ambiguous,There is a problem with water and lights in my street. What should I do?,,FAQ_008|FAQ_166|FAQ_009|FAQ_030|FAQ_049,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_002,ambiguous,Garbage and sewage are causing a bad smell near my house.,,FAQ_128|FAQ_135|FAQ_015|FAQ_025|FAQ_017,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_003,ambiguous,The park toilet is dirty and has no water.,,FAQ_061|FAQ_066|FAQ_068|FAQ_020|FAQ_143,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_004,ambiguous,A tree has fallen on a damaged street light.,,FAQ_044|FAQ_009|FAQ_048|FAQ_050|FAQ_042,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_005,ambiguous,Road damage and footpath encroachment are affecting pedestrians.,,FAQ_104|FAQ_106|FAQ_163|FAQ_161|FAQ_033,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_006,ambiguous,There are mosquitoes and stray dogs in our area.,,FAQ_016|FAQ_124|FAQ_012|FAQ_166|FAQ_125,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_007,ambiguous,The public toilet is locked and collecting money illegally.,,FAQ_019|FAQ_065|FAQ_021|FAQ_069|FAQ_152,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_008,ambiguous,The storm drain is blocked and garbage is dumped inside it.,,FAQ_031|FAQ_028|FAQ_029|FAQ_032|FAQ_030,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_009,ambiguous,My building plan is delayed and my neighbour is constructing illegally.,,FAQ_073|FAQ_075|FAQ_076|FAQ_157|FAQ_074,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_010,ambiguous,The street light is dark and overhead wires are hanging.,,FAQ_047|FAQ_049|FAQ_163|FAQ_048|FAQ_045,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_011,ambiguous,The park is unsafe at night and its lights are broken.,,FAQ_063|FAQ_156|FAQ_062|FAQ_069|FAQ_064,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_012,ambiguous,Water is leaking and the road is damaged at the same location.,,FAQ_008|FAQ_101|FAQ_037|FAQ_068|FAQ_010,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_013,ambiguous,"A public toilet is dirty, broken, and without electricity.",,FAQ_020|FAQ_066|FAQ_143|FAQ_155|FAQ_154,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_014,ambiguous,The drain is overflowing and the street is flooded.,,FAQ_030|FAQ_029|FAQ_032|FAQ_028|FAQ_036,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_015,ambiguous,There is illegal dumping near a park and the park is not clean.,,FAQ_057|FAQ_024|FAQ_051|FAQ_060|FAQ_061,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_016,ambiguous,A shop blocks the footpath and banners block visibility.,,FAQ_033|FAQ_038|FAQ_106|FAQ_164|FAQ_107,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_017,ambiguous,The electric pole is tilted and gives a shock.,,FAQ_010|FAQ_043|FAQ_044|FAQ_046|FAQ_016,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_018,ambiguous,The road is waterlogged and the storm drain is damaged.,,FAQ_029|FAQ_032|FAQ_028|FAQ_030|FAQ_031,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_019,ambiguous,The playground equipment is broken and trees block the path.,,FAQ_059|FAQ_050|FAQ_052|FAQ_055|FAQ_056,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_020,ambiguous,My complaint is unresolved and I do not know the officer.,,FAQ_002|FAQ_003|FAQ_079|FAQ_141|FAQ_034,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_021,ambiguous,I need to report a toilet issue and request a new toilet.,,FAQ_146|FAQ_145|FAQ_070|FAQ_022|FAQ_020,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_022,ambiguous,The garbage bin is overflowing and collection is irregular.,,FAQ_089|FAQ_094|FAQ_025|FAQ_155|FAQ_093,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_023,ambiguous,"There is a sewage issue, mosquito breeding, and stagnant water.",,FAQ_017|FAQ_166|FAQ_012|FAQ_015|FAQ_127,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_024,ambiguous,"The park has no lights, no toilets, and poor cleanliness.",,FAQ_062|FAQ_051|FAQ_061|FAQ_057|FAQ_143,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_025,ambiguous,There are unauthorized construction and public access problems.,,FAQ_157|FAQ_076|FAQ_078|FAQ_077|FAQ_073,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_026,ambiguous,My trade license is delayed and property tax has an issue.,,FAQ_035|FAQ_083|FAQ_080|FAQ_085|FAQ_158,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_027,ambiguous,Street lights are on during daytime and off at night.,,FAQ_048|FAQ_049|FAQ_045|FAQ_042|FAQ_009,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_028,ambiguous,A fallen tree is blocking the road near a park.,,FAQ_050|FAQ_056|FAQ_057|FAQ_053|FAQ_055,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_029,ambiguous,The public toilet is unhygienic and women feel unsafe there.,,FAQ_071|FAQ_021|FAQ_069|FAQ_064|FAQ_156,0,0,0,0.0,Unknown,multi_intent_or_ambiguous
+AMB_030,ambiguous,Water supply is low and there are frequent power fluctuations.,,FAQ_011|FAQ_007|FAQ_006|FAQ_068|FAQ_020,0,0,0,0.0,Unknown,multi_intent_or_ambiguous

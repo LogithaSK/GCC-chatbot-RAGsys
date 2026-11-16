@@ -1,7 +1,12 @@
+
 fastapi
 uvicorn[standard]
 pydantic
 python-dotenv
-python-docx
+requests
 chromadb
-ollama
+rank-bm25
+numpy
+mysql-connector-python
+python-docx
+pytest

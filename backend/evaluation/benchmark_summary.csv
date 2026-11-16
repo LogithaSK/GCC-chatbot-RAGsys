@@ -1,0 +1,7 @@
+metric,value
+Answerable Recall@1,1.0
+Answerable Recall@3,1.0
+Answerable Recall@5,1.0
+Answerable MRR,1.0
+Unanswerable empty-retrieval rate,0.0
+Ambiguous multiple-result rate,1.0

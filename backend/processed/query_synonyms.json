@@ -1,0 +1,29 @@
+
+{
+  "garbage": [
+    "waste",
+    "rubbish",
+    "trash",
+    "solid waste"
+  ],
+  "street light": [
+    "street lamp",
+    "lamp post",
+    "road light"
+  ],
+  "water leakage": [
+    "water leak",
+    "pipe leakage",
+    "leaking water"
+  ],
+  "birth certificate": [
+    "birth cert",
+    "birth registration certificate"
+  ],
+  "grievance": [
+    "complaint",
+    "issue",
+    "problem",
+    "request"
+  ]
+}

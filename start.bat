@@ -1,5 +1,20 @@
+
 @echo off
-REM Starts backend (port 8000) and frontend (port 5173) in two windows.
-start "GCC Backend" cmd /k "cd /d %~dp0backend && (if not exist .env copy .env.example .env) && python -m venv .venv 2>nul & .venv\Scripts\python -m pip install -q -r requirements.txt && .venv\Scripts\python -m uvicorn main:app --reload --port 8000"
-start "GCC Frontend" cmd /k "cd /d %~dp0frontend && npm install && npm run dev"
-echo Open http://localhost:5173  (make sure Ollama is running: ollama serve)
+
+cd /d "%~dp0"
+
+echo Starting GCC Backend...
+
+start "GCC Backend" /D "%~dp0backend" cmd /k "python -m uvicorn main:app --reload --port 8000"
+
+timeout /t 5 /nobreak >nul
+
+echo Starting GCC Frontend...
+
+start "GCC Frontend" /D "%~dp0frontend" cmd /k "npm run dev"
+
+echo.
+echo Backend: http://127.0.0.1:8000
+echo Frontend: http://localhost:5173
+
+pause
