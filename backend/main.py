@@ -9,6 +9,7 @@ from pydantic import BaseModel
 from config import MAX_HISTORY_MESSAGES
 from services.chatbot_service import ChatbotService
 from repositories.unanswered_repository import save_unanswered_query
+from repositories.conversation_repository import save_conversation
 
 
 app = FastAPI(title="GCC Public Grievance Chatbot")
@@ -65,6 +66,26 @@ def chat(request: ChatRequest):
 
     result = chatbot.process_message(question, history)
     hits = result["results"]
+    
+    
+    # Log every question and generated answer for future training.
+    top_result = hits[0] if hits else {}
+    top_faq = top_result.get("faq", {})
+    
+
+    try:
+        save_conversation(
+            session_id=session_id,
+            user_question=question,
+            resolved_question=result.get("resolved_question"),
+            chatbot_answer=result["answer"],
+            faq_id=top_faq.get("faq_id"),
+            retrieval_score=top_result.get("semantic_score"),
+            answer_status=result["status"]
+        )
+    except Exception as error:
+        print("Conversation logging failed:", error)
+
 
     sources = []
 
