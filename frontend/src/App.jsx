@@ -63,9 +63,12 @@ function App() {
   const [confirmDeleteId, setConfirmDeleteId] = useState(null);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [sessionId, setSessionId] = useState(null);
+  const [isListening, setIsListening] = useState(false);
+  const [speechError, setSpeechError] = useState("");
 
   const messagesEndRef = useRef(null);
   const inputRef = useRef(null);
+  const recognitionRef = useRef(null);
   // Synchronous guard against double sends in the same conversation.
   const pendingRef = useRef(new Set());
 
@@ -122,6 +125,11 @@ function App() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [sidebarOpen]);
 
+  // Stop microphone capture when the component is removed.
+  useEffect(() => {
+    return () => recognitionRef.current?.stop();
+  }, []);
+
   // Update one conversation by id, wherever it is. If it was deleted in the
   // meantime nothing happens, so late answers never resurrect it.
   function updateConversation(id, change) {
@@ -140,6 +148,68 @@ function App() {
       else delete next[id];
       return next;
     });
+  }
+
+  // Browser speech recognition converts voice into editable question text.
+  function startVoiceInput() {
+    const SpeechRecognition =
+      window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    if (!SpeechRecognition) {
+      setSpeechError(
+        "Voice input is not supported in this browser. Please use the latest Google Chrome or Microsoft Edge."
+      );
+      return;
+    }
+
+    setSpeechError("");
+
+    // Stop an earlier recognition instance before starting a new one.
+    recognitionRef.current?.stop();
+
+    const recognition = new SpeechRecognition();
+    recognition.lang = "en-IN";
+    recognition.continuous = false;
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    recognition.onstart = () => setIsListening(true);
+    recognition.onresult = (event) => {
+      const transcript = event.results?.[0]?.[0]?.transcript?.trim();
+      if (transcript) {
+        setInput((previous) =>
+          previous.trim() ? `${previous.trim()} ${transcript}` : transcript
+        );
+        setSpeechError("");
+      }
+    };
+    recognition.onerror = (event) => {
+      if (event.error === "not-allowed" || event.error === "service-not-allowed") {
+        setSpeechError("Microphone access was blocked. Allow microphone permission in your browser and try again.");
+      } else if (event.error === "no-speech") {
+        setSpeechError("No speech was detected. Please try speaking again.");
+      } else if (event.error !== "aborted") {
+        setSpeechError("Voice input could not be completed. Please try again.");
+      }
+    };
+    recognition.onend = () => {
+      setIsListening(false);
+      recognitionRef.current = null;
+    };
+
+    recognitionRef.current = recognition;
+    try {
+      recognition.start();
+    } catch {
+      setIsListening(false);
+      recognitionRef.current = null;
+      setSpeechError("Voice input could not start. Please try again.");
+    }
+  }
+
+  function stopVoiceInput() {
+    recognitionRef.current?.stop();
+    setIsListening(false);
   }
 
   async function sendMessage(text = input) {
@@ -622,6 +692,29 @@ function App() {
             />
 
             <button
+              className={`voice-button${isListening ? " listening" : ""}`}
+              type="button"
+              onClick={isListening ? stopVoiceInput : startVoiceInput}
+              disabled={loading}
+              aria-label={isListening ? "Stop voice input" : "Start voice input"}
+              title={isListening ? "Stop listening" : "Speak your question"}
+            >
+              {isListening ? (
+                "■"
+              ) : (
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z" />
+                </svg>
+              )}
+            </button>
+
+            <button
               className="send-button"
               type="submit"
               disabled={!input.trim() || loading}
@@ -630,6 +723,18 @@ function App() {
               {loading ? "…" : "↑"}
             </button>
           </form>
+
+          {isListening && (
+            <div className="voice-status" role="status">
+              <span className="voice-pulse" /> Listening… Speak your question in English.
+            </div>
+          )}
+          {speechError && (
+            <div className="voice-error" role="alert">
+              {speechError}
+              <button type="button" onClick={() => setSpeechError("")}>Dismiss</button>
+            </div>
+          )}
 
           <div className="composer-hint">
             <span>
