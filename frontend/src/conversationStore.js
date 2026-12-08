@@ -16,12 +16,33 @@ export function createConversation(sessionId) {
   };
 }
 
-export function createMessage(role, content) {
+function sanitizeChallenge(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  if (!isText(raw.challenge_id) || !isText(raw.complaint_number)) return null;
+  return {
+    challenge_id: raw.challenge_id,
+    complaint_number: raw.complaint_number,
+    masked_mobile: isText(raw.masked_mobile) ? raw.masked_mobile : "******",
+    requires_confirmation: Boolean(raw.requires_confirmation),
+    expires_in_minutes: isNumber(raw.expires_in_minutes) ? raw.expires_in_minutes : 5,
+    resend_cooldown_seconds: isNumber(raw.resend_cooldown_seconds) ? raw.resend_cooldown_seconds : 30,
+    ...(raw.verified ? { verified: true } : {}),
+  };
+}
+
+export function createMessage(role, content, extra = {}) {
   return {
     id: crypto.randomUUID(),
     role,
     content,
     timestamp: Date.now(),
+    ...(Array.isArray(extra.clarificationOptions) && extra.clarificationOptions.length > 0
+      ? { clarificationOptions: extra.clarificationOptions }
+      : {}),
+    ...(extra.requiresAuth ? { requiresAuth: true } : {}),
+    ...(sanitizeChallenge(extra.challenge)
+      ? { challenge: sanitizeChallenge(extra.challenge) }
+      : {}),
   };
 }
 
@@ -50,6 +71,13 @@ function sanitizeMessage(raw, fallbackTime) {
     role: raw.role,
     content: raw.content,
     timestamp: isNumber(raw.timestamp) ? raw.timestamp : fallbackTime,
+    ...(Array.isArray(raw.clarificationOptions) && raw.clarificationOptions.length > 0
+      ? { clarificationOptions: raw.clarificationOptions.filter(isText) }
+      : {}),
+    ...(raw.requiresAuth ? { requiresAuth: true } : {}),
+    ...(sanitizeChallenge(raw.challenge)
+      ? { challenge: sanitizeChallenge(raw.challenge) }
+      : {}),
   };
 }
 
@@ -82,15 +110,18 @@ function sanitizeConversation(raw, createSessionId) {
 
 // Returns { conversations, activeId }. Never throws: bad or unavailable
 // storage simply results in a fresh empty conversation.
-export function loadStore(createSessionId) {
+export function loadStore(createSessionId, ownerScope = "guest", useSessionStorage = false) {
   let saved = [];
   let savedActiveId = null;
 
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const storage = useSessionStorage ? window.sessionStorage : window.localStorage;
+    const raw = storage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed?.conversations)) {
+      const storedScope = parsed?.ownerScope;
+      const scopeMatches = !storedScope || storedScope === ownerScope;
+      if (scopeMatches && Array.isArray(parsed?.conversations)) {
         const seen = new Set();
         saved = parsed.conversations
           .map((item) => sanitizeConversation(item, createSessionId))
@@ -100,7 +131,9 @@ export function loadStore(createSessionId) {
             return true;
           });
       }
-      if (typeof parsed?.activeId === "string") savedActiveId = parsed.activeId;
+      if (scopeMatches && typeof parsed?.activeId === "string") {
+        savedActiveId = parsed.activeId;
+      }
     }
   } catch (err) {
     console.warn("Could not read saved conversations:", err);
@@ -115,12 +148,14 @@ export function loadStore(createSessionId) {
 }
 
 // Only conversations that have messages are saved (empty drafts are not).
-export function saveStore({ conversations, activeId }) {
+export function saveStore({ conversations, activeId }, ownerScope = "guest", useSessionStorage = false) {
   try {
-    window.localStorage.setItem(
+    const storage = useSessionStorage ? window.sessionStorage : window.localStorage;
+    storage.setItem(
       STORAGE_KEY,
       JSON.stringify({
         version: 1,
+        ownerScope,
         activeId,
         conversations: conversations.filter((item) => item.messages.length > 0),
       })

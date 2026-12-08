@@ -8,5 +8,6 @@ chromadb
 rank-bm25
 numpy
 mysql-connector-python
+PyJWT
 python-docx
 pytest

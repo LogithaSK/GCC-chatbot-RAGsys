@@ -104,3 +104,54 @@ DEBUG = os.getenv(
     "DEBUG",
     "false"
 ).lower() == "true"
+
+# Authentication configuration
+
+AUTH_JWT_SECRET = os.getenv("AUTH_JWT_SECRET", "")
+
+AUTH_JWT_ALGORITHM = os.getenv(
+    "AUTH_JWT_ALGORITHM",
+    "HS256"
+)
+
+AUTH_TOKEN_EXPIRE_MINUTES = int(
+    os.getenv("AUTH_TOKEN_EXPIRE_MINUTES", "60")
+)
+
+AUTH_REFRESH_TOKEN_EXPIRE_DAYS = int(
+    os.getenv("AUTH_REFRESH_TOKEN_EXPIRE_DAYS", "7")
+)
+
+AUTH_REFRESH_COOKIE_NAME = os.getenv(
+    "AUTH_REFRESH_COOKIE_NAME",
+    "gcc_refresh_token"
+)
+
+AUTH_COOKIE_SECURE = (
+    os.getenv("AUTH_COOKIE_SECURE", "false").lower() == "true"
+)
+
+AUTH_DEV_OTP_ENABLED = (
+    os.getenv("AUTH_DEV_OTP_ENABLED", "false").lower() == "true"
+)
+
+DEV_OTP_CODE = os.getenv("DEV_OTP_CODE", "")
+
+OTP_EXPIRE_MINUTES = int(
+    os.getenv("OTP_EXPIRE_MINUTES", "5")
+)
+
+OTP_MAX_ATTEMPTS = int(
+    os.getenv("OTP_MAX_ATTEMPTS", "5")
+)
+
+# Privacy and Terms document versions
+
+PRIVACY_NOTICE_VERSION = os.getenv(
+    "PRIVACY_NOTICE_VERSION",
+    "1.0"
+)
+
+
+PRIVACY_NOTICE_VERSION = os.getenv("PRIVACY_NOTICE_VERSION", "1.0")
+TERMS_CONDITIONS_VERSION = os.getenv("TERMS_CONDITIONS_VERSION", "1.0")

@@ -5,7 +5,7 @@ cd /d "%~dp0"
 
 echo Starting GCC Backend...
 
-start "GCC Backend" /D "%~dp0backend" cmd /k "python -m uvicorn main:app --reload --port 8000"
+start "GCC Backend" /D "%~dp0backend" cmd /k "set PYTHONPATH=%~dp0backend\chroma_patch_test;%%PYTHONPATH%% && python -m uvicorn main:app --reload --port 8000"
 
 timeout /t 5 /nobreak >nul
 

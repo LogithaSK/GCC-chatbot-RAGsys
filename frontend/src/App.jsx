@@ -7,6 +7,15 @@ import {
 } from "react";
 import "./App.css";
 import VoiceAssistant from "./VoiceAssistant.jsx";
+import ComplaintOtpCard from "./components/ComplaintOtpCard.jsx";
+import ComplaintGuidance from "./components/ComplaintGuidance.jsx";
+import FindInformation from "./components/FindInformation.jsx";
+import { API_BASE_URL } from "./config";
+import {
+  AccountCard,
+  GuestBanner,
+  GuestRestrictionNotice,
+} from "./auth/guestAccess.jsx";
 import {
   createConversation,
   createMessage,
@@ -17,8 +26,9 @@ import {
 } from "./conversationStore";
 
 // Empty by default: requests go to /api/... and the Vite dev proxy forwards them
-// to FastAPI. Set VITE_API_URL (e.g. http://127.0.0.1:8000) for a separate deployment.
-const API_URL = import.meta.env.VITE_API_URL ?? "";
+// to FastAPI. Set VITE_API_BASE_URL (e.g. http://127.0.0.1:8000) for a separate
+// deployment; see src/config.js.
+const API_URL = API_BASE_URL;
 
 // Every conversation gets its own session id so the backend keeps separate memory.
 const newSessionId = () => `gcc-web-${crypto.randomUUID()}`;
@@ -47,23 +57,28 @@ const suggestions = [
 ];
 
 const MAX_INPUT_HEIGHT = 160;
+const COMPOSER_PLACEHOLDER = "Ask about a civic issue...";
 
-// Composer placeholder follows the selected response language.
-const PLACEHOLDERS = {
-  en: "Ask about a civic issue...",
-  ta: "குடிமைப் பிரச்சினை பற்றி கேளுங்கள்...",
-  tanglish: "Oru civic issue pathi kelunga...",
-};
-
-function App() {
-  const [store, setStore] = useState(() => loadStore(newSessionId));
+// `auth` is supplied by AuthGate: { mode: "authenticated" | "guest", maskedMobile,
+// onSignOut, onSignIn }. Without it the app behaves exactly as before.
+function App({ auth }) {
+  const isGuest = auth?.mode === "guest";
+  const ownerScope =
+    auth?.mode === "authenticated"
+      ? `user:${auth.maskedMobile || "verified"}`
+      : "guest";
+  const [guestBlocked, setGuestBlocked] = useState(false);
+  const [store, setStore] = useState(() =>
+    loadStore(newSessionId, ownerScope, isGuest)
+  );
   const [input, setInput] = useState("");
-  const [language, setLanguage] = useState("en");
+  const [activeTab, setActiveTab] = useState("assistant");
+  const [highlightedMessageId, setHighlightedMessageId] = useState(null);
   const [pendingIds, setPendingIds] = useState([]);
   const [errors, setErrors] = useState({});
+  const [failedMessages, setFailedMessages] = useState({});
   const [confirmDeleteId, setConfirmDeleteId] = useState(null);
   const [sidebarOpen, setSidebarOpen] = useState(false);
-  const [sessionId, setSessionId] = useState(null);
   const [isListening, setIsListening] = useState(false);
   const [speechError, setSpeechError] = useState("");
   const [currentPage, setCurrentPage] = useState("chat");
@@ -74,6 +89,7 @@ function App() {
   const [isSpeaking, setIsSpeaking] = useState(false);
 
   const messagesEndRef = useRef(null);
+  const messageRefs = useRef(new Map());
   const inputRef = useRef(null);
   const recognitionRef = useRef(null);
   // Synchronous guard against double sends in the same conversation.
@@ -114,14 +130,24 @@ function App() {
 
   // Persist after every change (including answers that arrive later).
   useEffect(() => {
-    saveStore(store);
-  }, [store]);
+    saveStore(store, ownerScope, isGuest);
+  }, [store, ownerScope, isGuest]);
 
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({
-      behavior: "smooth",
-    });
-  }, [messages, loading, activeId]);
+    if (highlightedMessageId) {
+      const targetEl = messageRefs.current.get(highlightedMessageId);
+      if (targetEl) {
+        targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        const timer = window.setTimeout(() => setHighlightedMessageId(null), 2600);
+        return () => window.clearTimeout(timer);
+      }
+    }
+    if (activeTab === "assistant") {
+      messagesEndRef.current?.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
+  }, [messages, loading, activeId, activeTab, highlightedMessageId]);
 
   // Auto-grow the textarea up to MAX_INPUT_HEIGHT, then scroll inside it.
   useLayoutEffect(() => {
@@ -172,11 +198,17 @@ function App() {
     }));
   }
 
-  function setConversationError(id, message) {
+  function setConversationError(id, message, failedText = null) {
     setErrors((previous) => {
       const next = { ...previous };
       if (message) next[id] = message;
       else delete next[id];
+      return next;
+    });
+    setFailedMessages((previous) => {
+      const next = { ...previous };
+      if (failedText) next[id] = failedText;
+      else if (!message) delete next[id];
       return next;
     });
   }
@@ -372,7 +404,7 @@ function App() {
     setIsTranscribing(false);
   }
 
-  async function sendMessage(text = input) {
+  async function sendMessage(text = input, { isRetry = false } = {}) {
     const question = text.trim();
 
     if (!question || !activeConversation) return;
@@ -385,39 +417,81 @@ function App() {
 
     pendingRef.current.add(conversationId);
     setPendingIds((previous) => [...previous, conversationId]);
-    setInput("");
+    if (!isRetry) setInput("");
     setConversationError(conversationId, "");
 
     const userMessage = createMessage("user", question);
 
-    updateConversation(conversationId, (item) => ({
-      ...item,
-      title: item.messages.length === 0 ? makeTitle(question) : item.title,
-      messages: [...item.messages, userMessage],
-      updatedAt: userMessage.timestamp,
-    }));
+    updateConversation(conversationId, (item) => {
+      const lastMsg = item.messages[item.messages.length - 1];
+      const skipDuplicate =
+        isRetry && lastMsg?.role === "user" && lastMsg?.content === question;
+      if (skipDuplicate) {
+        return item;
+      }
+      return {
+        ...item,
+        title: item.messages.length === 0 ? makeTitle(question) : item.title,
+        messages: [...item.messages, userMessage],
+        updatedAt: userMessage.timestamp,
+      };
+    });
 
     try {
-      const response = await fetch(`${API_URL}/api/chat`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-        session_id: conversationSessionId,
-        message: userMessage.content,
-        language: "en",
-        }),
-      });
+      const postChat = (token) =>
+        fetch(`${API_URL}/api/chat`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+
+            ...(auth?.mode === "authenticated" && token
+              ? {
+                  Authorization: `Bearer ${token}`,
+                }
+              : {}),
+          },
+          body: JSON.stringify({
+            session_id: conversationSessionId,
+            message: userMessage.content,
+          }),
+        });
+
+      let response = await postChat(auth?.accessToken);
+
+      if (
+        response.status === 401 &&
+        auth?.mode === "authenticated" &&
+        auth?.onRefreshToken
+      ) {
+        const freshToken = await auth.onRefreshToken().catch(() => null);
+        if (freshToken) {
+          response = await postChat(freshToken);
+        }
+      }
 
       if (!response.ok) {
+        if (response.status === 401 || response.status === 403) {
+          const errorBody = await response.json().catch(() => ({}));
+          const detail =
+            errorBody?.detail ||
+            "Your session has expired. Please sign in again.";
+
+          if (auth?.mode === "authenticated" && auth?.onSessionExpired) {
+            auth.onSessionExpired();
+            return;
+          }
+
+          const authError = new Error(detail);
+          authError.isAuthError = true;
+          throw authError;
+        }
+
         throw new Error(
           `Backend returned HTTP ${response.status}.`
         );
       }
 
       const data = await response.json();
-      setSessionId(data.session_id);
 
       const answer =
         data.answer ??
@@ -431,20 +505,40 @@ function App() {
         );
       }
 
-      const assistantMessage = createMessage("assistant", answer);
+      const requiresAuth = Boolean(
+        data.requires_auth || data.status === "auth_required"
+      );
+      const clarificationOptions = Array.isArray(data.clarification_options)
+        ? data.clarification_options
+        : [];
+
+      const assistantMessage = createMessage("assistant", answer, {
+        requiresAuth,
+        clarificationOptions,
+        challenge: data.challenge || null,
+      });
 
       updateConversation(conversationId, (item) => ({
         ...item,
+        sessionId: data.session_id || item.sessionId,
         messages: [...item.messages, assistantMessage],
         updatedAt: assistantMessage.timestamp,
       }));
+
+      if (requiresAuth && isGuest) {
+        setGuestBlocked(true);
+      }
+
       if (currentPageRef.current === "voice") speakAnswer(answer);
     } catch (err) {
       console.error("Chat request failed:", err);
 
       setConversationError(
         conversationId,
-        `${err.message} Make sure the backend is running on port 8000 (uvicorn main:app --reload).`
+        err.isAuthError
+          ? err.message
+          : `${err.message} Make sure the backend is running on port 8000 (uvicorn main:app --reload).`,
+        question
       );
     } finally {
       pendingRef.current.delete(conversationId);
@@ -481,7 +575,8 @@ function App() {
       };
     });
     setInput("");
-    setSessionId(null);
+    setActiveTab("assistant");
+    setHighlightedMessageId(null);
     setConfirmDeleteId(null);
     setSidebarOpen(false);
     inputRef.current?.focus();
@@ -494,6 +589,7 @@ function App() {
       ),
       activeId: id,
     }));
+    setActiveTab("assistant");
     setConfirmDeleteId(null);
     setSidebarOpen(false);
   }
@@ -505,6 +601,13 @@ function App() {
     // Free the server-side memory of this conversation (existing endpoint).
     fetch(`${API_URL}/api/session/${target.sessionId}`, {
       method: "DELETE",
+      headers: {
+        ...(auth?.mode === "authenticated" && auth?.accessToken
+          ? {
+              Authorization: `Bearer ${auth.accessToken}`,
+            }
+          : {}),
+      },
     }).catch(() => {});
 
     const fresh = createConversation(newSessionId());
@@ -546,9 +649,17 @@ function App() {
     if (!enabled) stopSpeaking();
   }
 
+  const guestNotice = guestBlocked && (
+    <GuestRestrictionNotice
+      onClose={() => setGuestBlocked(false)}
+      onSignIn={auth.onSignIn}
+    />
+  );
+
   if (currentPage === "voice") {
     return (
       <>
+        {guestNotice}
         <VoiceAssistant
           messages={messages}
           input={input}
@@ -592,6 +703,7 @@ function App() {
 
   return (
     <div className="app-shell">
+      {guestNotice}
       {/* Sidebar */}
       {sidebarOpen && (
         <div
@@ -625,20 +737,44 @@ function App() {
         <div className="sidebar-section">
           <span className="sidebar-label">YOUR ASSISTANT</span>
 
-          <div className="sidebar-link active">
+          <button
+            type="button"
+            className={`sidebar-link${activeTab === "assistant" ? " active" : ""}`}
+            aria-current={activeTab === "assistant" ? "page" : undefined}
+            onClick={() => {
+              setActiveTab("assistant");
+              setSidebarOpen(false);
+            }}
+          >
             <span>◉</span>
             <span>Grievance Assistant</span>
-          </div>
+          </button>
 
-          <div className="sidebar-link">
+          <button
+            type="button"
+            className={`sidebar-link${activeTab === "guidance" ? " active" : ""}`}
+            aria-current={activeTab === "guidance" ? "page" : undefined}
+            onClick={() => {
+              setActiveTab("guidance");
+              setSidebarOpen(false);
+            }}
+          >
             <span>▤</span>
             <span>Complaint Guidance</span>
-          </div>
+          </button>
 
-          <div className="sidebar-link">
+          <button
+            type="button"
+            className={`sidebar-link${activeTab === "search" ? " active" : ""}`}
+            aria-current={activeTab === "search" ? "page" : undefined}
+            onClick={() => {
+              setActiveTab("search");
+              setSidebarOpen(false);
+            }}
+          >
             <span>⌕</span>
             <span>Find Information</span>
-          </div>
+          </button>
         </div>
 
         <div className="history-section">
@@ -708,6 +844,7 @@ function App() {
         </div>
 
         <div className="sidebar-bottom">
+          <AccountCard auth={auth} />
           <div className="status-indicator">
             <span className="status-dot" />
             <span>Knowledge Assistant</span>
@@ -742,26 +879,25 @@ function App() {
             <span className="context-dot" />
             GCC Public Grievance Redressal
           </div>
-
-          <label className="language-control">
-            <span>Language</span>
-
-            <select
-              value={language}
-              onChange={(event) =>
-                setLanguage(event.target.value)
-              }
-              aria-label="Response language"
-            >
-              <option value="en">English</option>
-              <option value="ta">தமிழ்</option>
-              <option value="tanglish">Tanglish</option>
-            </select>
-          </label>
         </header>
 
+        {isGuest && <GuestBanner onSignIn={auth.onSignIn} />}
+
         <section className="chat-area">
-          {messages.length === 0 ? (
+          {activeTab === "guidance" ? (
+            <ComplaintGuidance
+              onAskAssistant={() => setActiveTab("assistant")}
+            />
+          ) : activeTab === "search" ? (
+            <FindInformation
+              conversations={history}
+              isGuest={isGuest}
+              onSelectResult={(conversationId, messageId) => {
+                selectConversation(conversationId);
+                setHighlightedMessageId(messageId);
+              }}
+            />
+          ) : messages.length === 0 ? (
             <div className="welcome-screen">
               <div className="welcome-symbol">
                 <span>G</span>
@@ -825,7 +961,13 @@ function App() {
 
               {messages.map((message) => (
                 <article
-                  className={`message-row ${message.role}`}
+                  ref={(el) => {
+                    if (el) messageRefs.current.set(message.id, el);
+                    else messageRefs.current.delete(message.id);
+                  }}
+                  className={`message-row ${message.role}${
+                    highlightedMessageId === message.id ? " highlighted" : ""
+                  }`}
                   key={message.id}
                 >
                   <div
@@ -844,6 +986,75 @@ function App() {
                     <div className="message-content">
                       {message.content}
                     </div>
+
+                    {message.role === "assistant" &&
+                      Array.isArray(message.clarificationOptions) &&
+                      message.clarificationOptions.length > 0 && (
+                        <div className="clarification-options">
+                          {message.clarificationOptions.map((option) => (
+                            <button
+                              key={option}
+                              type="button"
+                              className="clarification-chip"
+                              disabled={loading}
+                              onClick={() => sendMessage(option)}
+                            >
+                              {option}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+
+                    {message.role === "assistant" &&
+                      message.requiresAuth &&
+                      isGuest &&
+                      auth?.onSignIn && (
+                        <div className="clarification-options">
+                          <button
+                            type="button"
+                            className="clarification-chip"
+                            onClick={auth.onSignIn}
+                          >
+                            Verify mobile number
+                          </button>
+                        </div>
+                      )}
+
+                    {message.role === "assistant" &&
+                      message.challenge &&
+                      auth?.mode === "authenticated" && (
+                        <ComplaintOtpCard
+                          challenge={message.challenge}
+                          sessionId={activeConversation?.sessionId}
+                          accessToken={auth?.accessToken}
+                          onRefreshToken={auth?.onRefreshToken}
+                          onSessionExpired={auth?.onSessionExpired}
+                          onVerified={(verifiedData) => {
+                            const detailsMessage = createMessage(
+                              "assistant",
+                              verifiedData.answer
+                            );
+                            updateConversation(activeConversation.id, (item) => ({
+                              ...item,
+                              messages: [
+                                ...item.messages.map((m) =>
+                                  m.id === message.id
+                                    ? {
+                                        ...m,
+                                        challenge: {
+                                          ...m.challenge,
+                                          verified: true,
+                                        },
+                                      }
+                                    : m
+                                ),
+                                detailsMessage,
+                              ],
+                              updatedAt: detailsMessage.timestamp,
+                            }));
+                          }}
+                        />
+                      )}
                   </div>
                 </article>
               ))}
@@ -877,16 +1088,31 @@ function App() {
             <div className="error-banner" role="alert">
               <strong>Unable to get a response</strong>
               <span>{error}</span>
-              <button
-                onClick={() => setConversationError(activeId, "")}
-              >
-                Dismiss
-              </button>
+              <div className="error-banner-actions">
+                {failedMessages[activeId] && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      sendMessage(failedMessages[activeId], { isRetry: true })
+                    }
+                    disabled={loading}
+                  >
+                    Retry
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setConversationError(activeId, "")}
+                >
+                  Dismiss
+                </button>
+              </div>
             </div>
           )}
         </section>
 
         {/* Message input */}
+        {activeTab === "assistant" && (
         <footer className="composer-area">
           <form
             className="composer"
@@ -898,8 +1124,8 @@ function App() {
               onChange={(event) =>
                 setInput(event.target.value)
               }
-              placeholder={PLACEHOLDERS[language]}
-              lang={language === "ta" ? "ta" : "en"}
+              placeholder={COMPOSER_PLACEHOLDER}
+              lang="en"
               aria-label="Your question"
               rows={1}
               disabled={loading}
@@ -969,6 +1195,7 @@ function App() {
             <span>Powered by Qwen AI</span>
           </div>
         </footer>
+        )}
       </main>
     </div>
   );
