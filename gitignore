@@ -1,0 +1,56 @@
+
+# ==============================
+# Environment variables & secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python / Backend
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Node / Frontend
+# ==============================
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==============================
+# Database & sensitive data
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+backups/
+database_backups/
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# IDE & operating system
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
