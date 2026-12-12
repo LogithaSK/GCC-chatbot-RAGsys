@@ -1,18 +1,37 @@
-#!/usr/bin/env bash
-# Starts backend (port 8000) and frontend (port 5173). Ctrl+C stops both.
-set -e
-ROOT="$(cd "$(dirname "$0")" && pwd)"
-trap 'kill 0' EXIT
+#!/bin/bash
 
-cd "$ROOT/backend"
-[ -f .env ] || cp .env.example .env
-[ -d .venv ] || python3 -m venv .venv
-.venv/bin/pip install -q -r requirements.txt
-.venv/bin/python -m uvicorn main:app --reload --port 8000 &
+# Navigate to the project root directory
+cd "$(dirname "$0")"
 
-cd "$ROOT/frontend"
-npm install
-npm run dev &
+echo "Starting GCC Backend..."
 
-echo "Open http://localhost:5173  (make sure Ollama is running: ollama serve)"
+# Start backend in a new terminal
+(
+    cd backend
+    export PYTHONPATH="$(pwd)/chroma_patch_test:$PYTHONPATH"
+    python -m uvicorn main:app --reload --port 8000
+) &
+
+BACKEND_PID=$!
+
+# Wait for backend initialization
+sleep 5
+
+echo "Starting GCC Frontend..."
+
+# Start frontend
+(
+    cd frontend
+    npm run dev
+) &
+
+FRONTEND_PID=$!
+
+echo ""
+echo "GCC Chatbot started!"
+echo "Backend:  http://127.0.0.1:8000"
+echo "Frontend: http://localhost:5173"
+echo ""
+echo "Press Ctrl+C to stop the services."
+
 wait
